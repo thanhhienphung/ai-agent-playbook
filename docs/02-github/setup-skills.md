@@ -26,7 +26,7 @@ Restart Claude Code if asked. You now have these skills:
 | `release-notes-writer` | Turns merged PRs (and Jira tickets) into release notes for customers or managers. | GitHub MCP (Jira optional) |
 | `user-story-writer` | Turns a requirement into user stories with acceptance criteria. Can create them in Jira after you approve. | Nothing (Jira optional) |
 
-See all details in [Example skills](../../skills/README.md).
+See all details in [Example skills](../../skills/README.md). To update, turn off or remove the plugin, see [The ba-skills plugin](../ba-skills-plugin.md).
 
 ## Option B: Copy a skill by hand
 

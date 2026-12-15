@@ -12,7 +12,7 @@ A **skill** is a folder with a `SKILL.md` file. It teaches the AI Agent how to d
 
 ## Install
 
-**As a plugin (recommended).** Inside Claude Code:
+**As a plugin (recommended).** These skills are packaged as the `ba-skills` plugin ([plugin guide](../docs/ba-skills-plugin.md)). Inside Claude Code:
 
 ```text
 /plugin marketplace add thanhhienphung/ai-agent-playbook
