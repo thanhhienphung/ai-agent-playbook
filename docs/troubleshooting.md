@@ -108,7 +108,7 @@ More: [Claude in Chrome common problems](06-chrome-browser/setup.md#common-probl
 2. The `name:` at the top of `SKILL.md` should match the folder name.
 3. Restart Claude Code after you add a skill.
 4. Ask: *"Which skills do you have?"* to see if it is loaded.
-5. Make the `description:` more specific about **when** to use the skill. Or name the skill in your prompt: *"Use the user-story-writer skill..."*
+5. Make the `description:` more specific about **when** to use the skill. Or name the skill in your prompt: *"Use the user-story-writer skill on these notes."*
 
 ## I see the same tools twice
 

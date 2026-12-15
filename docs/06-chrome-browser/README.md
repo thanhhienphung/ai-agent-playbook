@@ -54,7 +54,7 @@ Not available:
 
 ## MCP connector or browser?
 
-| Use an MCP connector when... | Use the browser when... |
+| Use an MCP connector when | Use the browser when |
 | --- | --- |
 | A connector exists (Jira, GitHub, Google, Microsoft 365) | There is no connector for the tool |
 | You need data fast and reliably | You need to **see** the page like a user (layout, flow, errors) |

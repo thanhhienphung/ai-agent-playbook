@@ -26,3 +26,8 @@ relative_links:
 kramdown:
   input: GFM
   hard_wrap: false
+  # Keep "...", "--" and "---" exactly as typed (no automatic ellipsis or dashes)
+  typographic_symbols:
+    hellip: "..."
+    mdash: "---"
+    ndash: "--"
