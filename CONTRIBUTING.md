@@ -51,4 +51,4 @@ Thank you for helping! This playbook is for people who are **new to IT**. Every 
 
 ## Code of Conduct
 
-By taking part, you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+By taking part, you agree to follow our [Code of Conduct](https://github.com/thanhhienphung/ai-agent-playbook/blob/main/CODE_OF_CONDUCT.md).

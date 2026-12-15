@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+  <a href="https://github.com/thanhhienphung/ai-agent-playbook/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
   <a href="https://thanhhienphung.github.io/ai-agent-playbook/"><img src="https://img.shields.io/badge/Read%20online-GitHub%20Pages-2ea44f?logo=github" alt="Read online on GitHub Pages"></a>
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
+  <a href="https://github.com/thanhhienphung/ai-agent-playbook/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
   <img src="https://img.shields.io/badge/Level-Beginner%20friendly-blue" alt="Beginner friendly">
 </p>
 
@@ -212,11 +212,11 @@ Have an idea? [Open a guide request](https://github.com/thanhhienphung/ai-agent-
 
 Contributions are welcome, especially from beginners. Fixing a typo or telling us that a step did not work is very helpful.
 
-1. Read [CONTRIBUTING.md](CONTRIBUTING.md).
+1. Read the [contributing guide](https://github.com/thanhhienphung/ai-agent-playbook/blob/main/CONTRIBUTING.md).
 2. Create a branch, make small commits, and open a Pull Request to `main`.
 3. For a new guide, start from [templates/guide-template.md](templates/guide-template.md).
 
-Please follow our [Code of Conduct](CODE_OF_CONDUCT.md) and [Security Policy](SECURITY.md).
+Please follow our [Code of Conduct](https://github.com/thanhhienphung/ai-agent-playbook/blob/main/CODE_OF_CONDUCT.md) and [Security Policy](SECURITY.md).
 
 ## Credits
 
@@ -244,7 +244,7 @@ This playbook **links to and builds on** these open-source projects instead of c
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE). You are free to use, copy, change and share it. Please keep the license notice.
+This project is licensed under the [MIT License](https://github.com/thanhhienphung/ai-agent-playbook/blob/main/LICENSE). You are free to use, copy, change and share it. Please keep the license notice.
 
 Third-party projects linked above keep their own licenses.
 
