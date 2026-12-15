@@ -25,6 +25,7 @@
   <img src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white" alt="Confluence">
   <img src="https://img.shields.io/badge/Google%20Workspace-4285F4?logo=google&logoColor=white" alt="Google Workspace">
   <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Outlook%20%2F%20Microsoft%20365-0078D4" alt="Outlook and Microsoft 365">
 </p>
 
 <p align="center">
@@ -131,6 +132,7 @@ Want GitHub too? Follow the [GitHub guide](docs/02-github/README.md). It shows h
 | 2 | **GitHub** | [Overview](docs/02-github/README.md) • [Set up MCP](docs/02-github/setup-mcp.md) • [Set up Skills](docs/02-github/setup-skills.md) • [Prompts for BAs](docs/02-github/prompts-for-ba.md) | ✅ Ready |
 | 3 | **Google Workspace** (Gmail, Drive, Docs, Sheets, Calendar) | [Overview](docs/03-google-workspace/README.md) • [Set up](docs/03-google-workspace/setup.md) • [Prompts for BAs](docs/03-google-workspace/prompts-for-ba.md) | ✅ Ready |
 | — | **Help** | [Troubleshooting](docs/troubleshooting.md) | ✅ Ready |
+| 4 | **Outlook and Microsoft 365** (Outlook, OneDrive, SharePoint, Teams) | [Overview](docs/04-microsoft-365/README.md) • [Set up](docs/04-microsoft-365/setup.md) • [Prompts for BAs](docs/04-microsoft-365/prompts-for-ba.md) | ✅ Ready |
 | … | More topics | Coming soon | 🚧 Planned |
 
 All guides in one place: [docs/](docs/README.md).
@@ -184,6 +186,7 @@ ai-agent-playbook/
 - [x] GitHub: MCP and Skills
 - [x] Google Workspace: Gmail, Drive, Docs, Sheets, Calendar
 - [x] Example BA skills
+- [x] Outlook and Microsoft 365: Outlook, OneDrive, SharePoint, Teams
 - [ ] More tools and topics (coming soon)
 
 Have an idea? [Open a guide request](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose).
@@ -210,13 +213,14 @@ This playbook **links to and builds on** these open-source projects instead of c
 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | See repository | Official GitHub plugin for Claude Code |
 | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | Skill format, template and document skills |
 | [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | MIT | Community option for Jira / Confluence Server and Data Center |
+| [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | MIT | Community option for Microsoft 365 (mentioned, not required) |
 | [Model Context Protocol](https://modelcontextprotocol.io) | — | The open standard behind MCP |
 | [Contributor Covenant](https://www.contributor-covenant.org/) | CC BY 4.0 | Base of our Code of Conduct |
 | [Shields.io](https://shields.io) | — | Badges |
 
 ## Disclaimer
 
-- This is an **independent, non-commercial, educational** project. It is **not affiliated with** or endorsed by Anthropic, Atlassian or GitHub. Product names and logos belong to their owners.
+- This is an **independent, non-commercial, educational** project. It is **not affiliated with** or endorsed by Anthropic, Atlassian, GitHub, Google or Microsoft. Product names and logos belong to their owners.
 - AI tools change fast. If a step is out of date, the **official documentation** is the source of truth. Please [tell us](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose) so we can fix it.
 - Always follow your company's rules about AI tools, data and security.
 
