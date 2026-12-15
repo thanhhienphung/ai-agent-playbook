@@ -1,0 +1,36 @@
+# Guides
+
+Start from the top. Each guide is short and has numbered steps.
+
+![Setup journey: Install, Connect, Add Skills, Ask](../assets/images/setup-journey.svg)
+
+## 0. Basics (start here)
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [What is an AI Agent?](00-basics/what-is-an-ai-agent.md) | Chatbot vs agent, MCP, Skills, and safety | 10 min |
+| [Glossary](00-basics/glossary.md) | Simple meaning of every new word | Read when needed |
+| [Install Claude Code](00-basics/install-claude-code.md) | Install the AI Agent on Windows or macOS | 15 min |
+
+## 1. Jira and Confluence
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [Overview](01-jira-confluence/README.md) | Which setup option fits you | 5 min |
+| [Set up the Atlassian MCP](01-jira-confluence/setup-mcp.md) | Connect the agent to Jira and Confluence | 10 min |
+| [Set up Atlassian Skills](01-jira-confluence/setup-skills.md) | Add ready-made recipes for Jira and Confluence | 10 min |
+| [Prompts for BAs](01-jira-confluence/prompts-for-ba.md) | Copy-paste prompts for daily BA work | Reference |
+
+## 2. GitHub
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [Overview](02-github/README.md) | Why a BA needs GitHub, and the setup options | 5 min |
+| [Set up the GitHub MCP](02-github/setup-mcp.md) | Create a safe token and connect the agent to GitHub | 15 min |
+| [Set up Skills for GitHub](02-github/setup-skills.md) | Install the example skills from this repo | 10 min |
+| [Prompts for BAs](02-github/prompts-for-ba.md) | Copy-paste prompts to read PRs, issues and releases | Reference |
+
+## Help
+
+- [Troubleshooting](troubleshooting.md): common errors and how to fix them.
+- More topics are coming. Want one? [Open a guide request](../../../issues/new/choose).
