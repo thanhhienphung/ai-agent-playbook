@@ -76,7 +76,7 @@ No coding needed. Every new word is explained in the [Glossary](docs/00-basics/g
 
 | Part | Simple meaning | Example |
 | --- | --- | --- |
-| **AI Agent** | The "brain" that plans and does the steps | Claude Code |
+| **AI Agent** | The AI model (the "brain") plus a **harness** that gives it tools, context and permission checks ([learn more](docs/00-basics/claude-code-harness.md)) | Claude Code |
 | **MCP** | The "plug" that connects the agent to a tool | Atlassian MCP, GitHub MCP |
 | **Skill** | The "recipe" that tells the agent how to do one task well | `user-story-writer` |
 
@@ -121,7 +121,7 @@ Want GitHub too? Follow the [GitHub guide](docs/02-github/README.md). It shows h
 
 | # | Topic | Guides | Status |
 | --- | --- | --- | --- |
-| 0 | **Basics** | [What is an AI Agent?](docs/00-basics/what-is-an-ai-agent.md) • [Glossary](docs/00-basics/glossary.md) • [Install Claude Code](docs/00-basics/install-claude-code.md) | ✅ Ready |
+| 0 | **Basics** | [What is an AI Agent?](docs/00-basics/what-is-an-ai-agent.md) • [Claude Code harness](docs/00-basics/claude-code-harness.md) • [Glossary](docs/00-basics/glossary.md) • [Install Claude Code](docs/00-basics/install-claude-code.md) | ✅ Ready |
 | 1 | **Jira and Confluence** | [Overview](docs/01-jira-confluence/README.md) • [Set up MCP](docs/01-jira-confluence/setup-mcp.md) • [Set up Skills](docs/01-jira-confluence/setup-skills.md) • [Prompts for BAs](docs/01-jira-confluence/prompts-for-ba.md) | ✅ Ready |
 | 2 | **GitHub** | [Overview](docs/02-github/README.md) • [Set up MCP](docs/02-github/setup-mcp.md) • [Set up Skills](docs/02-github/setup-skills.md) • [Prompts for BAs](docs/02-github/prompts-for-ba.md) | ✅ Ready |
 | — | **Help** | [Troubleshooting](docs/troubleshooting.md) | ✅ Ready |

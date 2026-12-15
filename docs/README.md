@@ -9,6 +9,7 @@ Start from the top. Each guide is short and has numbered steps.
 | Guide | What you learn | Time |
 | --- | --- | --- |
 | [What is an AI Agent?](00-basics/what-is-an-ai-agent.md) | Chatbot vs agent, MCP, Skills, and safety | 10 min |
+| [Claude Code: the agent harness](00-basics/claude-code-harness.md) | Model vs harness, the agent loop, permission modes, CLAUDE.md | 10 min |
 | [Glossary](00-basics/glossary.md) | Simple meaning of every new word | Read when needed |
 | [Install Claude Code](00-basics/install-claude-code.md) | Install the AI Agent on Windows or macOS | 15 min |
 
