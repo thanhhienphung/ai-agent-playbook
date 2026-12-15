@@ -1,0 +1,39 @@
+<!-- Loaded in <head> by the Cayman theme. Adds Mermaid diagrams and GitHub-style callouts. -->
+<style>
+  .mermaid { text-align: center; margin: 1.5rem 0; }
+  blockquote.callout { border-left: 4px solid #6b7280; background: #f8fafc; padding: 0.6rem 1rem; color: #1f2937; }
+  blockquote.callout .callout-title { font-weight: 700; margin-bottom: 0.25rem; }
+  blockquote.callout-note { border-color: #2563eb; }
+  blockquote.callout-tip { border-color: #16a34a; }
+  blockquote.callout-important { border-color: #7c3aed; }
+  blockquote.callout-warning { border-color: #d97706; }
+  blockquote.callout-caution { border-color: #dc2626; }
+</style>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+
+  // 1) Mermaid: kramdown outputs <div class="language-mermaid highlighter-rouge">...</div>
+  document.querySelectorAll("div.language-mermaid").forEach((block) => {
+    const div = document.createElement("div");
+    div.className = "mermaid";
+    div.textContent = block.textContent;
+    block.replaceWith(div);
+  });
+  mermaid.initialize({ startOnLoad: false, theme: "neutral" });
+  mermaid.run({ querySelector: ".mermaid" });
+
+  // 2) Callouts: turn "> [!NOTE]" blockquotes into styled boxes
+  document.querySelectorAll("blockquote").forEach((bq) => {
+    const p = bq.querySelector("p");
+    if (!p) return;
+    const m = p.innerHTML.match(/^\s*\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\s*(<br\s*\/?>)?/i);
+    if (!m) return;
+    const type = m[1].toLowerCase();
+    p.innerHTML = p.innerHTML.slice(m[0].length);
+    bq.classList.add("callout", "callout-" + type);
+    const title = document.createElement("p");
+    title.className = "callout-title";
+    title.textContent = type.charAt(0).toUpperCase() + type.slice(1);
+    bq.prepend(title);
+  });
+</script>

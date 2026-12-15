@@ -1,2 +1,222 @@
-# ai-agent-playbook
-Step-by-step guides to use AI Agents (Claude Code, MCP, Skills) with Jira, Confluence and GitHub. Written in simple English for IT Business Analysts and non-technical people.
+<p align="center">
+  <img src="assets/images/banner.svg" alt="AI Agent Playbook: use AI Agents with Jira, Confluence and GitHub, in simple steps" width="100%">
+</p>
+
+<p align="center">
+  <b>Step-by-step guides to use AI Agents with Jira, Confluence and GitHub.<br>
+  Written in simple English for IT Business Analysts and non-technical people.</b>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+  <a href="https://thanhhienphung.github.io/ai-agent-playbook/"><img src="https://img.shields.io/badge/Read%20online-GitHub%20Pages-2ea44f?logo=github" alt="Read online on GitHub Pages"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
+  <img src="https://img.shields.io/badge/Level-Beginner%20friendly-blue" alt="Beginner friendly">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
+  <img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white" alt="Jira">
+  <img src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white" alt="Confluence">
+  <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" alt="GitHub">
+</p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> •
+  <a href="#guides">Guides</a> •
+  <a href="#example-skills">Example skills</a> •
+  <a href="#contributing">Contributing</a> •
+  <a href="#license">License</a>
+</p>
+
+---
+
+## Table of contents
+
+- [What is this?](#what-is-this)
+- [Who is this for?](#who-is-this-for)
+- [How it works](#how-it-works)
+- [Quick start](#quick-start)
+- [Guides](#guides)
+- [Example skills](#example-skills)
+- [Repository structure](#repository-structure)
+- [Roadmap](#roadmap)
+- [Contributing](#contributing)
+- [Credits](#credits)
+- [Disclaimer](#disclaimer)
+- [License](#license)
+
+## What is this?
+
+An **AI Agent** is an AI assistant that can **do work in your tools**, not only chat. For example, it can read a Confluence page, write user stories, and create them in Jira, after you say yes.
+
+This playbook shows you, step by step, how to:
+
+1. **Install** an AI Agent ([Claude Code](https://code.claude.com/docs/en/overview)).
+2. **Connect** it to your tools with **MCP** (Jira, Confluence, GitHub).
+3. **Add Skills** so it works the way a good BA works.
+4. **Use it** every day with copy-paste prompts.
+
+No coding needed. Every new word is explained in the [Glossary](docs/00-basics/glossary.md).
+
+## Who is this for?
+
+| You are... | This playbook helps you... |
+| --- | --- |
+| An **IT Business Analyst** (fresher or senior) | Write stories, read specs and PRs, and make reports faster |
+| A **non-technical** teammate (PO, PM, QA, ops) | Get answers from Jira, Confluence and GitHub in plain English |
+| **New to IT** (onboarding) | Learn the key words and tools with simple, safe steps |
+
+## How it works
+
+<p align="center">
+  <img src="assets/images/how-it-works.svg" alt="You ask the AI Agent in plain English. The agent uses a Skill for know-how and MCP to reach Jira, Confluence and GitHub." width="90%">
+</p>
+
+| Part | Simple meaning | Example |
+| --- | --- | --- |
+| **AI Agent** | The "brain" that plans and does the steps | Claude Code |
+| **MCP** | The "plug" that connects the agent to a tool | Atlassian MCP, GitHub MCP |
+| **Skill** | The "recipe" that tells the agent how to do one task well | `user-story-writer` |
+
+The agent can only see and do what **your account** is allowed to do, and it **asks you before it changes anything**.
+
+## Quick start
+
+> [!TIP]
+> New to all of this? Read [What is an AI Agent?](docs/00-basics/what-is-an-ai-agent.md) first (10 minutes).
+
+**1. Install Claude Code** ([full guide](docs/00-basics/install-claude-code.md))
+
+```powershell
+# Windows (PowerShell)
+irm https://claude.ai/install.ps1 | iex
+```
+
+```bash
+# macOS / Linux
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+**2. Connect Jira and Confluence** ([full guide](docs/01-jira-confluence/setup-mcp.md)). Inside Claude Code:
+
+```text
+/plugin marketplace add atlassian/atlassian-mcp-server
+/plugin install atlassian@atlassian
+/mcp
+```
+
+**3. Ask in plain English**
+
+```text
+Summarize this Confluence page and write user stories with acceptance criteria.
+Show me first. Do not create anything yet.
+<page link>
+```
+
+Want GitHub too? Follow the [GitHub guide](docs/02-github/README.md). It shows how to create a safe token.
+
+## Guides
+
+| # | Topic | Guides | Status |
+| --- | --- | --- | --- |
+| 0 | **Basics** | [What is an AI Agent?](docs/00-basics/what-is-an-ai-agent.md) • [Glossary](docs/00-basics/glossary.md) • [Install Claude Code](docs/00-basics/install-claude-code.md) | ✅ Ready |
+| 1 | **Jira and Confluence** | [Overview](docs/01-jira-confluence/README.md) • [Set up MCP](docs/01-jira-confluence/setup-mcp.md) • [Set up Skills](docs/01-jira-confluence/setup-skills.md) • [Prompts for BAs](docs/01-jira-confluence/prompts-for-ba.md) | ✅ Ready |
+| 2 | **GitHub** | [Overview](docs/02-github/README.md) • [Set up MCP](docs/02-github/setup-mcp.md) • [Set up Skills](docs/02-github/setup-skills.md) • [Prompts for BAs](docs/02-github/prompts-for-ba.md) | ✅ Ready |
+| — | **Help** | [Troubleshooting](docs/troubleshooting.md) | ✅ Ready |
+| … | More topics | Coming soon | 🚧 Planned |
+
+All guides in one place: [docs/](docs/README.md).
+
+## Example skills
+
+Ready-to-use skills for BAs, in the [`skills/`](skills/README.md) folder:
+
+| Skill | What it does |
+| --- | --- |
+| [`user-story-writer`](skills/user-story-writer/SKILL.md) | Requirement → user stories + Given / When / Then acceptance criteria (optional: create in Jira) |
+| [`pr-explainer`](skills/pr-explainer/SKILL.md) | Explains a GitHub Pull Request in plain English for non-technical readers |
+| [`release-notes-writer`](skills/release-notes-writer/SKILL.md) | Merged PRs / Jira tickets → release notes for customers or managers |
+
+Install them all in Claude Code:
+
+```text
+/plugin marketplace add thanhhienphung/ai-agent-playbook
+/plugin install ba-skills@ai-agent-playbook
+```
+
+## Repository structure
+
+```text
+ai-agent-playbook/
+├── README.md                  # You are here
+├── docs/                      # All guides
+│   ├── 00-basics/             # AI Agent basics, glossary, install Claude Code
+│   ├── 01-jira-confluence/    # Atlassian MCP + Skills + prompts
+│   ├── 02-github/             # GitHub MCP + Skills + prompts
+│   └── troubleshooting.md
+├── skills/                    # Example skills (SKILL.md files)
+├── templates/                 # Template for writing a new guide
+├── assets/images/             # Diagrams and images
+├── .claude-plugin/            # Makes this repo a Claude Code plugin marketplace
+├── .github/                   # Issue and Pull Request templates
+├── _config.yml                # GitHub Pages settings
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+└── LICENSE                    # MIT
+```
+
+## Roadmap
+
+- [x] Basics: AI Agent, MCP, Skills, install Claude Code
+- [x] Jira and Confluence: MCP and Skills
+- [x] GitHub: MCP and Skills
+- [x] Example BA skills
+- [ ] More tools and topics (coming soon)
+
+Have an idea? [Open a guide request](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose).
+
+## Contributing
+
+Contributions are welcome, especially from beginners. Fixing a typo or telling us that a step did not work is very helpful.
+
+1. Read [CONTRIBUTING.md](CONTRIBUTING.md).
+2. Create a branch, make small commits, and open a Pull Request to `main`.
+3. For a new guide, start from [templates/guide-template.md](templates/guide-template.md).
+
+Please follow our [Code of Conduct](CODE_OF_CONDUCT.md) and [Security Policy](SECURITY.md).
+
+## Credits
+
+This playbook **links to and builds on** these open-source projects instead of copying or forking them. Thank you to their authors.
+
+| Project | License | Used for |
+| --- | --- | --- |
+| [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) | Apache-2.0 | Official Atlassian MCP server, plugin and skills. Some tips and example prompts are adapted from its README. |
+| [github/github-mcp-server](https://github.com/github/github-mcp-server) | MIT | Official GitHub MCP server and install steps |
+| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | See repository | Official GitHub plugin for Claude Code |
+| [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | Skill format, template and document skills |
+| [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | MIT | Community option for Jira / Confluence Server and Data Center |
+| [Model Context Protocol](https://modelcontextprotocol.io) | — | The open standard behind MCP |
+| [Contributor Covenant](https://www.contributor-covenant.org/) | CC BY 4.0 | Base of our Code of Conduct |
+| [Shields.io](https://shields.io) | — | Badges |
+
+## Disclaimer
+
+- This is an **independent, non-commercial, educational** project. It is **not affiliated with** or endorsed by Anthropic, Atlassian or GitHub. Product names and logos belong to their owners.
+- AI tools change fast. If a step is out of date, the **official documentation** is the source of truth. Please [tell us](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose) so we can fix it.
+- Always follow your company's rules about AI tools, data and security.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). You are free to use, copy, change and share it. Please keep the license notice.
+
+Third-party projects linked above keep their own licenses.
+
+---
+
+<p align="center">
+  If this playbook helps you, please give it a ⭐ so more people can find it.
+</p>

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-agent-playbook",
+  "description": "Example skills for IT Business Analysts, from the AI Agent Playbook",
+  "owner": {
+    "name": "Hien Phung"
+  },
+  "plugins": [
+    {
+      "name": "ba-skills",
+      "description": "Skills for Business Analysts: write user stories, explain Pull Requests in plain English, and write release notes.",
+      "version": "0.1.0",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://thanhhienphung.github.io/ai-agent-playbook/"
+    }
+  ]
+}
