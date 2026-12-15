@@ -19,12 +19,12 @@ flowchart LR
 
 | Phase | What the agent does for you | Tools (MCP or browser) | Start with |
 | --- | --- | --- | --- |
-| **1. Discovery** | Summarize meetings and email threads, find existing docs and decisions, list stakeholders and open questions | Confluence, Jira, Gmail / Outlook, Teams, Drive | Atlassian skills `search-company-knowledge`, `decision-trace`, `capture-tasks-from-meeting-notes` • [Google prompts](03-google-workspace/prompts-for-ba.md) • [Microsoft 365 prompts](04-microsoft-365/prompts-for-ba.md) |
-| **2. Requirements** | Turn notes and specs into user stories with acceptance criteria, split Epics, find gaps and conflicts, build the backlog | Confluence, Jira | [`user-story-writer`](../skills/user-story-writer/SKILL.md) • Atlassian skill `spec-to-backlog` • [Jira prompts](01-jira-confluence/prompts-for-ba.md) |
-| **3. Design** | Read screens, write screen specs, list missing states, check design vs stories, add notes in Figma | Figma (Talk to Figma or official) | [`figma-screen-spec`](../skills/figma-screen-spec/SKILL.md) • [Figma prompts](05-figma/prompts-for-ba.md) |
-| **4. Build follow-up** | Explain Pull Requests in plain English, check if a PR matches the story, answer "is it done?" | GitHub, Jira | [`pr-explainer`](../skills/pr-explainer/SKILL.md) • [GitHub prompts](02-github/prompts-for-ba.md) |
-| **5. Testing / UAT** | Walk through the web app like a user, check each acceptance criterion, write bug reports with console errors and screenshots | Claude in Chrome, Jira | [Chrome prompts](06-chrome-browser/prompts-for-ba.md) • Atlassian skill `triage-issue` |
-| **6. Release** | Write release notes for each audience, check release readiness | GitHub, Jira | [`release-notes-writer`](../skills/release-notes-writer/SKILL.md) • Atlassian skill `assess-release` |
+| **1. Discovery** | Summarize meetings and email threads, find existing docs and decisions, list stakeholders and open questions | Confluence, Jira, Gmail / Outlook, Teams, Drive | Atlassian skills `search-company-knowledge`, `decision-trace`, `capture-tasks-from-meeting-notes`, [Google prompts](03-google-workspace/prompts-for-ba.md), [Microsoft 365 prompts](04-microsoft-365/prompts-for-ba.md) |
+| **2. Requirements** | Turn notes and specs into user stories with acceptance criteria, split Epics, find gaps and conflicts, build the backlog | Confluence, Jira | [`user-story-writer`](../skills/user-story-writer/SKILL.md), Atlassian skill `spec-to-backlog`, [Jira prompts](01-jira-confluence/prompts-for-ba.md) |
+| **3. Design** | Read screens, write screen specs, list missing states, check design vs stories, add notes in Figma | Figma (Talk to Figma or official) | [`figma-screen-spec`](../skills/figma-screen-spec/SKILL.md), [Figma prompts](05-figma/prompts-for-ba.md) |
+| **4. Build follow-up** | Explain Pull Requests in plain English, check if a PR matches the story, answer "is it done?" | GitHub, Jira | [`pr-explainer`](../skills/pr-explainer/SKILL.md), [GitHub prompts](02-github/prompts-for-ba.md) |
+| **5. Testing / UAT** | Walk through the web app like a user, check each acceptance criterion, write bug reports with console errors and screenshots | Claude in Chrome, Jira | [Chrome prompts](06-chrome-browser/prompts-for-ba.md), Atlassian skill `triage-issue` |
+| **6. Release** | Write release notes for each audience, check release readiness | GitHub, Jira | [`release-notes-writer`](../skills/release-notes-writer/SKILL.md), Atlassian skill `assess-release` |
 | **7. Reporting** | Build status reports and sprint dashboards, update a tracking sheet, catch up after time away | Jira, Confluence, Sheets / Excel | Atlassian skills `generate-status-report`, `jira-sprint-dashboard`, `catch-up` |
 
 Atlassian skills come with the [Atlassian plugin](01-jira-confluence/setup-skills.md). Our skills come with the [ba-skills plugin](ba-skills-plugin.md).
@@ -68,7 +68,7 @@ To show your manager that AI helps, track a few simple numbers for one month:
 
 | Measure | Example |
 | --- | --- |
-| Time to first draft | Stories for a feature: 3 hours → 45 minutes |
+| Time to first draft | Stories for a feature: from 3 hours to 45 minutes |
 | Rework | Stories sent back by developers or QA for missing details |
 | Coverage | Acceptance criteria with at least one error case |
 | Defects found in UAT vs in production | More found early is better |

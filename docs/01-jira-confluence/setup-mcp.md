@@ -103,7 +103,7 @@ Ask the agent:
 Which Atlassian sites and Jira projects can I access? Show only names and keys.
 ```
 
-✅ You should see your site and a list of projects.
+You should see your site and a list of projects.
 
 Then try Confluence:
 
@@ -113,7 +113,7 @@ List 5 Confluence spaces I can access.
 
 The agent may ask permission to use an Atlassian tool. Reading is safe, so you can choose **Yes**.
 
-❌ Not working? See [Troubleshooting](../troubleshooting.md#mcp-server-shows-failed-or-disconnected).
+Not working? See [Troubleshooting](../troubleshooting.md#mcp-server-shows-failed-or-disconnected).
 
 ---
 
@@ -140,4 +140,4 @@ Replace `YOURPROJ`, `YOURSPACE` and the site with your own values.
 
 ## Next step
 
-➡️ [Set up Atlassian Skills](setup-skills.md)
+[Set up Atlassian Skills](setup-skills.md)

@@ -1,12 +1,12 @@
 # Guides
 
-> 📖 **Website:** [thanhhienphung.github.io/ai-agent-playbook](https://thanhhienphung.github.io/ai-agent-playbook/) • **Source on GitHub:** [thanhhienphung/ai-agent-playbook](https://github.com/thanhhienphung/ai-agent-playbook)
+> **Website:** [thanhhienphung.github.io/ai-agent-playbook](https://thanhhienphung.github.io/ai-agent-playbook/), **Source on GitHub:** [thanhhienphung/ai-agent-playbook](https://github.com/thanhhienphung/ai-agent-playbook)
 
 Start from the top. Each guide is short and has numbered steps.
 
 ![Setup journey: Install, Connect, Add Skills, Ask](../assets/images/setup-journey.svg)
 
-## ★ Start here: the BA playbook
+## Start here: the BA playbook
 
 | Guide | What you learn | Time |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Start from the top. Each guide is short and has numbered steps.
 | Guide | What you learn | Time |
 | --- | --- | --- |
 | [Overview](03-google-workspace/README.md) | Gmail, Calendar, Drive, Docs, Sheets, Slides: which option fits you | 5 min |
-| [Set up Google connectors and MCP](03-google-workspace/setup.md) | Connect with Claude connectors, or with Google's official MCP servers | 10–30 min |
+| [Set up Google connectors and MCP](03-google-workspace/setup.md) | Connect with Claude connectors, or with Google's official MCP servers | 10 to 30 min |
 | [Prompts for BAs](03-google-workspace/prompts-for-ba.md) | Copy-paste prompts for email, documents, sheets and meetings | Reference |
 
 ## 4. Outlook and Microsoft 365

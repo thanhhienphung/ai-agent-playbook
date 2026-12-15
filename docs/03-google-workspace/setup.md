@@ -42,7 +42,7 @@ In a new chat, click the **+** button next to the message box, go to **Connector
 Find my 3 most recent emails about "<project name>" and summarize them in 3 bullet points. Do not reply.
 ```
 
-✅ You should see a short summary with links to the emails.
+You should see a short summary with links to the emails.
 
 ### Use the same connectors in Claude Code
 
@@ -56,8 +56,8 @@ To hide a connector in one project, select it in `/mcp` and turn it off. Source:
 
 ### For Team and Enterprise plans (admins)
 
-- **Claude Owner:** check **Organization settings → Connectors**. Many new organizations already have Gmail, Google Calendar and Google Drive turned on. If not, an Owner must turn them on before members can connect.
-- **Google Workspace admin:** if sign-in is blocked, trust the Claude app in the Google Admin console: **Security → Access and data control → API controls → Manage third-party app access → Add app → OAuth App Name**, search **Claude**, and set it to **Trusted**. It can take about 15 minutes to work.
+- **Claude Owner:** check **Organization settings > Connectors**. Many new organizations already have Gmail, Google Calendar and Google Drive turned on. If not, an Owner must turn them on before members can connect.
+- **Google Workspace admin:** if sign-in is blocked, trust the Claude app in the Google Admin console: **Security > Access and data control > API controls > Manage third-party app access > Add app > OAuth App Name**, search **Claude**, and set it to **Trusted**. It can take about 15 minutes to work.
 
 ---
 
@@ -103,7 +103,7 @@ Source: [Configure the Google Workspace MCP servers](https://developers.google.c
 **In the Claude app (tested by Google):**
 
 1. In the Google OAuth client, add this redirect URI: `https://claude.ai/api/mcp/auth_callback`
-2. In Claude, open **Settings → Connectors** (admins: **Admin settings → Connectors**) and click **Add custom connector**.
+2. In Claude, open **Settings > Connectors** (admins: **Admin settings > Connectors**) and click **Add custom connector**.
 3. **Name:** for example `Gmail`. **Remote MCP server URL:** the Gmail URL from the table.
 4. Open **Advanced settings** and paste your **OAuth client ID** and **OAuth client secret**. Click **Add**.
 5. Repeat for each product you need (Drive, Docs, Sheets...).
@@ -138,7 +138,7 @@ Use Gmail to find my 3 latest emails and show only the subject and sender.
 | Problem | Fix |
 | --- | --- |
 | Google says the app is blocked | Your Google Workspace admin must trust the Claude app (see Option A, admins). |
-| I do not see the Google connectors (Team / Enterprise) | Ask a Claude Owner to turn them on in **Organization settings → Connectors**. |
+| I do not see the Google connectors (Team / Enterprise) | Ask a Claude Owner to turn them on in **Organization settings > Connectors**. |
 | Connectors do not show in Claude Code | Make sure you signed in to Claude Code with your Claude account (not an API key), then check `/mcp`. |
 | Option B: "invalid token" | The OAuth client is missing **Use this client for an AI-powered agent**. Create a new client with it ticked. |
 | Option B: 401 or 403 errors right after adding | The server may show as connected before you finish signing in. Sign in from `/mcp` (Claude Code) or the connector page (Claude app). |
@@ -146,4 +146,4 @@ Use Gmail to find my 3 latest emails and show only the subject and sender.
 
 ## Next step
 
-➡️ [Prompts for BAs](prompts-for-ba.md)
+[Prompts for BAs](prompts-for-ba.md)

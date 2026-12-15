@@ -12,7 +12,8 @@
 
 ## Checklist
 
-- [ ] I used simple English and short sentences.
+- [ ] I used clear language and short sentences.
+- [ ] I used plain text: no emoji, arrow symbols or long dashes.
 - [ ] I explained new words or linked to the Glossary.
 - [ ] I tested the steps myself (or I wrote which steps I could not test).
 - [ ] There are no real tokens, passwords, emails, or company data.

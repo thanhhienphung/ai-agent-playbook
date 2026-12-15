@@ -63,4 +63,4 @@ For the full picture, from discovery to release, see the [BA playbook](../ba-pla
 
 ## Next step
 
-➡️ [Install Claude Code](install-claude-code.md)
+[Install Claude Code](install-claude-code.md)

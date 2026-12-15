@@ -95,9 +95,9 @@ More: [Claude in Chrome common problems](06-chrome-browser/setup.md#common-probl
 
 - Check the spelling. The format is `/plugin install <plugin>@<marketplace>`.
 - Add the marketplace first, then install:
-  - `/plugin marketplace add atlassian/atlassian-mcp-server` → `/plugin install atlassian@atlassian`
-  - `/plugin marketplace add anthropics/claude-plugins-official` → `/plugin install github@claude-plugins-official`
-  - `/plugin marketplace add thanhhienphung/ai-agent-playbook` → `/plugin install ba-skills@ai-agent-playbook`
+  - `/plugin marketplace add atlassian/atlassian-mcp-server`, then `/plugin install atlassian@atlassian`
+  - `/plugin marketplace add anthropics/claude-plugins-official`, then `/plugin install github@claude-plugins-official`
+  - `/plugin marketplace add thanhhienphung/ai-agent-playbook`, then `/plugin install ba-skills@ai-agent-playbook`
   - Figma (official): `/plugin install figma@claude-plugins-official`
 - If the short name fails, try the full link, for example `/plugin marketplace add https://github.com/anthropics/claude-plugins-official`.
 - Make sure Claude Code is up to date (`claude --version`, then see the [official docs](https://code.claude.com/docs/en/setup) to update).
@@ -121,6 +121,6 @@ You probably added the same server in two ways (for example the Atlassian plugin
 
 For example, you pasted it into a chat or pushed it to GitHub.
 
-1. **Revoke it now:** GitHub → **Settings** → **Developer settings** → **Personal access tokens** → delete the token.
+1. **Revoke it now:** GitHub > **Settings** > **Developer settings** > **Personal access tokens** > delete the token.
 2. Create a new token and save it again (see the [GitHub guide](02-github/setup-mcp.md)).
 3. **Tell your security team.** Deleting the message or commit is not enough, because copies may exist.

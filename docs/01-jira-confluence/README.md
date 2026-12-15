@@ -29,9 +29,9 @@ flowchart TD
 
 | Option | Best for | Gives you | Guide |
 | --- | --- | --- | --- |
-| **A. Claude app connector** | Non-technical users, no terminal | MCP | [Setup MCP → Option A](setup-mcp.md#option-a-claude-app-no-terminal) |
-| **B. Atlassian plugin** | Claude Code users (recommended) | MCP + ready-made Skills | [Setup MCP → Option B](setup-mcp.md#option-b-claude-code-with-the-atlassian-plugin-recommended) |
-| **C. Manual MCP** | People who want full control | MCP only | [Setup MCP → Option C](setup-mcp.md#option-c-claude-code-manual-mcp-only) |
+| **A. Claude app connector** | Non-technical users, no terminal | MCP | [Setup MCP, Option A](setup-mcp.md#option-a-claude-app-no-terminal) |
+| **B. Atlassian plugin** | Claude Code users (recommended) | MCP + ready-made Skills | [Setup MCP, Option B](setup-mcp.md#option-b-claude-code-with-the-atlassian-plugin-recommended) |
+| **C. Manual MCP** | People who want full control | MCP only | [Setup MCP, Option C](setup-mcp.md#option-c-claude-code-manual-mcp-only) |
 
 ## Guides in this section
 
