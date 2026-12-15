@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Step-by-step guides to use AI Agents in your daily Business Analyst work.<br>
-  Written in simple English for IT Business Analysts and non-technical people.</b>
+  For IT Business Analysts and non-technical teammates.</b>
 </p>
 
 <p align="center">

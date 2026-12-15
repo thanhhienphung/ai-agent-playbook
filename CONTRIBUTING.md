@@ -11,7 +11,7 @@ Thank you for helping! This playbook is for people who are **new to IT**. Every 
 
 ## Writing rules
 
-1. **Simple English.** Short sentences. One idea per sentence.
+1. **Clear language.** Short sentences. One idea per sentence. Common words over jargon.
 2. **Explain every new word** the first time you use it, or link to the [Glossary](docs/00-basics/glossary.md).
 3. **One action per step.** Tell the reader what they should see after each step.
 4. **No secrets.** Never put a real token, password, email, or company name in examples. Use `YOUR_TOKEN_HERE`, `your-site.atlassian.net`, `PROJ-123`.
