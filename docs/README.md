@@ -57,6 +57,14 @@ Start from the top. Each guide is short and has numbered steps.
 | [Set up Talk to Figma](05-figma/setup-talk-to-figma.md) | Connect Claude Code to your open Figma file, with no monthly tool-call limit | 15 min |
 | [Prompts for BAs](05-figma/prompts-for-ba.md) | Screen specs, missing states, design vs story checks | Reference |
 
+## 6. Claude in Chrome
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [Overview](06-chrome-browser/README.md) | What the browser can do for a BA, requirements, connector vs browser | 5 min |
+| [Set up Claude in Chrome](06-chrome-browser/setup.md) | Install the extension, `claude --chrome`, the `/chrome` menu, site permissions, safety | 10 min |
+| [Prompts for BAs](06-chrome-browser/prompts-for-ba.md) | UAT checks, bug reports with console errors, design checks, data collection | Reference |
+
 ## Help
 
 - [Troubleshooting](troubleshooting.md): common errors and how to fix them.

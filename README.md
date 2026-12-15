@@ -27,6 +27,7 @@
   <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/Outlook%20%2F%20Microsoft%20365-0078D4" alt="Outlook and Microsoft 365">
   <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white" alt="Figma">
+  <img src="https://img.shields.io/badge/Claude%20in%20Chrome-4285F4?logo=googlechrome&logoColor=white" alt="Claude in Chrome">
 </p>
 
 <p align="center">
@@ -134,6 +135,7 @@ Want GitHub too? Follow the [GitHub guide](docs/02-github/README.md). It shows h
 | 3 | **Google Workspace** (Gmail, Drive, Docs, Sheets, Calendar) | [Overview](docs/03-google-workspace/README.md) • [Set up](docs/03-google-workspace/setup.md) • [Prompts for BAs](docs/03-google-workspace/prompts-for-ba.md) | ✅ Ready |
 | 4 | **Outlook and Microsoft 365** (Outlook, OneDrive, SharePoint, Teams) | [Overview](docs/04-microsoft-365/README.md) • [Set up](docs/04-microsoft-365/setup.md) • [Prompts for BAs](docs/04-microsoft-365/prompts-for-ba.md) | ✅ Ready |
 | 5 | **Figma** (read screens, screen specs, design vs story) | [Overview](docs/05-figma/README.md) • [Set up Talk to Figma](docs/05-figma/setup-talk-to-figma.md) • [Prompts for BAs](docs/05-figma/prompts-for-ba.md) | ✅ Ready |
+| 6 | **Claude in Chrome** (`/chrome`: test web apps, bug reports, web tools with no connector) | [Overview](docs/06-chrome-browser/README.md) • [Set up](docs/06-chrome-browser/setup.md) • [Prompts for BAs](docs/06-chrome-browser/prompts-for-ba.md) | ✅ Ready |
 | — | **Help** | [Troubleshooting](docs/troubleshooting.md) | ✅ Ready |
 | … | More topics | Coming soon | 🚧 Planned |
 
@@ -171,6 +173,7 @@ ai-agent-playbook/
 │   ├── 03-google-workspace/   # Gmail, Drive, Docs, Sheets, Calendar
 │   ├── 04-microsoft-365/      # Outlook, OneDrive, SharePoint, Teams
 │   ├── 05-figma/              # Talk to Figma MCP + screen specs
+│   ├── 06-chrome-browser/     # Claude in Chrome (/chrome)
 │   ├── ba-skills-plugin.md    # The plugin built in this repo
 │   └── troubleshooting.md
 ├── skills/                    # Example skills (SKILL.md files)
@@ -194,6 +197,7 @@ ai-agent-playbook/
 - [x] Example BA skills
 - [x] Outlook and Microsoft 365: Outlook, OneDrive, SharePoint, Teams
 - [x] Figma: Talk to Figma MCP and the figma-screen-spec skill
+- [x] Claude in Chrome: browser testing and web tools from Claude Code
 - [ ] More tools and topics (coming soon)
 
 Have an idea? [Open a guide request](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose).
