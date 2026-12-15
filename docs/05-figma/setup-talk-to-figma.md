@@ -64,7 +64,7 @@ cd cursor-talk-to-figma-mcp
 bun install
 ```
 
-No Git? On the [project page](https://github.com/grab/cursor-talk-to-figma-mcp) click **Code → Download ZIP**, unzip it, open a terminal in that folder, and run `bun install`.
+No Git? On the [project page](https://github.com/grab/cursor-talk-to-figma-mcp) click **Code > Download ZIP**, unzip it, open a terminal in that folder, and run `bun install`.
 
 ## Step 3: Start the relay server
 
@@ -128,12 +128,12 @@ Read my current selection in Figma and describe this screen:
 its purpose, every field and button, and the texts shown.
 ```
 
-If Claude describes your screen, you are ready. 🎉
+If Claude describes your screen, you are ready.
 
 ## Every day after setup
 
 1. Run `bun socket` in the project folder (keep it open).
-2. Open your Figma file and run the plugin → **Connect** → copy the channel name.
+2. Open your Figma file and run the plugin, click **Connect**, and copy the channel name.
 3. In Claude Code: "Join channel `<name>`".
 
 The channel name changes each time the plugin connects.
@@ -158,7 +158,7 @@ For BA work, install the **[`figma-screen-spec`](../../skills/figma-screen-spec/
 ## Safety
 
 - **Community project.** Talk to Figma is not made or supported by Figma or Anthropic. Read the [project page](https://github.com/grab/cursor-talk-to-figma-mcp) before you use it at work, and follow your company's rules.
-- **Changes are real.** Claude can change, move and delete layers. Work on a copy, keep Claude asking before each change (do not turn on auto-approve), and use **File → Show version history** in Figma to go back if needed.
+- **Changes are real.** Claude can change, move and delete layers. Work on a copy, keep Claude asking before each change (do not turn on auto-approve), and use **File > Show version history** in Figma to go back if needed.
 - **Keep it local.** The relay server runs on `localhost`. Do not change it to accept connections from other computers.
 - **Analytics.** The plugin sends anonymous usage data (plugin opens, command names, success or error) to Google Analytics. Its page says no file content or personal data is collected.
 - **Stop when done.** Press `Ctrl + C` in the `bun socket` window and close the plugin.
@@ -194,4 +194,4 @@ Remember the limits: Starter plans and View or Collab seats get **up to 20 tool 
 
 ## Next step
 
-➡️ [Prompts for BAs](prompts-for-ba.md)
+[Prompts for BAs](prompts-for-ba.md)

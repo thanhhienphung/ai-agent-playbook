@@ -30,7 +30,7 @@ See all details in [Example skills](../../skills/README.md). To update, turn off
 
 ## Option B: Copy a skill by hand
 
-1. On this repository's GitHub page, click **Code → Download ZIP**, and unzip it.
+1. On this repository's GitHub page, click **Code > Download ZIP**, and unzip it.
 2. Open the `skills` folder and copy a skill folder (for example `pr-explainer`) to:
    - **Windows:** `C:\Users\<your-name>\.claude\skills\`
    - **macOS / Linux:** `~/.claude/skills/`
@@ -75,4 +75,4 @@ Use the release-notes-writer skill for PRs merged in owner/repo since 1 December
 
 ## Next step
 
-➡️ [Prompts for BAs](prompts-for-ba.md)
+[Prompts for BAs](prompts-for-ba.md)

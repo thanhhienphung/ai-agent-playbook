@@ -19,12 +19,12 @@
 A *fine-grained* token lets you choose exactly which repositories and actions are allowed. This is the safest type.
 
 1. Open **<https://github.com/settings/personal-access-tokens/new>**
-   (or: your avatar → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**).
+   (or: your avatar > **Settings** > **Developer settings** > **Personal access tokens** > **Fine-grained tokens** > **Generate new token**).
 2. **Token name:** `claude-code-mcp`
 3. **Expiration:** 30 or 90 days. (Short is safer. You can make a new one later.)
 4. **Resource owner:** you, or your company's organization. Some organizations need an admin to approve the token.
 5. **Repository access:** choose **Only select repositories**, then pick the repositories you need.
-6. **Permissions → Repository permissions.** Start small:
+6. **Permissions > Repository permissions.** Start small:
 
    | Permission | Level | Why |
    | --- | --- | --- |
@@ -154,9 +154,9 @@ Who am I on GitHub? Show only my username.
 List the 5 repositories I can access that were updated most recently.
 ```
 
-✅ You should see your username and a list of repositories.
+You should see your username and a list of repositories.
 
-❌ Not working? See [Troubleshooting](../troubleshooting.md#github-401-or-403-error).
+Not working? See [Troubleshooting](../troubleshooting.md#github-401-or-403-error).
 
 ---
 
@@ -164,4 +164,4 @@ List the 5 repositories I can access that were updated most recently.
 
 ## Next step
 
-➡️ [Set up Skills for GitHub](setup-skills.md)
+[Set up Skills for GitHub](setup-skills.md)

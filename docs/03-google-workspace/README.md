@@ -18,8 +18,8 @@ flowchart TD
 
 | Option | Best for | You need | Guide |
 | --- | --- | --- | --- |
-| **A. Claude connectors** | Most people. No terminal. | A Claude account and a Google account | [Setup → Option A](setup.md#option-a-claude-connectors-for-google-recommended) |
-| **B. Google Workspace MCP servers** | IT teams that want full control, or other AI tools | A Google Cloud project and an OAuth client | [Setup → Option B](setup.md#option-b-googles-official-workspace-mcp-servers-advanced) |
+| **A. Claude connectors** | Most people. No terminal. | A Claude account and a Google account | [Setup, Option A](setup.md#option-a-claude-connectors-for-google-recommended) |
+| **B. Google Workspace MCP servers** | IT teams that want full control, or other AI tools | A Google Cloud project and an OAuth client | [Setup, Option B](setup.md#option-b-googles-official-workspace-mcp-servers-advanced) |
 
 > [!TIP]
 > **Claude Code users:** if you sign in to Claude Code with your Claude account, the connectors you add in the Claude app (Option A) are **automatically available** in Claude Code. You do not need to set them up twice.

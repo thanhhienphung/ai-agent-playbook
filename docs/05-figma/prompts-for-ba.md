@@ -3,7 +3,7 @@
 Copy, paste and change the parts in `<angle brackets>`. These prompts work with [Talk to Figma](setup-talk-to-figma.md) and with the official Figma MCP server.
 
 > [!TIP]
-> With Talk to Figma, first **select** the frames in Figma, then ask. With the official server, paste a link to the frame instead (right-click the frame → **Copy link to selection**).
+> With Talk to Figma, first **select** the frames in Figma, then ask. With the official server, paste a link to the frame instead (right-click the frame and choose **Copy link to selection**).
 
 ## Read and understand
 

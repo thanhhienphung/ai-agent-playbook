@@ -32,7 +32,7 @@ Test it with a read-only question:
 Find my 3 most recent Outlook emails about "<project name>" and summarize them. Do not reply.
 ```
 
-✅ You should see a short summary.
+You should see a short summary.
 
 ## Step 3: Choose what Claude may do without asking
 
@@ -60,7 +60,7 @@ Source: [Claude Code MCP docs](https://code.claude.com/docs/en/mcp).
 
 Send this section to your IT team. A work account cannot connect until these steps are done.
 
-**1. Claude Owner (Team and Enterprise plans):** go to **Organization settings → Connectors**, click **+ Add → All available**, find **Microsoft 365**, and add it for your team.
+**1. Claude Owner (Team and Enterprise plans):** go to **Organization settings > Connectors**, click **+ Add > All available**, find **Microsoft 365**, and add it for your team.
 
 **2. Microsoft Entra Global Administrator:** give one-time consent for the whole company (tenant). The easiest way: the admin connects Microsoft 365 in Claude, chooses **Work or school account**, signs in, and ticks the box to **consent on behalf of the organization**. A manual option (Microsoft Graph Explorer) is in Anthropic's guide.
 
@@ -68,8 +68,8 @@ The connector adds two apps to your tenant: **M365 MCP Client for Claude** and *
 
 **3. Optional controls:**
 
-- **Limit who can connect:** in the Microsoft Entra admin center, open **Enterprise applications** → each of the two apps → **Properties** → set **Assignment required?** to **Yes**, then assign users or groups.
-- **Limit what Claude can do:** in Claude **Organization settings → Connectors → Microsoft 365**, set each tool to **Always allow**, **Always ask** or **Blocked**.
+- **Limit who can connect:** in the Microsoft Entra admin center, open **Enterprise applications** > each of the two apps > **Properties** > set **Assignment required?** to **Yes**, then assign users or groups.
+- **Limit what Claude can do:** in Claude **Organization settings > Connectors > Microsoft 365**, set each tool to **Always allow**, **Always ask** or **Blocked**.
 - **Teams meeting transcripts:** a Teams admin must allow Microsoft Graph access to transcripts in the Teams admin center.
 
 Full admin guides (Anthropic): [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) and [Set up Microsoft 365 for your organization](https://claude.com/docs/connectors/microsoft/365-setup).
@@ -88,7 +88,7 @@ Full admin guides (Anthropic): [Set up the Microsoft 365 connector](https://supp
 | Problem | Fix |
 | --- | --- |
 | "Need admin approval" when you sign in | Your Microsoft Entra admin has not approved the connector yet. Send them the [admin section](#for-it-admins-one-time-setup). |
-| I cannot find Microsoft 365 (Team / Enterprise plan) | A Claude Owner must add it in **Organization settings → Connectors**. |
+| I cannot find Microsoft 365 (Team / Enterprise plan) | A Claude Owner must add it in **Organization settings > Connectors**. |
 | My Outlook.com account does not work on a Team plan | Team and Enterprise plans support work or school accounts only. |
 | Claude cannot read Teams meeting transcripts | A Teams admin must allow transcript access for Microsoft Graph. |
 | Sending an email with an attachment fails | The write tools do not support attachments. Send attachments yourself. |
@@ -100,4 +100,4 @@ For other AI tools or special needs, there are community MCP servers for Microso
 
 ## Next step
 
-➡️ [Prompts for BAs](prompts-for-ba.md)
+[Prompts for BAs](prompts-for-ba.md)

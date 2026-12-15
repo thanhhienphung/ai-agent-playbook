@@ -4,9 +4,9 @@
 
 GitHub is where developers keep the code and talk about changes. As a BA, you often need to know:
 
-- **What is being built right now?** → open Pull Requests (PRs)
-- **What was released?** → merged PRs and releases
-- **What problems are reported?** → issues
+- **What is being built right now?** Open Pull Requests (PRs)
+- **What was released?** Merged PRs and releases
+- **What problems are reported?** Issues
 
 Reading code is hard. An AI Agent connected to GitHub can **read it for you and explain it in plain English**:
 
@@ -33,8 +33,8 @@ flowchart LR
 
 | Option | Best for | Guide |
 | --- | --- | --- |
-| **A. Official GitHub plugin** | Most people. One command. | [Setup MCP → Option A](setup-mcp.md#option-a-official-github-plugin-recommended) |
-| **B. Manual `.mcp.json`** | Sharing the setup with a team in one folder | [Setup MCP → Option B](setup-mcp.md#option-b-manual-mcpjson-file) |
+| **A. Official GitHub plugin** | Most people. One command. | [Setup MCP, Option A](setup-mcp.md#option-a-official-github-plugin-recommended) |
+| **B. Manual `.mcp.json`** | Sharing the setup with a team in one folder | [Setup MCP, Option B](setup-mcp.md#option-b-manual-mcpjson-file) |
 
 > [!NOTE]
 > **Claude app users:** the Claude app can attach files from a GitHub repository to a chat. For full agent actions (read PRs, create issues), use Claude Code as shown here. GitHub's own notes on Claude apps are in the [official install guide](https://github.com/github/github-mcp-server/blob/main/docs/installation-guides/install-claude.md).

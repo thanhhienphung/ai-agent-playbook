@@ -108,11 +108,11 @@ When you run `/clear`, the Chrome tab group of that session is closed.
 
 | Problem or message | Fix |
 | --- | --- |
-| "Browser extension is not connected" | Check Chrome is open and the extension is signed in. Run `/chrome` → **Reconnect extension**. If your company uses an IP allowlist, ask IT to allow `bridge.claudeusercontent.com`. |
+| "Browser extension is not connected" | Check Chrome is open and the extension is signed in. Run `/chrome` and choose **Reconnect extension**. If your company uses an IP allowlist, ask IT to allow `bridge.claudeusercontent.com`. |
 | `/chrome` shows the extension as "Not detected" | Install or turn on the extension at `chrome://extensions`, then restart Chrome and Claude Code. |
-| It worked, then stopped | The extension went idle. Run `/chrome` → **Reconnect extension**. |
+| It worked, then stopped | The extension went idle. Run `/chrome` and choose **Reconnect extension**. |
 | "No tab available" | Ask Claude to open a new tab and try again. |
-| "Receiving end does not exist" | Run `/chrome` → **Reconnect extension**. |
+| "Receiving end does not exist" | Run `/chrome` and choose **Reconnect extension**. |
 | "No browsers are connected" | Check Chrome is running and signed in, and your network allows `bridge.claudeusercontent.com`. |
 | Wrong account or organization | The extension and Claude Code must use the same organization. Check `/status`. |
 | Claude is stuck on a page | A pop-up may block it. Close the pop-up yourself, or ask for a new tab. |
@@ -122,4 +122,4 @@ More: [Use Claude Code with Chrome](https://code.claude.com/docs/en/chrome) (off
 
 ## Next step
 
-➡️ [Prompts for BAs](prompts-for-ba.md)
+[Prompts for BAs](prompts-for-ba.md)

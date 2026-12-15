@@ -49,9 +49,9 @@ Wait until it finishes. You do not need administrator rights.
 claude --version
 ```
 
-✅ You should see a version number, for example `2.x.x`.
+You should see a version number, for example `2.x.x`.
 
-❌ If you see `claude is not recognized` or `command not found`, see [Troubleshooting](../troubleshooting.md#claude-command-not-found).
+If you see `claude is not recognized` or `command not found`, see [Troubleshooting](../troubleshooting.md#claude-command-not-found).
 
 ## Step 4: Make a work folder and start Claude Code
 
@@ -79,7 +79,7 @@ Type this and press **Enter**:
 Hello! In simple words, what can you help me with as a Business Analyst?
 ```
 
-🎉 If you get an answer, Claude Code is ready.
+If you get an answer, Claude Code is ready.
 
 ## Good to know
 
@@ -105,5 +105,5 @@ The Claude desktop app also includes Claude Code. See the [official docs](https:
 
 ## Next step
 
-- ➡️ [Connect Jira and Confluence](../01-jira-confluence/README.md)
-- ➡️ [Connect GitHub](../02-github/README.md)
+- [Connect Jira and Confluence](../01-jira-confluence/README.md)
+- [Connect GitHub](../02-github/README.md)

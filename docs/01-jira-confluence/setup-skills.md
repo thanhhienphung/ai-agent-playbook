@@ -72,7 +72,7 @@ Or type `/plugin` to see your installed plugins.
 
 You can copy single skills by hand.
 
-1. Open the [Atlassian repository](https://github.com/atlassian/atlassian-mcp-server), click **Code → Download ZIP**, and unzip it.
+1. Open the [Atlassian repository](https://github.com/atlassian/atlassian-mcp-server), click **Code > Download ZIP**, and unzip it.
 2. Open the `skills` folder. Pick a skill folder, for example `spec-to-backlog`.
 3. Copy the **whole folder** to your personal skills folder:
    - **Windows:** `C:\Users\<your-name>\.claude\skills\`
@@ -109,4 +109,4 @@ This repository has example skills for BAs, like **user-story-writer**. See [Exa
 
 ## Next step
 
-➡️ [Prompts for BAs](prompts-for-ba.md)
+[Prompts for BAs](prompts-for-ba.md)

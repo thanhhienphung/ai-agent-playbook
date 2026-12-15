@@ -9,7 +9,7 @@
 Anthropic's documentation describes Claude Code like this:
 
 > "Claude Code is the layer around the model that provides the tools and manages the context the model sees. This surrounding layer is what the term **agentic harness** refers to."
-> — [How Claude Code works](https://code.claude.com/docs/en/how-claude-code-works)
+> Source: [How Claude Code works](https://code.claude.com/docs/en/how-claude-code-works)
 
 A simple way to picture it:
 
@@ -72,4 +72,4 @@ Then press **Shift + Tab** and watch the mode name change at the bottom of the s
 
 ## Next step
 
-➡️ [Glossary](glossary.md) • [Connect Jira and Confluence](../01-jira-confluence/README.md) • [Connect GitHub](../02-github/README.md)
+[Glossary](glossary.md), [Connect Jira and Confluence](../01-jira-confluence/README.md), [Connect GitHub](../02-github/README.md)
