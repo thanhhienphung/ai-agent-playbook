@@ -9,15 +9,18 @@ A **skill** is a folder with a `SKILL.md` file. It teaches the AI Agent how to d
 | [`user-story-writer`](user-story-writer/SKILL.md) | Turns a requirement into user stories with Given / When / Then acceptance criteria. Can create them in Jira after you approve. | Atlassian MCP (optional) |
 | [`pr-explainer`](pr-explainer/SKILL.md) | Explains a GitHub Pull Request in plain English for non-technical readers. | GitHub MCP |
 | [`release-notes-writer`](release-notes-writer/SKILL.md) | Writes release notes from merged PRs and/or Jira tickets. | GitHub MCP, Atlassian MCP (optional) |
+| [`figma-screen-spec`](figma-screen-spec/SKILL.md) | Turns Figma screens into a screen spec: elements, fields and rules, states, navigation, open questions. | [Talk to Figma](../docs/05-figma/setup-talk-to-figma.md) or the official Figma MCP |
 
 ## Install
 
-**As a plugin (recommended).** These skills are packaged as the `ba-skills` plugin ([plugin guide](../docs/ba-skills-plugin.md)). Inside Claude Code:
+**As a plugin (recommended).** Inside Claude Code:
 
 ```text
 /plugin marketplace add thanhhienphung/ai-agent-playbook
 /plugin install ba-skills@ai-agent-playbook
 ```
+
+See the [ba-skills plugin guide](../docs/ba-skills-plugin.md) to update, turn off or share the plugin.
 
 **By hand.** Copy a skill folder to `~/.claude/skills/` (Windows: `C:\Users\<your-name>\.claude\skills\`), then restart Claude Code.
 

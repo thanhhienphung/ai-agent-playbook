@@ -1,7 +1,7 @@
 {
   "name": "ba-skills",
-  "description": "Skills for Business Analysts: write user stories, explain Pull Requests in plain English, and write release notes.",
-  "version": "0.2.0",
+  "description": "Skills for Business Analysts: write user stories, explain Pull Requests in plain English, write release notes, and turn Figma screens into screen specs.",
+  "version": "0.3.0",
   "author": {
     "name": "Hien Phung"
   },
