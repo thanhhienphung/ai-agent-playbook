@@ -74,7 +74,7 @@ Or in the terminal: `claude plugin update ba-skills@ai-agent-playbook`.
 
 ## Turn off or remove
 
-| I want to... | Inside Claude Code | In the terminal |
+| Goal | Inside Claude Code | In the terminal |
 | --- | --- | --- |
 | Turn it off for a while | `/plugin disable` (choose `ba-skills`) | `claude plugin disable ba-skills@ai-agent-playbook` |
 | Turn it back on | `/plugin enable` | `claude plugin enable ba-skills@ai-agent-playbook` |

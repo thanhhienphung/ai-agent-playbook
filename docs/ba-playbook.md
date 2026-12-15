@@ -33,7 +33,7 @@ Atlassian skills come with the [Atlassian plugin](01-jira-confluence/setup-skill
 
 You do not need everything on day one. Pick by what you do most:
 
-| If you mostly... | Set up first | Time |
+| What you do most | Set up first | Time |
 | --- | --- | --- |
 | Write stories and specs | [Claude Code](00-basics/install-claude-code.md) + [Jira and Confluence](01-jira-confluence/README.md) + [ba-skills](ba-skills-plugin.md) | 30 min |
 | Work with designers | + [Figma](05-figma/README.md) | +15 min |

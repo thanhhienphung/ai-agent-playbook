@@ -73,7 +73,7 @@ Not sure where to start? The **[BA playbook](docs/ba-playbook.md)** maps each pr
 
 ## Who is this for?
 
-| You are... | This playbook helps you... |
+| Role | How this playbook helps |
 | --- | --- |
 | An **IT Business Analyst** (fresher or senior) | Write stories, read specs, designs and PRs, test web apps, and make reports faster |
 | A **non-technical** teammate (PO, PM, QA, ops) | Get answers from Jira, Confluence, GitHub, email and documents in plain English |
