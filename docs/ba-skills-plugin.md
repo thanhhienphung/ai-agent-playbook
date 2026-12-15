@@ -16,10 +16,10 @@ This repository includes a ready-to-install **Claude Code plugin** called **`ba-
 
 | Skill | What it does | Works best with | Run it directly |
 | --- | --- | --- | --- |
-| [`user-story-writer`](../skills/user-story-writer/SKILL.md) | Requirement → user stories with Given / When / Then acceptance criteria. Can create them in Jira after you approve. | Atlassian MCP (optional) | `/ba-skills:user-story-writer` |
+| [`user-story-writer`](../skills/user-story-writer/SKILL.md) | Turns a requirement into user stories with Given / When / Then acceptance criteria. Can create them in Jira after you approve. | Atlassian MCP (optional) | `/ba-skills:user-story-writer` |
 | [`pr-explainer`](../skills/pr-explainer/SKILL.md) | Explains a GitHub Pull Request in plain English. | GitHub MCP | `/ba-skills:pr-explainer` |
-| [`release-notes-writer`](../skills/release-notes-writer/SKILL.md) | Merged PRs and Jira tickets → release notes for customers or managers. | GitHub MCP, Atlassian MCP (optional) | `/ba-skills:release-notes-writer` |
-| [`figma-screen-spec`](../skills/figma-screen-spec/SKILL.md) | Figma screens → screen spec with fields, rules, states and open questions. | [Talk to Figma](05-figma/setup-talk-to-figma.md) or the official Figma MCP | `/ba-skills:figma-screen-spec` |
+| [`release-notes-writer`](../skills/release-notes-writer/SKILL.md) | Turns merged PRs and Jira tickets into release notes for customers or managers. | GitHub MCP, Atlassian MCP (optional) | `/ba-skills:release-notes-writer` |
+| [`figma-screen-spec`](../skills/figma-screen-spec/SKILL.md) | Turns Figma screens into a screen spec with fields, rules, states and open questions. | [Talk to Figma](05-figma/setup-talk-to-figma.md) or the official Figma MCP | `/ba-skills:figma-screen-spec` |
 
 Plugin skills get the plugin name in front (`ba-skills:`), so they never clash with skills from other plugins.
 

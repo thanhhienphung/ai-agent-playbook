@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  📖 <b>Read online:</b> <a href="https://thanhhienphung.github.io/ai-agent-playbook/">thanhhienphung.github.io/ai-agent-playbook</a>
+  <b>Read online:</b> <a href="https://thanhhienphung.github.io/ai-agent-playbook/">thanhhienphung.github.io/ai-agent-playbook</a>
 </p>
 
 <p align="center">
@@ -31,11 +31,11 @@
 </p>
 
 <p align="center">
-  <a href="#quick-start">Quick start</a> •
-  <a href="docs/ba-playbook.md">BA playbook</a> •
-  <a href="#guides">Guides</a> •
-  <a href="#example-skills">Example skills</a> •
-  <a href="#contributing">Contributing</a> •
+  <a href="#quick-start">Quick start</a> |
+  <a href="docs/ba-playbook.md">BA playbook</a> |
+  <a href="#guides">Guides</a> |
+  <a href="#example-skills">Example skills</a> |
+  <a href="#contributing">Contributing</a> |
   <a href="#license">License</a>
 </p>
 
@@ -132,16 +132,16 @@ Want GitHub too? Follow the [GitHub guide](docs/02-github/README.md). It shows h
 
 | # | Topic | Guides | Status |
 | --- | --- | --- | --- |
-| ★ | **BA playbook** (start here) | [AI Agents across the delivery lifecycle](docs/ba-playbook.md) | ✅ Ready |
-| 0 | **Basics** | [What is an AI Agent?](docs/00-basics/what-is-an-ai-agent.md) • [Claude Code harness](docs/00-basics/claude-code-harness.md) • [Glossary](docs/00-basics/glossary.md) • [Install Claude Code](docs/00-basics/install-claude-code.md) | ✅ Ready |
-| 1 | **Jira and Confluence** | [Overview](docs/01-jira-confluence/README.md) • [Set up MCP](docs/01-jira-confluence/setup-mcp.md) • [Set up Skills](docs/01-jira-confluence/setup-skills.md) • [Prompts for BAs](docs/01-jira-confluence/prompts-for-ba.md) | ✅ Ready |
-| 2 | **GitHub** | [Overview](docs/02-github/README.md) • [Set up MCP](docs/02-github/setup-mcp.md) • [Set up Skills](docs/02-github/setup-skills.md) • [Prompts for BAs](docs/02-github/prompts-for-ba.md) | ✅ Ready |
-| 3 | **Google Workspace** (Gmail, Drive, Docs, Sheets, Calendar) | [Overview](docs/03-google-workspace/README.md) • [Set up](docs/03-google-workspace/setup.md) • [Prompts for BAs](docs/03-google-workspace/prompts-for-ba.md) | ✅ Ready |
-| 4 | **Outlook and Microsoft 365** (Outlook, OneDrive, SharePoint, Teams) | [Overview](docs/04-microsoft-365/README.md) • [Set up](docs/04-microsoft-365/setup.md) • [Prompts for BAs](docs/04-microsoft-365/prompts-for-ba.md) | ✅ Ready |
-| 5 | **Figma** (read screens, screen specs, design vs story) | [Overview](docs/05-figma/README.md) • [Set up Talk to Figma](docs/05-figma/setup-talk-to-figma.md) • [Prompts for BAs](docs/05-figma/prompts-for-ba.md) | ✅ Ready |
-| 6 | **Claude in Chrome** (`/chrome`: test web apps, bug reports, web tools with no connector) | [Overview](docs/06-chrome-browser/README.md) • [Set up](docs/06-chrome-browser/setup.md) • [Prompts for BAs](docs/06-chrome-browser/prompts-for-ba.md) | ✅ Ready |
-| — | **Help** | [Troubleshooting](docs/troubleshooting.md) | ✅ Ready |
-| … | More topics | Coming soon | 🚧 Planned |
+| Start | **BA playbook** | [AI Agents across the delivery lifecycle](docs/ba-playbook.md) | Ready |
+| 0 | **Basics** | [What is an AI Agent?](docs/00-basics/what-is-an-ai-agent.md), [Claude Code harness](docs/00-basics/claude-code-harness.md), [Glossary](docs/00-basics/glossary.md), [Install Claude Code](docs/00-basics/install-claude-code.md) | Ready |
+| 1 | **Jira and Confluence** | [Overview](docs/01-jira-confluence/README.md), [Set up MCP](docs/01-jira-confluence/setup-mcp.md), [Set up Skills](docs/01-jira-confluence/setup-skills.md), [Prompts for BAs](docs/01-jira-confluence/prompts-for-ba.md) | Ready |
+| 2 | **GitHub** | [Overview](docs/02-github/README.md), [Set up MCP](docs/02-github/setup-mcp.md), [Set up Skills](docs/02-github/setup-skills.md), [Prompts for BAs](docs/02-github/prompts-for-ba.md) | Ready |
+| 3 | **Google Workspace** (Gmail, Drive, Docs, Sheets, Calendar) | [Overview](docs/03-google-workspace/README.md), [Set up](docs/03-google-workspace/setup.md), [Prompts for BAs](docs/03-google-workspace/prompts-for-ba.md) | Ready |
+| 4 | **Outlook and Microsoft 365** (Outlook, OneDrive, SharePoint, Teams) | [Overview](docs/04-microsoft-365/README.md), [Set up](docs/04-microsoft-365/setup.md), [Prompts for BAs](docs/04-microsoft-365/prompts-for-ba.md) | Ready |
+| 5 | **Figma** (read screens, screen specs, design vs story) | [Overview](docs/05-figma/README.md), [Set up Talk to Figma](docs/05-figma/setup-talk-to-figma.md), [Prompts for BAs](docs/05-figma/prompts-for-ba.md) | Ready |
+| 6 | **Claude in Chrome** (`/chrome`: test web apps, bug reports, web tools with no connector) | [Overview](docs/06-chrome-browser/README.md), [Set up](docs/06-chrome-browser/setup.md), [Prompts for BAs](docs/06-chrome-browser/prompts-for-ba.md) | Ready |
+| Help | **Troubleshooting** | [Common problems and fixes](docs/troubleshooting.md) | Ready |
+| Next | **More topics** | Coming soon | Planned |
 
 All guides in one place: [docs/](docs/README.md).
 
@@ -151,10 +151,10 @@ Ready-to-use skills for BAs, in the [`skills/`](skills/README.md) folder:
 
 | Skill | What it does |
 | --- | --- |
-| [`user-story-writer`](skills/user-story-writer/SKILL.md) | Requirement → user stories + Given / When / Then acceptance criteria (optional: create in Jira) |
+| [`user-story-writer`](skills/user-story-writer/SKILL.md) | Turns a requirement into user stories with Given / When / Then acceptance criteria, and can create them in Jira |
 | [`pr-explainer`](skills/pr-explainer/SKILL.md) | Explains a GitHub Pull Request in plain English for non-technical readers |
-| [`release-notes-writer`](skills/release-notes-writer/SKILL.md) | Merged PRs / Jira tickets → release notes for customers or managers |
-| [`figma-screen-spec`](skills/figma-screen-spec/SKILL.md) | Figma screens → screen spec with fields, rules, states and open questions |
+| [`release-notes-writer`](skills/release-notes-writer/SKILL.md) | Turns merged PRs and Jira tickets into release notes for customers or managers |
+| [`figma-screen-spec`](skills/figma-screen-spec/SKILL.md) | Turns Figma screens into a screen spec with fields, rules, states and open questions |
 
 Install them all in Claude Code:
 
@@ -232,9 +232,9 @@ This playbook **links to and builds on** these open-source projects instead of c
 | [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | MIT | Community option for Jira / Confluence Server and Data Center |
 | [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | MIT | Community option for Microsoft 365 (mentioned, not required) |
 | [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | MIT | Talk to Figma: MCP server and Figma plugin used in the Figma guide |
-| [Model Context Protocol](https://modelcontextprotocol.io) | — | The open standard behind MCP |
+| [Model Context Protocol](https://modelcontextprotocol.io) | Open standard | The open standard behind MCP |
 | [Contributor Covenant](https://www.contributor-covenant.org/) | CC BY 4.0 | Base of our Code of Conduct |
-| [Shields.io](https://shields.io) | — | Badges |
+| [Shields.io](https://shields.io) | Service | Badges |
 
 ## Disclaimer
 
@@ -251,6 +251,6 @@ Third-party projects linked above keep their own licenses.
 ---
 
 <p align="center">
-  If this playbook helps you, please give it a ⭐ so more people can find it.<br>
-  <a href="https://thanhhienphung.github.io/ai-agent-playbook/">Website</a> • <a href="https://github.com/thanhhienphung/ai-agent-playbook">GitHub repository</a>
+  If this playbook helps you, please give it a star on GitHub so more people can find it.<br>
+  <a href="https://thanhhienphung.github.io/ai-agent-playbook/">Website</a> | <a href="https://github.com/thanhhienphung/ai-agent-playbook">GitHub repository</a>
 </p>
