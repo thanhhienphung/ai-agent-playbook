@@ -30,6 +30,14 @@ Start from the top. Each guide is short and has numbered steps.
 | [Set up Skills for GitHub](02-github/setup-skills.md) | Install the example skills from this repo | 10 min |
 | [Prompts for BAs](02-github/prompts-for-ba.md) | Copy-paste prompts to read PRs, issues and releases | Reference |
 
+## 3. Google Workspace
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [Overview](03-google-workspace/README.md) | Gmail, Calendar, Drive, Docs, Sheets, Slides: which option fits you | 5 min |
+| [Set up Google connectors and MCP](03-google-workspace/setup.md) | Connect with Claude connectors, or with Google's official MCP servers | 10–30 min |
+| [Prompts for BAs](03-google-workspace/prompts-for-ba.md) | Copy-paste prompts for email, documents, sheets and meetings | Reference |
+
 ## Help
 
 - [Troubleshooting](troubleshooting.md): common errors and how to fix them.
