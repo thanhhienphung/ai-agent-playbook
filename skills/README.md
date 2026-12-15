@@ -24,7 +24,7 @@ See the [ba-skills plugin guide](../docs/ba-skills-plugin.md) to update, turn of
 
 **By hand.** Copy a skill folder to `~/.claude/skills/` (Windows: `C:\Users\<your-name>\.claude\skills\`), then restart Claude Code.
 
-**Claude app.** Zip the skill folder and upload it in **Settings → Skills**. See [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
+**Claude app.** Zip the skill folder and upload it in **Settings > Skills**. See [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
 
 ## Make your own skill
 

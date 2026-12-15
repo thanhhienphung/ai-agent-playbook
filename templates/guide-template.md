@@ -4,7 +4,8 @@ How to use this template:
 2. Replace everything in <angle brackets>.
 3. Keep sentences short. Explain new words or link to docs/00-basics/glossary.md
 4. Never use real tokens, passwords, emails or company names in examples.
-5. Add the new guide to docs/README.md and to the Guides table in README.md.
+5. Use plain text: no emoji, arrow symbols or long dashes. Write menu paths as Settings > Connectors.
+6. Add the new guide to docs/README.md and to the Guides table in README.md.
 -->
 
 # <Set up / Use> <Tool name> with an AI Agent
@@ -26,7 +27,7 @@ How to use this template:
 1. <One action per line.>
 2. <...>
 
-✅ You should see: <what success looks like>.
+You should see: <what success looks like>.
 
 ## Step 2: <Action>
 
@@ -34,7 +35,7 @@ How to use this template:
 <command or prompt to copy>
 ```
 
-✅ You should see: <...>.
+You should see: <...>.
 
 ## Test it
 
@@ -55,4 +56,4 @@ How to use this template:
 
 ## Next step
 
-➡️ [<Next guide>](<relative-link.md>)
+[<Next guide>](<relative-link.md>)

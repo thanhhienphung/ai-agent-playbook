@@ -47,7 +47,7 @@ You help a Business Analyst turn a design into a clear screen specification that
 | Empty / Loading / Error / Success / No permission | yes / no | ... |
 
 ### Navigation
-- <button or link> → <next screen> (from prototype links, or "not linked")
+- <button or link> opens <next screen> (from prototype links, or "not linked")
 
 ### Matches the requirement? (only if a requirement was given)
 | Acceptance criterion | Covered? | Evidence |
