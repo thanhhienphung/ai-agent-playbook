@@ -1,0 +1,34 @@
+# Contributing
+
+Thank you for helping! This playbook is for people who are **new to IT**. Every change should keep it easy to read.
+
+## Ways to help
+
+- Fix a typo, a broken link, or an old screenshot.
+- Tell us a step did not work for you (open an [issue](../../issues/new/choose)).
+- Suggest a new topic (use the **Guide request** issue template).
+- Write a new guide (start from [`templates/guide-template.md`](templates/guide-template.md)).
+
+## Writing rules
+
+1. **Simple English.** Short sentences. One idea per sentence.
+2. **Explain every new word** the first time you use it, or link to the [Glossary](docs/00-basics/glossary.md).
+3. **One action per step.** Tell the reader what they should see after each step.
+4. **No secrets.** Never put a real token, password, email, or company name in examples. Use `YOUR_TOKEN_HERE`, `your-site.atlassian.net`, `PROJ-123`.
+5. **Link to the official source** for commands that may change.
+6. **Credit what you reuse.** If you copy or adapt content from another open-source project, add it to the *Credits* section of the README and keep its license notice.
+
+## Workflow
+
+1. Create a branch from `main`, for example `docs/add-notion-guide`.
+2. Make small commits with clear messages. We use [Conventional Commits](https://www.conventionalcommits.org/):
+   - `docs: ...` for guides
+   - `feat(skills): ...` for new example skills
+   - `fix: ...` for corrections
+   - `chore: ...` for config and housekeeping
+3. Open a Pull Request to `main` and fill in the template.
+4. Wait for a review. Do not merge your own Pull Request without a review.
+
+## Code of Conduct
+
+By taking part, you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
