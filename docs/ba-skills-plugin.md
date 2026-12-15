@@ -107,8 +107,8 @@ ai-agent-playbook/
     └── figma-screen-spec/SKILL.md
 ```
 
-- [`marketplace.json`](../.claude-plugin/marketplace.json) needs a marketplace `name`, an `owner`, and a list of `plugins`. Each plugin has a `name` and a `source`. Here the source is `"./"`, which means "the plugin is the repository itself".
-- [`plugin.json`](../.claude-plugin/plugin.json) describes the plugin. Only `name` is required. We also add a description, author, homepage, repository and license.
+- [`marketplace.json`](https://github.com/thanhhienphung/ai-agent-playbook/blob/main/.claude-plugin/marketplace.json) needs a marketplace `name`, an `owner`, and a list of `plugins`. Each plugin has a `name` and a `source`. Here the source is `"./"`, which means "the plugin is the repository itself".
+- [`plugin.json`](https://github.com/thanhhienphung/ai-agent-playbook/blob/main/.claude-plugin/plugin.json) describes the plugin. Only `name` is required. We also add a description, author, homepage, repository and license.
 - Claude Code finds skills in the `skills/` folder by itself.
 
 We used the same layout as Atlassian's official plugin in [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server), where the plugin also lives at the root of the repository.
