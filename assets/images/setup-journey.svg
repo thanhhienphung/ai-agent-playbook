@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="t d">
+  <title id="t">Setup journey in 4 steps</title>
+  <desc id="d">Step 1 install Claude Code, step 2 connect MCP, step 3 add Skills, step 4 ask in plain English.</desc>
+  <rect width="960" height="190" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <line x1="120" y1="70" x2="840" y2="70" stroke="#cbd5e1" stroke-width="4"/>
+
+    <circle cx="120" cy="70" r="34" fill="#1e2a5a"/>
+    <text x="120" y="80" font-size="28" font-weight="700" fill="#ffffff">1</text>
+    <text x="120" y="136" font-size="18" font-weight="700" fill="#0f172a">Install</text>
+    <text x="120" y="160" font-size="14" fill="#475569">Claude Code</text>
+
+    <circle cx="360" cy="70" r="34" fill="#d97706"/>
+    <text x="360" y="80" font-size="28" font-weight="700" fill="#ffffff">2</text>
+    <text x="360" y="136" font-size="18" font-weight="700" fill="#0f172a">Connect</text>
+    <text x="360" y="160" font-size="14" fill="#475569">MCP (Jira, GitHub...)</text>
+
+    <circle cx="600" cy="70" r="34" fill="#0d9488"/>
+    <text x="600" y="80" font-size="28" font-weight="700" fill="#ffffff">3</text>
+    <text x="600" y="136" font-size="18" font-weight="700" fill="#0f172a">Add</text>
+    <text x="600" y="160" font-size="14" fill="#475569">Skills (recipes)</text>
+
+    <circle cx="840" cy="70" r="34" fill="#4f46e5"/>
+    <text x="840" y="80" font-size="28" font-weight="700" fill="#ffffff">4</text>
+    <text x="840" y="136" font-size="18" font-weight="700" fill="#0f172a">Ask</text>
+    <text x="840" y="160" font-size="14" fill="#475569">in plain English</text>
+  </g>
+</svg>
