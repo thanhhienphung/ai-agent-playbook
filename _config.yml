@@ -1,11 +1,13 @@
 # GitHub Pages config
 # Site: https://thanhhienphung.github.io/ai-agent-playbook/
+# Repo: https://github.com/thanhhienphung/ai-agent-playbook
 
 title: AI Agent Playbook
 description: Step-by-step guides to use AI Agents with Jira, Confluence and GitHub. Simple English for IT Business Analysts and non-technical people.
 theme: jekyll-theme-cayman
 url: https://thanhhienphung.github.io
 baseurl: /ai-agent-playbook
+repository: thanhhienphung/ai-agent-playbook
 show_downloads: false
 lang: en
 
