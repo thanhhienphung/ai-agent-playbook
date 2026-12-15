@@ -7,6 +7,9 @@ Find your problem below. When you copy an error message to ask for help, **remov
 - [Browser does not open for sign-in](#browser-does-not-open-for-sign-in)
 - [Atlassian permission or IP error](#atlassian-permission-or-ip-error)
 - [GitHub 401 or 403 error](#github-401-or-403-error)
+- [Google or Microsoft 365 connector does not work](#google-or-microsoft-365-connector-does-not-work)
+- [Talk to Figma does not connect](#talk-to-figma-does-not-connect)
+- [Claude in Chrome is not connected](#claude-in-chrome-is-not-connected)
 - [Plugin or marketplace not found](#plugin-or-marketplace-not-found)
 - [The agent does not use my skill](#the-agent-does-not-use-my-skill)
 - [I see the same tools twice](#i-see-the-same-tools-twice)
@@ -32,6 +35,7 @@ Official help: [Claude Code setup](https://code.claude.com/docs/en/setup).
 3. In the normal terminal, run `claude mcp list` to check the server is there and the address is correct:
    - Atlassian: `https://mcp.atlassian.com/v2/mcp`
    - GitHub: `https://api.githubcopilot.com/mcp/`
+   - Figma (official): `https://mcp.figma.com/mcp`
 4. Restart Claude Code (`/exit`, then `claude`).
 5. Last option: remove it and add it again, for example `claude mcp remove atlassian`, then follow the setup guide again.
 
@@ -61,6 +65,32 @@ Examples: *"You don't have permission to connect from this IP address"*, or sign
   - Edit the token on GitHub and add the repository or the permission you need (for example *Issues: Read and write*).
   - Your organization may need to approve the token. Ask an organization admin.
 
+## Google or Microsoft 365 connector does not work
+
+- **You do not see the connector in Claude Code:** connectors you add on claude.ai appear in Claude Code only when Claude Code is signed in with the **same Claude account**. Type `/mcp` to check, and `/status` to see the account.
+- **"Needs admin approval" or access blocked:** on a work account, your IT admin must allow Claude first. Send them the admin section of the guide:
+  - Google: [For Team and Enterprise plans (admins)](03-google-workspace/setup.md#for-team-and-enterprise-plans-admins)
+  - Microsoft 365: [For IT admins: one-time setup](04-microsoft-365/setup.md#for-it-admins-one-time-setup)
+- More fixes: [Google common problems](03-google-workspace/setup.md#common-problems) and [Microsoft 365 common problems](04-microsoft-365/setup.md#common-problems).
+
+## Talk to Figma does not connect
+
+1. Is `bun socket` still running in a terminal? It must stay open.
+2. In the Figma plugin, check the port is `3055` and click **Connect**.
+3. Copy the **new** channel name and tell Claude: "Join channel `<name>`". The name changes each time.
+4. Check `TalkToFigma` is listed in `/mcp`.
+
+More: [Talk to Figma common problems](05-figma/setup-talk-to-figma.md#common-problems).
+
+## Claude in Chrome is not connected
+
+1. Chrome is open and the **Claude in Chrome** extension is signed in with the same organization as Claude Code (`/status`).
+2. Run `/chrome` and choose **Reconnect extension**.
+3. Claude Code must be signed in with your Claude account (`/login`), not an API key.
+4. It does not work in WSL.
+
+More: [Claude in Chrome common problems](06-chrome-browser/setup.md#common-problems).
+
 ## Plugin or marketplace not found
 
 - Check the spelling. The format is `/plugin install <plugin>@<marketplace>`.
@@ -68,6 +98,7 @@ Examples: *"You don't have permission to connect from this IP address"*, or sign
   - `/plugin marketplace add atlassian/atlassian-mcp-server` → `/plugin install atlassian@atlassian`
   - `/plugin marketplace add anthropics/claude-plugins-official` → `/plugin install github@claude-plugins-official`
   - `/plugin marketplace add thanhhienphung/ai-agent-playbook` → `/plugin install ba-skills@ai-agent-playbook`
+  - Figma (official): `/plugin install figma@claude-plugins-official`
 - If the short name fails, try the full link, for example `/plugin marketplace add https://github.com/anthropics/claude-plugins-official`.
 - Make sure Claude Code is up to date (`claude --version`, then see the [official docs](https://code.claude.com/docs/en/setup) to update).
 
