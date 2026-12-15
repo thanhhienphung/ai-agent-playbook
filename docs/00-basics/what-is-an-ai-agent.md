@@ -16,13 +16,15 @@
 ![How it works: You, AI Agent, Skill, MCP, and tools](../../assets/images/how-it-works.svg)
 
 1. **The AI Agent** is the "brain" (the AI model) plus a **harness** around it that gives it tools and asks you for permission. In this playbook we use [Claude Code](https://code.claude.com/docs/en/overview). It understands your request, makes a plan, and does the steps. Learn more in [Claude Code: the agent harness](claude-code-harness.md).
-2. **MCP (Model Context Protocol)** is the "plug". It is an open standard that lets the agent connect to tools like Jira, Confluence and GitHub. Each tool has its own **MCP server** (think: an adapter for that tool). Learn more at [modelcontextprotocol.io](https://modelcontextprotocol.io).
+2. **MCP (Model Context Protocol)** is the "plug". It is an open standard that lets the agent connect to tools like Jira, Confluence, GitHub, Google Workspace, Microsoft 365 and Figma. Each tool has its own **MCP server** (think: an adapter for that tool). Learn more at [modelcontextprotocol.io](https://modelcontextprotocol.io).
 3. **A Skill** is the "recipe". It is a small text file (`SKILL.md`) that tells the agent **how** to do one task well, for example "how our team writes user stories". The agent loads a skill only when it needs it.
 
 A simple way to remember:
 
 - **MCP = what the agent can reach** (access).
 - **Skill = how the agent should work** (know-how).
+
+When a tool has no MCP server, the agent can also use your web browser, like a person would. See [Claude in Chrome](../06-chrome-browser/README.md).
 
 ## A day with an AI Agent (example for a BA)
 
@@ -42,6 +44,8 @@ sequenceDiagram
     J-->>A: PROJ-101 ... PROJ-106
     A-->>BA: Done. Links: PROJ-101 ... PROJ-106
 ```
+
+For the full picture, from discovery to release, see the [BA playbook](../ba-playbook.md).
 
 ## What an agent is good at
 

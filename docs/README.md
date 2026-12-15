@@ -6,7 +6,13 @@ Start from the top. Each guide is short and has numbered steps.
 
 ![Setup journey: Install, Connect, Add Skills, Ask](../assets/images/setup-journey.svg)
 
-## 0. Basics (start here)
+## ★ Start here: the BA playbook
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [AI Agents across the delivery lifecycle](ba-playbook.md) | Which tool, skill and prompt to use in each project phase, a starter kit, an example day, golden rules | 10 min |
+
+## 0. Basics
 
 | Guide | What you learn | Time |
 | --- | --- | --- |

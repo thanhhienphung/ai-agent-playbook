@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/images/banner.svg" alt="AI Agent Playbook: use AI Agents with Jira, Confluence and GitHub, in simple steps" width="100%">
+  <img src="assets/images/banner.svg" alt="AI Agent Playbook: use AI Agents in your daily BA work, in simple steps" width="100%">
 </p>
 
 <p align="center">
-  <b>Step-by-step guides to use AI Agents with Jira, Confluence and GitHub.<br>
+  <b>Step-by-step guides to use AI Agents in your daily Business Analyst work.<br>
   Written in simple English for IT Business Analysts and non-technical people.</b>
 </p>
 
@@ -32,6 +32,7 @@
 
 <p align="center">
   <a href="#quick-start">Quick start</a> •
+  <a href="docs/ba-playbook.md">BA playbook</a> •
   <a href="#guides">Guides</a> •
   <a href="#example-skills">Example skills</a> •
   <a href="#contributing">Contributing</a> •
@@ -62,30 +63,32 @@ An **AI Agent** is an AI assistant that can **do work in your tools**, not only 
 This playbook shows you, step by step, how to:
 
 1. **Install** an AI Agent ([Claude Code](https://code.claude.com/docs/en/overview)).
-2. **Connect** it to your tools with **MCP** (Jira, Confluence, GitHub, Google Workspace and more).
+2. **Connect** it to your tools with **MCP** (Jira, Confluence, GitHub, Google Workspace, Microsoft 365, Figma) or let it use your **browser**.
 3. **Add Skills** so it works the way a good BA works.
 4. **Use it** every day with copy-paste prompts.
 
 No coding needed. Every new word is explained in the [Glossary](docs/00-basics/glossary.md).
 
+Not sure where to start? The **[BA playbook](docs/ba-playbook.md)** maps each project phase (discovery, requirements, design, testing, release, reporting) to the right tool, skill and prompt.
+
 ## Who is this for?
 
 | You are... | This playbook helps you... |
 | --- | --- |
-| An **IT Business Analyst** (fresher or senior) | Write stories, read specs and PRs, and make reports faster |
-| A **non-technical** teammate (PO, PM, QA, ops) | Get answers from Jira, Confluence and GitHub in plain English |
+| An **IT Business Analyst** (fresher or senior) | Write stories, read specs, designs and PRs, test web apps, and make reports faster |
+| A **non-technical** teammate (PO, PM, QA, ops) | Get answers from Jira, Confluence, GitHub, email and documents in plain English |
 | **New to IT** (onboarding) | Learn the key words and tools with simple, safe steps |
 
 ## How it works
 
 <p align="center">
-  <img src="assets/images/how-it-works.svg" alt="You ask the AI Agent in plain English. The agent uses a Skill for know-how and MCP to reach Jira, Confluence and GitHub." width="90%">
+  <img src="assets/images/how-it-works.svg" alt="You ask the AI Agent in plain English. The agent uses a Skill for know-how and MCP to reach your tools, such as Jira, Confluence and GitHub." width="90%">
 </p>
 
 | Part | Simple meaning | Example |
 | --- | --- | --- |
 | **AI Agent** | The AI model (the "brain") plus a **harness** that gives it tools, context and permission checks ([learn more](docs/00-basics/claude-code-harness.md)) | Claude Code |
-| **MCP** | The "plug" that connects the agent to a tool | Atlassian MCP, GitHub MCP |
+| **MCP** | The "plug" that connects the agent to a tool | Atlassian MCP, GitHub MCP, Talk to Figma |
 | **Skill** | The "recipe" that tells the agent how to do one task well | `user-story-writer` |
 
 The agent can only see and do what **your account** is allowed to do, and it **asks you before it changes anything**.
@@ -129,6 +132,7 @@ Want GitHub too? Follow the [GitHub guide](docs/02-github/README.md). It shows h
 
 | # | Topic | Guides | Status |
 | --- | --- | --- | --- |
+| ★ | **BA playbook** (start here) | [AI Agents across the delivery lifecycle](docs/ba-playbook.md) | ✅ Ready |
 | 0 | **Basics** | [What is an AI Agent?](docs/00-basics/what-is-an-ai-agent.md) • [Claude Code harness](docs/00-basics/claude-code-harness.md) • [Glossary](docs/00-basics/glossary.md) • [Install Claude Code](docs/00-basics/install-claude-code.md) | ✅ Ready |
 | 1 | **Jira and Confluence** | [Overview](docs/01-jira-confluence/README.md) • [Set up MCP](docs/01-jira-confluence/setup-mcp.md) • [Set up Skills](docs/01-jira-confluence/setup-skills.md) • [Prompts for BAs](docs/01-jira-confluence/prompts-for-ba.md) | ✅ Ready |
 | 2 | **GitHub** | [Overview](docs/02-github/README.md) • [Set up MCP](docs/02-github/setup-mcp.md) • [Set up Skills](docs/02-github/setup-skills.md) • [Prompts for BAs](docs/02-github/prompts-for-ba.md) | ✅ Ready |
@@ -167,6 +171,7 @@ These skills are packaged as a Claude Code plugin named **`ba-skills`**, built i
 ai-agent-playbook/
 ├── README.md                  # You are here
 ├── docs/                      # All guides
+│   ├── ba-playbook.md         # Start here: which tool and skill for each BA phase
 │   ├── 00-basics/             # AI Agent basics, glossary, install Claude Code
 │   ├── 01-jira-confluence/    # Atlassian MCP + Skills + prompts
 │   ├── 02-github/             # GitHub MCP + Skills + prompts
@@ -198,6 +203,7 @@ ai-agent-playbook/
 - [x] Outlook and Microsoft 365: Outlook, OneDrive, SharePoint, Teams
 - [x] Figma: Talk to Figma MCP and the figma-screen-spec skill
 - [x] Claude in Chrome: browser testing and web tools from Claude Code
+- [x] BA playbook: the delivery lifecycle map
 - [ ] More tools and topics (coming soon)
 
 Have an idea? [Open a guide request](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose).
@@ -221,7 +227,7 @@ This playbook **links to and builds on** these open-source projects instead of c
 | [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) | Apache-2.0 | Official Atlassian MCP server, plugin and skills. Some tips and example prompts are adapted from its README. |
 | [github/github-mcp-server](https://github.com/github/github-mcp-server) | MIT | Official GitHub MCP server and install steps |
 | [Google Workspace MCP servers](https://developers.google.com/workspace/guides/configure-mcp-servers) | Google documentation | Official Google Workspace MCP server URLs and setup steps |
-| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | See repository | Official GitHub plugin for Claude Code |
+| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | See repository | Official GitHub and Figma plugins for Claude Code |
 | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | Skill format, template and document skills |
 | [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | MIT | Community option for Jira / Confluence Server and Data Center |
 | [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | MIT | Community option for Microsoft 365 (mentioned, not required) |
