@@ -30,6 +30,14 @@ Start from the top. Each guide is short and has numbered steps.
 | [Set up Skills for GitHub](02-github/setup-skills.md) | Install the example skills from this repo | 10 min |
 | [Prompts for BAs](02-github/prompts-for-ba.md) | Copy-paste prompts to read PRs, issues and releases | Reference |
 
+## 4. Outlook and Microsoft 365
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [Overview](04-microsoft-365/README.md) | Outlook, OneDrive, SharePoint, Teams; work vs personal accounts | 5 min |
+| [Set up the Microsoft 365 connector](04-microsoft-365/setup.md) | Connect your account, set tool permissions, admin steps for IT | 10 min |
+| [Prompts for BAs](04-microsoft-365/prompts-for-ba.md) | Copy-paste prompts for email, calendar, files and Teams | Reference |
+
 ## Help
 
 - [Troubleshooting](troubleshooting.md): common errors and how to fix them.
