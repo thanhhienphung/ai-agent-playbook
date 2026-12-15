@@ -1,6 +1,11 @@
 ---
 name: release-notes-writer
 description: Write release notes from merged GitHub Pull Requests, a GitHub release, or Jira tickets in a fix version - grouped into New, Improved and Fixed, in plain language for customers, managers or internal teams. Use when the user asks for release notes, a changelog, a "what's new" summary, or a summary of what shipped in a time period or version. Uses the GitHub MCP and optionally the Atlassian MCP.
+license: MIT
+compatibility: Needs the GitHub MCP server, the Atlassian MCP server (Jira), or both.
+metadata:
+  author: thanhhienphung
+  version: "0.2.0"
 ---
 
 # Release Notes Writer

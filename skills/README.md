@@ -26,20 +26,37 @@ A **skill** is a folder with a `SKILL.md` file. It teaches the AI Agent how to d
 ## Make your own skill
 
 1. Copy one of the folders above and rename it, for example `brd-reviewer`.
-2. Edit the top of `SKILL.md`:
+2. Edit the top of `SKILL.md` (this part is called the *frontmatter*):
 
    ```yaml
    ---
    name: brd-reviewer
    description: Review a BRD for missing sections, unclear requirements and conflicts. Use when the user asks to review or check a BRD or requirement document.
+   license: MIT
+   compatibility: Works on its own. Uses the Atlassian MCP server when it is connected.
+   metadata:
+     author: your-github-name
+     version: "0.1.0"
    ---
    ```
 
-   - `name`: lowercase words joined with `-`. It must match the folder name.
-   - `description`: **what** the skill does and **when** to use it. The agent reads this to decide when to load the skill, so be specific.
-
 3. Below the `---` lines, write the steps in plain English, like you would explain the task to a new teammate. Add a good example.
 4. Keep your team's real names, customer data and secrets **out** of the skill.
+
+### Frontmatter rules
+
+These rules come from the [Agent Skills specification](https://agentskills.io/specification) and the checks in Anthropic's [skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) validator.
+
+| Field | Required? | Rule |
+| --- | --- | --- |
+| `name` | Yes | Lowercase letters, numbers and `-` only. No `-` at the start or end, no `--`. Up to 64 characters. Must match the folder name. |
+| `description` | Yes | **What** the skill does and **when** to use it. Up to 1024 characters. No `<` or `>`. The agent reads this to decide when to load the skill, so be specific. |
+| `license` | No | For example `MIT`. |
+| `compatibility` | No | What the skill needs, for example "Needs the GitHub MCP server". Up to 500 characters. |
+| `metadata` | No | Extra information, for example `author` and `version`. |
+| `allowed-tools` | No | Tools the skill may use. Most BA skills do not need it. |
+
+Any other field is not allowed by the validator.
 
 More help:
 

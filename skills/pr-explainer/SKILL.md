@@ -1,6 +1,11 @@
 ---
 name: pr-explainer
 description: Explain a GitHub Pull Request in plain English for a Business Analyst, product owner or other non-technical reader - what changes for users, which features or screens are affected, risks, and questions to ask the developer. Use when the user shares a PR link or number and asks what it does, asks to explain or summarize a PR, or asks whether a PR matches a requirement or Jira ticket. Uses the GitHub MCP to read the PR.
+license: MIT
+compatibility: Needs the GitHub MCP server. Uses the Atlassian MCP server (Jira) when it is connected.
+metadata:
+  author: thanhhienphung
+  version: "0.2.0"
 ---
 
 # PR Explainer

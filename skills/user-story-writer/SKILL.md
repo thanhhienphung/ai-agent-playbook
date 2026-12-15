@@ -1,6 +1,11 @@
 ---
 name: user-story-writer
 description: Turn a requirement, feature idea, meeting note or Confluence spec into clear user stories with acceptance criteria in Given/When/Then, checked against INVEST. Use when the user asks to write, split, review or improve user stories or acceptance criteria. Can create the stories in Jira through the Atlassian MCP, but only after the user approves a preview.
+license: MIT
+compatibility: Works on its own. Uses the Atlassian MCP server (Jira, Confluence) when it is connected.
+metadata:
+  author: thanhhienphung
+  version: "0.2.0"
 ---
 
 # User Story Writer

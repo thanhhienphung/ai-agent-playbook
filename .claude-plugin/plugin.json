@@ -1,12 +1,11 @@
 {
   "name": "ba-skills",
   "description": "Skills for Business Analysts: write user stories, explain Pull Requests in plain English, and write release notes.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "Hien Phung"
   },
   "homepage": "https://thanhhienphung.github.io/ai-agent-playbook/",
   "repository": "https://github.com/thanhhienphung/ai-agent-playbook",
-  "license": "MIT",
-  "skills": "./skills/"
+  "license": "MIT"
 }

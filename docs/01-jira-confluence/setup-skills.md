@@ -26,6 +26,19 @@ Good news: **the skills are already installed.** The official plugin includes th
 
 Some skills (for example `catch-up`, `decision-trace`, `dependency-map`) use more Atlassian data. Results depend on your permissions and the Atlassian apps your company uses.
 
+### Helper skills
+
+The plugin also installs 4 skills that you rarely call yourself:
+
+| Skill | What it does |
+| --- | --- |
+| `teamwork-graph-context` | Gathers context for the other skills from Atlassian and connected tools. |
+| `atlassian-design` | Styles reports and pages with the Atlassian Design System. |
+| `atlassian-mcp-code-search` | Finds code in repositories connected to Atlassian. |
+| `how-it-works` | Explains how a product feature works, from the code and documents. |
+
+*Skill list checked against [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server/tree/main/skills) on 15/12/2026. Atlassian may add or rename skills later.*
+
 ### How to use a skill
 
 You do not need special commands. **Just ask in plain English.** The agent picks the right skill.
