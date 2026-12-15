@@ -34,3 +34,9 @@ Start from the top. Each guide is short and has numbered steps.
 
 - [Troubleshooting](troubleshooting.md): common errors and how to fix them.
 - More topics are coming. Want one? [Open a guide request](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose).
+
+## Plugin
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [The ba-skills plugin](ba-skills-plugin.md) | Install, update and share the plugin built in this repo, or build your own | 10 min |

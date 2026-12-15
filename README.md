@@ -146,6 +146,8 @@ Install them all in Claude Code:
 /plugin install ba-skills@ai-agent-playbook
 ```
 
+These skills are packaged as a Claude Code plugin named **`ba-skills`**, built in this repository. Read the [ba-skills plugin guide](docs/ba-skills-plugin.md) to learn how to update, turn off or remove it, share it with your team, or build your own plugin the same way.
+
 ## Repository structure
 
 ```text
@@ -159,7 +161,7 @@ ai-agent-playbook/
 ├── skills/                    # Example skills (SKILL.md files)
 ├── templates/                 # Template for writing a new guide
 ├── assets/images/             # Diagrams and images
-├── .claude-plugin/            # Makes this repo a Claude Code plugin marketplace
+├── .claude-plugin/            # Marketplace + ba-skills plugin manifest
 ├── .github/                   # Issue and Pull Request templates
 ├── _config.yml                # GitHub Pages settings
 ├── CONTRIBUTING.md
