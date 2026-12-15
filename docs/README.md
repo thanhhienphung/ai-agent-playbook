@@ -41,6 +41,22 @@ Start from the top. Each guide is short and has numbered steps.
 | [Set up Google connectors and MCP](03-google-workspace/setup.md) | Connect with Claude connectors, or with Google's official MCP servers | 10–30 min |
 | [Prompts for BAs](03-google-workspace/prompts-for-ba.md) | Copy-paste prompts for email, documents, sheets and meetings | Reference |
 
+## 4. Outlook and Microsoft 365
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [Overview](04-microsoft-365/README.md) | Outlook, OneDrive, SharePoint, Teams; work vs personal accounts | 5 min |
+| [Set up the Microsoft 365 connector](04-microsoft-365/setup.md) | Connect your account, set tool permissions, admin steps for IT | 10 min |
+| [Prompts for BAs](04-microsoft-365/prompts-for-ba.md) | Copy-paste prompts for email, calendar, files and Teams | Reference |
+
+## 5. Figma
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [Overview](05-figma/README.md) | Official Figma MCP vs Talk to Figma, and the free-plan limits | 5 min |
+| [Set up Talk to Figma](05-figma/setup-talk-to-figma.md) | Connect Claude Code to your open Figma file, with no monthly tool-call limit | 15 min |
+| [Prompts for BAs](05-figma/prompts-for-ba.md) | Screen specs, missing states, design vs story checks | Reference |
+
 ## Help
 
 - [Troubleshooting](troubleshooting.md): common errors and how to fix them.

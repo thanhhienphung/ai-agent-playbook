@@ -26,6 +26,7 @@
   <img src="https://img.shields.io/badge/Google%20Workspace-4285F4?logo=google&logoColor=white" alt="Google Workspace">
   <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/Outlook%20%2F%20Microsoft%20365-0078D4" alt="Outlook and Microsoft 365">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white" alt="Figma">
 </p>
 
 <p align="center">
@@ -131,8 +132,9 @@ Want GitHub too? Follow the [GitHub guide](docs/02-github/README.md). It shows h
 | 1 | **Jira and Confluence** | [Overview](docs/01-jira-confluence/README.md) • [Set up MCP](docs/01-jira-confluence/setup-mcp.md) • [Set up Skills](docs/01-jira-confluence/setup-skills.md) • [Prompts for BAs](docs/01-jira-confluence/prompts-for-ba.md) | ✅ Ready |
 | 2 | **GitHub** | [Overview](docs/02-github/README.md) • [Set up MCP](docs/02-github/setup-mcp.md) • [Set up Skills](docs/02-github/setup-skills.md) • [Prompts for BAs](docs/02-github/prompts-for-ba.md) | ✅ Ready |
 | 3 | **Google Workspace** (Gmail, Drive, Docs, Sheets, Calendar) | [Overview](docs/03-google-workspace/README.md) • [Set up](docs/03-google-workspace/setup.md) • [Prompts for BAs](docs/03-google-workspace/prompts-for-ba.md) | ✅ Ready |
-| — | **Help** | [Troubleshooting](docs/troubleshooting.md) | ✅ Ready |
 | 4 | **Outlook and Microsoft 365** (Outlook, OneDrive, SharePoint, Teams) | [Overview](docs/04-microsoft-365/README.md) • [Set up](docs/04-microsoft-365/setup.md) • [Prompts for BAs](docs/04-microsoft-365/prompts-for-ba.md) | ✅ Ready |
+| 5 | **Figma** (read screens, screen specs, design vs story) | [Overview](docs/05-figma/README.md) • [Set up Talk to Figma](docs/05-figma/setup-talk-to-figma.md) • [Prompts for BAs](docs/05-figma/prompts-for-ba.md) | ✅ Ready |
+| — | **Help** | [Troubleshooting](docs/troubleshooting.md) | ✅ Ready |
 | … | More topics | Coming soon | 🚧 Planned |
 
 All guides in one place: [docs/](docs/README.md).
@@ -146,6 +148,7 @@ Ready-to-use skills for BAs, in the [`skills/`](skills/README.md) folder:
 | [`user-story-writer`](skills/user-story-writer/SKILL.md) | Requirement → user stories + Given / When / Then acceptance criteria (optional: create in Jira) |
 | [`pr-explainer`](skills/pr-explainer/SKILL.md) | Explains a GitHub Pull Request in plain English for non-technical readers |
 | [`release-notes-writer`](skills/release-notes-writer/SKILL.md) | Merged PRs / Jira tickets → release notes for customers or managers |
+| [`figma-screen-spec`](skills/figma-screen-spec/SKILL.md) | Figma screens → screen spec with fields, rules, states and open questions |
 
 Install them all in Claude Code:
 
@@ -166,6 +169,9 @@ ai-agent-playbook/
 │   ├── 01-jira-confluence/    # Atlassian MCP + Skills + prompts
 │   ├── 02-github/             # GitHub MCP + Skills + prompts
 │   ├── 03-google-workspace/   # Gmail, Drive, Docs, Sheets, Calendar
+│   ├── 04-microsoft-365/      # Outlook, OneDrive, SharePoint, Teams
+│   ├── 05-figma/              # Talk to Figma MCP + screen specs
+│   ├── ba-skills-plugin.md    # The plugin built in this repo
 │   └── troubleshooting.md
 ├── skills/                    # Example skills (SKILL.md files)
 ├── templates/                 # Template for writing a new guide
@@ -187,6 +193,7 @@ ai-agent-playbook/
 - [x] Google Workspace: Gmail, Drive, Docs, Sheets, Calendar
 - [x] Example BA skills
 - [x] Outlook and Microsoft 365: Outlook, OneDrive, SharePoint, Teams
+- [x] Figma: Talk to Figma MCP and the figma-screen-spec skill
 - [ ] More tools and topics (coming soon)
 
 Have an idea? [Open a guide request](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose).
@@ -214,13 +221,14 @@ This playbook **links to and builds on** these open-source projects instead of c
 | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | Skill format, template and document skills |
 | [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | MIT | Community option for Jira / Confluence Server and Data Center |
 | [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | MIT | Community option for Microsoft 365 (mentioned, not required) |
+| [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | MIT | Talk to Figma: MCP server and Figma plugin used in the Figma guide |
 | [Model Context Protocol](https://modelcontextprotocol.io) | — | The open standard behind MCP |
 | [Contributor Covenant](https://www.contributor-covenant.org/) | CC BY 4.0 | Base of our Code of Conduct |
 | [Shields.io](https://shields.io) | — | Badges |
 
 ## Disclaimer
 
-- This is an **independent, non-commercial, educational** project. It is **not affiliated with** or endorsed by Anthropic, Atlassian, GitHub, Google or Microsoft. Product names and logos belong to their owners.
+- This is an **independent, non-commercial, educational** project. It is **not affiliated with** or endorsed by Anthropic, Atlassian, Figma, GitHub, Google, Grab or Microsoft. Product names and logos belong to their owners.
 - AI tools change fast. If a step is out of date, the **official documentation** is the source of truth. Please [tell us](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose) so we can fix it.
 - Always follow your company's rules about AI tools, data and security.
 
