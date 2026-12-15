@@ -28,6 +28,7 @@ Thank you for helping! This playbook is for people who are **new to IT**. Every 
    - `chore: ...` for config and housekeeping
 3. Open a Pull Request to `main` and fill in the template.
 4. Wait for a review. Do not merge your own Pull Request without a review.
+5. After the merge, the website [thanhhienphung.github.io/ai-agent-playbook](https://thanhhienphung.github.io/ai-agent-playbook/) updates by itself, usually in a few minutes.
 
 ## Code of Conduct
 

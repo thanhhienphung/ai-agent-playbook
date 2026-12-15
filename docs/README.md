@@ -1,5 +1,7 @@
 # Guides
 
+> 📖 **Website:** [thanhhienphung.github.io/ai-agent-playbook](https://thanhhienphung.github.io/ai-agent-playbook/) • **Source on GitHub:** [thanhhienphung/ai-agent-playbook](https://github.com/thanhhienphung/ai-agent-playbook)
+
 Start from the top. Each guide is short and has numbered steps.
 
 ![Setup journey: Install, Connect, Add Skills, Ask](../assets/images/setup-journey.svg)

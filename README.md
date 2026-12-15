@@ -8,6 +8,10 @@
 </p>
 
 <p align="center">
+  📖 <b>Read online:</b> <a href="https://thanhhienphung.github.io/ai-agent-playbook/">thanhhienphung.github.io/ai-agent-playbook</a>
+</p>
+
+<p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
   <a href="https://thanhhienphung.github.io/ai-agent-playbook/"><img src="https://img.shields.io/badge/Read%20online-GitHub%20Pages-2ea44f?logo=github" alt="Read online on GitHub Pages"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
@@ -218,5 +222,6 @@ Third-party projects linked above keep their own licenses.
 ---
 
 <p align="center">
-  If this playbook helps you, please give it a ⭐ so more people can find it.
+  If this playbook helps you, please give it a ⭐ so more people can find it.<br>
+  <a href="https://thanhhienphung.github.io/ai-agent-playbook/">Website</a> • <a href="https://github.com/thanhhienphung/ai-agent-playbook">GitHub repository</a>
 </p>
