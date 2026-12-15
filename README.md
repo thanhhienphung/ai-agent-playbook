@@ -23,6 +23,7 @@
   <img src="https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
   <img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white" alt="Jira">
   <img src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white" alt="Confluence">
+  <img src="https://img.shields.io/badge/Google%20Workspace-4285F4?logo=google&logoColor=white" alt="Google Workspace">
   <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" alt="GitHub">
 </p>
 
@@ -58,7 +59,7 @@ An **AI Agent** is an AI assistant that can **do work in your tools**, not only 
 This playbook shows you, step by step, how to:
 
 1. **Install** an AI Agent ([Claude Code](https://code.claude.com/docs/en/overview)).
-2. **Connect** it to your tools with **MCP** (Jira, Confluence, GitHub).
+2. **Connect** it to your tools with **MCP** (Jira, Confluence, GitHub, Google Workspace and more).
 3. **Add Skills** so it works the way a good BA works.
 4. **Use it** every day with copy-paste prompts.
 
@@ -128,6 +129,7 @@ Want GitHub too? Follow the [GitHub guide](docs/02-github/README.md). It shows h
 | 0 | **Basics** | [What is an AI Agent?](docs/00-basics/what-is-an-ai-agent.md) • [Claude Code harness](docs/00-basics/claude-code-harness.md) • [Glossary](docs/00-basics/glossary.md) • [Install Claude Code](docs/00-basics/install-claude-code.md) | ✅ Ready |
 | 1 | **Jira and Confluence** | [Overview](docs/01-jira-confluence/README.md) • [Set up MCP](docs/01-jira-confluence/setup-mcp.md) • [Set up Skills](docs/01-jira-confluence/setup-skills.md) • [Prompts for BAs](docs/01-jira-confluence/prompts-for-ba.md) | ✅ Ready |
 | 2 | **GitHub** | [Overview](docs/02-github/README.md) • [Set up MCP](docs/02-github/setup-mcp.md) • [Set up Skills](docs/02-github/setup-skills.md) • [Prompts for BAs](docs/02-github/prompts-for-ba.md) | ✅ Ready |
+| 3 | **Google Workspace** (Gmail, Drive, Docs, Sheets, Calendar) | [Overview](docs/03-google-workspace/README.md) • [Set up](docs/03-google-workspace/setup.md) • [Prompts for BAs](docs/03-google-workspace/prompts-for-ba.md) | ✅ Ready |
 | — | **Help** | [Troubleshooting](docs/troubleshooting.md) | ✅ Ready |
 | … | More topics | Coming soon | 🚧 Planned |
 
@@ -161,6 +163,7 @@ ai-agent-playbook/
 │   ├── 00-basics/             # AI Agent basics, glossary, install Claude Code
 │   ├── 01-jira-confluence/    # Atlassian MCP + Skills + prompts
 │   ├── 02-github/             # GitHub MCP + Skills + prompts
+│   ├── 03-google-workspace/   # Gmail, Drive, Docs, Sheets, Calendar
 │   └── troubleshooting.md
 ├── skills/                    # Example skills (SKILL.md files)
 ├── templates/                 # Template for writing a new guide
@@ -179,6 +182,7 @@ ai-agent-playbook/
 - [x] Basics: AI Agent, MCP, Skills, install Claude Code
 - [x] Jira and Confluence: MCP and Skills
 - [x] GitHub: MCP and Skills
+- [x] Google Workspace: Gmail, Drive, Docs, Sheets, Calendar
 - [x] Example BA skills
 - [ ] More tools and topics (coming soon)
 
@@ -202,6 +206,7 @@ This playbook **links to and builds on** these open-source projects instead of c
 | --- | --- | --- |
 | [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) | Apache-2.0 | Official Atlassian MCP server, plugin and skills. Some tips and example prompts are adapted from its README. |
 | [github/github-mcp-server](https://github.com/github/github-mcp-server) | MIT | Official GitHub MCP server and install steps |
+| [Google Workspace MCP servers](https://developers.google.com/workspace/guides/configure-mcp-servers) | Google documentation | Official Google Workspace MCP server URLs and setup steps |
 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | See repository | Official GitHub plugin for Claude Code |
 | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | Skill format, template and document skills |
 | [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | MIT | Community option for Jira / Confluence Server and Data Center |
