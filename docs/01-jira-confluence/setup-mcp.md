@@ -5,7 +5,7 @@
 Pick **one** option. Do not set up both B and C, or you will have the same connection twice.
 
 - [Option A: Claude app (no terminal)](#option-a-claude-app-no-terminal)
-- [Option B: Claude Code + Atlassian plugin (recommended)](#option-b-claude-code-atlassian-plugin-recommended)
+- [Option B: Claude Code with the Atlassian plugin (recommended)](#option-b-claude-code-with-the-atlassian-plugin-recommended)
 - [Option C: Claude Code, manual MCP only](#option-c-claude-code-manual-mcp-only)
 - [Test your connection](#test-your-connection)
 - [Tip: save your default project and space](#tip-save-your-default-project-and-space)
@@ -33,7 +33,7 @@ Now go to [Test your connection](#test-your-connection).
 
 ---
 
-## Option B: Claude Code + Atlassian plugin (recommended)
+## Option B: Claude Code with the Atlassian plugin (recommended)
 
 The official Atlassian plugin installs **the MCP connection and a set of Skills** in one go.
 

@@ -33,4 +33,4 @@ Start from the top. Each guide is short and has numbered steps.
 ## Help
 
 - [Troubleshooting](troubleshooting.md): common errors and how to fix them.
-- More topics are coming. Want one? [Open a guide request](../../../issues/new/choose).
+- More topics are coming. Want one? [Open a guide request](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose).

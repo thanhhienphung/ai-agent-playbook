@@ -5,7 +5,7 @@ Thank you for helping! This playbook is for people who are **new to IT**. Every 
 ## Ways to help
 
 - Fix a typo, a broken link, or an old screenshot.
-- Tell us a step did not work for you (open an [issue](../../issues/new/choose)).
+- Tell us a step did not work for you (open an [issue](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose)).
 - Suggest a new topic (use the **Guide request** issue template).
 - Write a new guide (start from [`templates/guide-template.md`](templates/guide-template.md)).
 
