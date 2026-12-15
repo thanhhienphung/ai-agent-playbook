@@ -6,7 +6,7 @@ labels: guide-request
 ---
 
 **Which tool or topic?**
-<!-- Example: Notion MCP, Google Drive, Figma, Slack -->
+<!-- Example: Notion, Slack, Miro, Azure DevOps -->
 
 **What do you want to do with it?**
 <!-- Example: "I want the AI to read my Notion pages and write a summary." -->

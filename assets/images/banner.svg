@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
   <title id="t">AI Agent Playbook</title>
-  <desc id="d">Banner: Use AI Agents with Jira, Confluence and GitHub in simple steps.</desc>
+  <desc id="d">Banner: Use AI Agents in your daily BA work, in simple steps.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1e2a5a"/>
@@ -21,7 +21,7 @@
   </g>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <text x="72" y="122" font-size="64" font-weight="700" fill="#ffffff">AI Agent Playbook</text>
-    <text x="74" y="172" font-size="26" fill="#dbe2ff">Use AI Agents with Jira, Confluence and GitHub, in simple steps.</text>
+    <text x="74" y="172" font-size="26" fill="#dbe2ff">Use AI Agents in your daily BA work, in simple steps.</text>
     <text x="74" y="206" font-size="20" fill="#aab6ee">For IT Business Analysts and non-technical people.</text>
     <g font-size="18" font-weight="600">
       <rect x="72" y="236" width="92" height="40" rx="20" fill="#fcd34d"/>
