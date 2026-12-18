@@ -1,54 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="t d">
-  <title id="t">How an AI Agent works with MCP and Skills</title>
-  <desc id="d">You ask in plain English. The AI Agent reads a Skill for instructions, then uses MCP connectors to read and update Jira, Confluence and GitHub.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="how-it-works-title how-it-works-desc">
+  <title id="how-it-works-title">How it works: you, the agent, Skills and MCP</title>
+  <desc id="how-it-works-desc">You ask Claude Code in plain English. It loads Skills for know-how, uses MCP connectors to read and update your tools, uses Claude in Chrome for web apps without a connector, and asks you before it changes anything.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
-    </marker>
+    <marker id="how-it-works-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5153c9"/></marker>
+    <marker id="how-it-works-arrow-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a2b86"/></marker>
+    <marker id="how-it-works-arrow-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#fcaf16"/></marker>
+    <marker id="how-it-works-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#5153c9"/></marker>
   </defs>
-  <rect width="960" height="400" rx="16" fill="#f8fafc"/>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
-    <!-- You -->
-    <rect x="30" y="150" width="150" height="100" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-    <text x="105" y="192" font-size="22" font-weight="700" fill="#0f172a">You</text>
-    <text x="105" y="220" font-size="14" fill="#475569">ask in plain</text>
-    <text x="105" y="238" font-size="14" fill="#475569">English</text>
-
-    <!-- Agent -->
-    <rect x="260" y="140" width="190" height="120" rx="14" fill="#1e2a5a"/>
-    <text x="355" y="186" font-size="22" font-weight="700" fill="#ffffff">AI Agent</text>
-    <text x="355" y="212" font-size="14" fill="#dbe2ff">e.g. Claude Code</text>
-    <text x="355" y="232" font-size="14" fill="#dbe2ff">plans and acts</text>
-
-    <!-- Skill -->
-    <rect x="260" y="20" width="190" height="80" rx="14" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
-    <text x="355" y="54" font-size="19" font-weight="700" fill="#134e4a">Skill</text>
-    <text x="355" y="78" font-size="14" fill="#134e4a">a recipe: how to do a task</text>
-
-    <!-- MCP -->
-    <rect x="530" y="140" width="150" height="120" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
-    <text x="605" y="186" font-size="22" font-weight="700" fill="#78350f">MCP</text>
-    <text x="605" y="212" font-size="14" fill="#78350f">a plug that</text>
-    <text x="605" y="232" font-size="14" fill="#78350f">connects tools</text>
-
-    <!-- Tools -->
-    <rect x="770" y="40" width="160" height="70" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
-    <text x="850" y="82" font-size="18" font-weight="600" fill="#1e3a8a">Jira</text>
-    <rect x="770" y="165" width="160" height="70" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
-    <text x="850" y="207" font-size="18" font-weight="600" fill="#1e3a8a">Confluence</text>
-    <rect x="770" y="290" width="160" height="70" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-    <text x="850" y="332" font-size="18" font-weight="600" fill="#0f172a">GitHub</text>
-
-    <!-- Arrows -->
-    <g stroke="#475569" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
-      <line x1="182" y1="200" x2="254" y2="200"/>
-      <line x1="355" y1="102" x2="355" y2="134"/>
-      <line x1="452" y1="200" x2="524" y2="200"/>
-      <path d="M682,185 C720,150 730,80 764,76"/>
-      <line x1="682" y1="200" x2="764" y2="200"/>
-      <path d="M682,215 C720,250 730,322 764,325"/>
-    </g>
-
-    <text x="480" y="385" font-size="14" fill="#64748b">The agent only does what your account is allowed to do, and asks you before it changes anything.</text>
-  </g>
+  <rect width="960" height="480" fill="#fcfcff"/>
+  <rect x="696" y="40" width="232" height="328" rx="8" fill="#f3f3fb" stroke="rgba(42,43,134,0.12)" stroke-width="1"/>
+  <path d="M 152 212 H 232" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#how-it-works-arrow-ink)"/>
+  <rect x="178.0" y="192" width="28" height="12" rx="2" fill="#fcfcff"/>
+  <text x="192" y="201" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">ASK</text>
+  <path d="M 232 236 H 152" fill="none" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#how-it-works-arrow)"/>
+  <rect x="166.0" y="244" width="52" height="12" rx="2" fill="#fcfcff"/>
+  <text x="192" y="253" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">PREVIEW</text>
+  <path d="M 320 112 V 176" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#how-it-works-arrow)"/>
+  <rect x="328" y="138" width="40" height="12" rx="2" fill="#fcfcff"/>
+  <text x="348.0" y="147" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">LOADS</text>
+  <path d="M 408 204 H 440 Q 448 204 448 196 V 176 Q 448 168 456 168 H 488" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#how-it-works-arrow)"/>
+  <path d="M 408 236 H 440 Q 448 236 448 244 V 280 Q 448 288 456 288 H 488" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#how-it-works-arrow)"/>
+  <path d="M 616 168 H 696" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#how-it-works-arrow)"/>
+  <rect x="620.0" y="148" width="72" height="12" rx="2" fill="#fcfcff"/>
+  <text x="656" y="157" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">READ, WRITE</text>
+  <path d="M 616 288 H 656 Q 664 288 664 296 V 328 Q 664 336 672 336 H 712" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#how-it-works-arrow)"/>
+  <rect x="620.0" y="268" width="40" height="12" rx="2" fill="#fcfcff"/>
+  <text x="640" y="277" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">CLICK</text>
+  <text x="32" y="32" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.18em">HOW IT WORKS</text>
+  <rect x="32" y="184" width="120" height="72" rx="6" fill="#fcfcff"/>
+  <rect x="32" y="184" width="120" height="72" rx="6" fill="rgba(81,83,201,0.10)" stroke="#8b8cdb" stroke-width="1"/>
+  <rect x="40" y="190" width="28" height="12" rx="2" fill="none" stroke="#8b8cdb" stroke-width="0.8"/>
+  <text x="54.0" y="199" fill="#8b8cdb" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">BA</text>
+  <text x="92" y="222" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">You</text>
+  <text x="92" y="242" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">plain English</text>
+  <rect x="232" y="48" width="176" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="232" y="48" width="176" height="64" rx="6" fill="rgba(42,43,134,0.05)" stroke="#5153c9" stroke-width="1"/>
+  <rect x="240" y="54" width="52" height="12" rx="2" fill="none" stroke="#5153c9" stroke-width="0.8"/>
+  <text x="266.0" y="63" fill="#5153c9" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">KNOW-HOW</text>
+  <text x="320" y="82" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Skills</text>
+  <text x="320" y="102" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">SKILL.md recipes</text>
+  <rect x="232" y="176" width="176" height="88" rx="6" fill="#fcfcff"/>
+  <rect x="232" y="176" width="176" height="88" rx="6" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <rect x="240" y="182" width="52" height="12" rx="2" fill="none" stroke="#c78503" stroke-width="0.8"/>
+  <text x="266.0" y="191" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">AI AGENT</text>
+  <text x="320" y="224" fill="#2a2b86" font-size="16" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Claude Code</text>
+  <text x="320" y="248" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">model + harness</text>
+  <rect x="488" y="136" width="128" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="488" y="136" width="128" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="496" y="142" width="32" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="512.0" y="151" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">PLUG</text>
+  <text x="552" y="170" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">MCP</text>
+  <text x="552" y="190" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">connectors</text>
+  <rect x="488" y="256" width="128" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="488" y="256" width="128" height="64" rx="6" fill="rgba(42,43,134,0.02)" stroke="rgba(42,43,134,0.20)" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="496" y="262" width="48" height="12" rx="2" fill="none" stroke="#8b8cdb" stroke-width="0.8"/>
+  <text x="520.0" y="271" fill="#5153c9" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">BROWSER</text>
+  <text x="552" y="290" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Claude in Chrome</text>
+  <text x="552" y="310" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">/chrome</text>
+  <text x="716" y="64" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.18em">YOUR TOOLS</text>
+  <rect x="716" y="76" width="192" height="28" rx="4" fill="#ffffff" stroke="rgba(42,43,134,0.30)" stroke-width="1"/>
+  <text x="728" y="94" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600">Jira</text>
+  <text x="896" y="94" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="end">work items</text>
+  <rect x="716" y="112" width="192" height="28" rx="4" fill="#ffffff" stroke="rgba(42,43,134,0.30)" stroke-width="1"/>
+  <text x="728" y="130" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600">Confluence</text>
+  <text x="896" y="130" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="end">pages</text>
+  <rect x="716" y="148" width="192" height="28" rx="4" fill="#ffffff" stroke="rgba(42,43,134,0.30)" stroke-width="1"/>
+  <text x="728" y="166" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600">GitHub</text>
+  <text x="896" y="166" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="end">PRs, issues</text>
+  <rect x="716" y="184" width="192" height="28" rx="4" fill="#ffffff" stroke="rgba(42,43,134,0.30)" stroke-width="1"/>
+  <text x="728" y="202" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600">Google Workspace</text>
+  <text x="896" y="202" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="end">Gmail, Docs</text>
+  <rect x="716" y="220" width="192" height="28" rx="4" fill="#ffffff" stroke="rgba(42,43,134,0.30)" stroke-width="1"/>
+  <text x="728" y="238" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600">Microsoft 365</text>
+  <text x="896" y="238" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="end">Outlook, Teams</text>
+  <rect x="716" y="256" width="192" height="28" rx="4" fill="#ffffff" stroke="rgba(42,43,134,0.30)" stroke-width="1"/>
+  <text x="728" y="274" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600">Figma</text>
+  <text x="896" y="274" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="end">designs</text>
+  <line x1="716" y1="300" x2="908" y2="300" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="716" y="316" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.14em">WITHOUT A CONNECTOR</text>
+  <rect x="716" y="324" width="192" height="28" rx="4" fill="#ffffff" stroke="rgba(42,43,134,0.30)" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="728" y="342" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600">Any web app</text>
+  <text x="896" y="342" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="end">UAT, dashboards</text>
+  <text x="320" y="300" fill="#2a2b86" font-size="14" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" text-anchor="middle" font-style="italic">Asks you before it changes anything.</text>
+  <line x1="32" y1="404" x2="928" y2="404" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="32" y="424" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" letter-spacing="0.14em">LEGEND</text>
+  <rect x="104" y="416" width="24" height="12" rx="2" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <text x="136" y="426" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">AI agent</text>
+  <rect x="272" y="416" width="24" height="12" rx="2" fill="rgba(81,83,201,0.10)" stroke="#8b8cdb" stroke-width="1"/>
+  <text x="304" y="426" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">you</text>
+  <rect x="440" y="416" width="24" height="12" rx="2" fill="rgba(42,43,134,0.05)" stroke="#5153c9" stroke-width="1"/>
+  <text x="472" y="426" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">know-how</text>
+  <rect x="608" y="416" width="24" height="12" rx="2" fill="rgba(42,43,134,0.02)" stroke="rgba(42,43,134,0.20)" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="640" y="426" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">browser</text>
+  <line x1="776" y1="421" x2="800" y2="421" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <text x="808" y="426" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">reply to you</text>
 </svg>

@@ -1,35 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
-  <title id="t">AI Agent Playbook</title>
-  <desc id="d">Banner: Use AI Agents in your daily BA work, in simple steps.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">AI Agent Playbook</title>
+  <desc id="banner-desc">Banner: use AI Agents in daily Business Analyst work. You ask Claude Code, which uses Skills and MCP to reach Jira, Confluence, GitHub, Google Workspace, Microsoft 365, Figma and the browser.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1e2a5a"/>
-      <stop offset="1" stop-color="#3b3f9e"/>
-    </linearGradient>
+    <marker id="banner-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5153c9"/></marker>
+    <marker id="banner-arrow-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a2b86"/></marker>
+    <marker id="banner-arrow-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#fcaf16"/></marker>
+    <marker id="banner-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#5153c9"/></marker>
   </defs>
-  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
-  <!-- decorative nodes -->
-  <g opacity="0.18" stroke="#ffffff" stroke-width="2" fill="none">
-    <circle cx="1060" cy="90" r="38"/>
-    <circle cx="1180" cy="170" r="28"/>
-    <circle cx="1020" cy="240" r="30"/>
-    <circle cx="920" cy="140" r="22"/>
-    <line x1="1060" y1="128" x2="1030" y2="210"/>
-    <line x1="1095" y1="105" x2="1155" y2="155"/>
-    <line x1="942" y1="145" x2="1022" y2="98"/>
-    <line x1="1050" y1="240" x2="1155" y2="182"/>
-  </g>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="72" y="122" font-size="64" font-weight="700" fill="#ffffff">AI Agent Playbook</text>
-    <text x="74" y="172" font-size="26" fill="#dbe2ff">Use AI Agents in your daily BA work, in simple steps.</text>
-    <text x="74" y="206" font-size="20" fill="#aab6ee">For IT Business Analysts and non-technical people.</text>
-    <g font-size="18" font-weight="600">
-      <rect x="72" y="236" width="92" height="40" rx="20" fill="#fcd34d"/>
-      <text x="118" y="262" text-anchor="middle" fill="#1e2a5a">MCP</text>
-      <rect x="176" y="236" width="104" height="40" rx="20" fill="#5eead4"/>
-      <text x="228" y="262" text-anchor="middle" fill="#1e2a5a">Skills</text>
-      <rect x="292" y="236" width="196" height="40" rx="20" fill="#ffffff"/>
-      <text x="390" y="262" text-anchor="middle" fill="#1e2a5a">No coding needed</text>
-    </g>
-  </g>
+  <rect width="1280" height="320" fill="#2a2b86"/>
+  <path d="M 876 156 H 916" fill="none" stroke="#fcaf16" stroke-width="1.2" marker-end="url(#banner-arrow-gold)"/>
+  <path d="M 1068 156 H 1084" fill="none" stroke="#fcaf16" stroke-width="1.2" marker-end="url(#banner-arrow-gold)"/>
+  <path d="M 992 228 V 196" fill="none" stroke="#9798de" stroke-width="1.2" marker-end="url(#banner-arrow)"/>
+  <text x="64" y="92" fill="#fcaf16" font-size="12" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="600" letter-spacing="0.16em">A PLAYBOOK FOR IT BUSINESS ANALYSTS</text>
+  <text x="60" y="156" fill="#fcfcff" font-size="56" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="800">AI Agent Playbook</text>
+  <text x="64" y="200" fill="#d9daf3" font-size="24" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">Use AI Agents in your daily BA work, step by step.</text>
+  <rect x="64" y="232" width="124" height="36" rx="4" fill="none" stroke="rgba(252,252,255,0.40)" stroke-width="1"/>
+  <text x="126.0" y="255" fill="#fcfcff" font-size="14" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Claude Code</text>
+  <rect x="200" y="232" width="60" height="36" rx="4" fill="none" stroke="rgba(252,252,255,0.40)" stroke-width="1"/>
+  <text x="230.0" y="255" fill="#fcfcff" font-size="14" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">MCP</text>
+  <rect x="272" y="232" width="84" height="36" rx="4" fill="none" stroke="rgba(252,252,255,0.40)" stroke-width="1"/>
+  <text x="314.0" y="255" fill="#fcfcff" font-size="14" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Skills</text>
+  <rect x="368" y="232" width="168" height="36" rx="4" fill="none" stroke="rgba(252,252,255,0.40)" stroke-width="1"/>
+  <text x="452.0" y="255" fill="#fcfcff" font-size="14" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">No coding needed</text>
+  <rect x="760" y="128" width="112" height="56" rx="6" fill="rgba(252,252,255,0.06)" stroke="rgba(252,252,255,0.40)" stroke-width="1"/>
+  <text x="816" y="161" fill="#fcfcff" font-size="14" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">You</text>
+  <rect x="920" y="116" width="144" height="80" rx="6" fill="rgba(252,175,22,0.18)" stroke="#fcaf16" stroke-width="1.2"/>
+  <text x="992" y="152" fill="#fcfcff" font-size="16" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="700" text-anchor="middle">Claude Code</text>
+  <text x="992" y="172" fill="#fde3a8" font-size="10" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">AI Agent</text>
+  <rect x="920" y="232" width="144" height="36" rx="6" fill="rgba(252,252,255,0.06)" stroke="rgba(252,252,255,0.30)" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="992" y="255" fill="#fcfcff" font-size="13" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Skills</text>
+  <rect x="1088" y="36" width="168" height="252" rx="8" fill="none" stroke="rgba(252,175,22,0.70)" stroke-width="1" stroke-dasharray="4,4"/>
+  <rect x="1100" y="28" width="44" height="16" rx="2" fill="#2a2b86"/>
+  <text x="1122" y="40" fill="#fcaf16" font-size="10" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="600" text-anchor="middle" letter-spacing="0.1em">MCP</text>
+  <rect x="1104" y="52" width="136" height="24" rx="4" fill="rgba(252,252,255,0.08)" stroke="rgba(252,252,255,0.22)" stroke-width="1"/>
+  <text x="1116" y="68" fill="#fcfcff" font-size="11" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Jira</text>
+  <rect x="1104" y="84" width="136" height="24" rx="4" fill="rgba(252,252,255,0.08)" stroke="rgba(252,252,255,0.22)" stroke-width="1"/>
+  <text x="1116" y="100" fill="#fcfcff" font-size="11" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Confluence</text>
+  <rect x="1104" y="116" width="136" height="24" rx="4" fill="rgba(252,252,255,0.08)" stroke="rgba(252,252,255,0.22)" stroke-width="1"/>
+  <text x="1116" y="132" fill="#fcfcff" font-size="11" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">GitHub</text>
+  <rect x="1104" y="148" width="136" height="24" rx="4" fill="rgba(252,252,255,0.08)" stroke="rgba(252,252,255,0.22)" stroke-width="1"/>
+  <text x="1116" y="164" fill="#fcfcff" font-size="11" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Google Workspace</text>
+  <rect x="1104" y="180" width="136" height="24" rx="4" fill="rgba(252,252,255,0.08)" stroke="rgba(252,252,255,0.22)" stroke-width="1"/>
+  <text x="1116" y="196" fill="#fcfcff" font-size="11" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Microsoft 365</text>
+  <rect x="1104" y="212" width="136" height="24" rx="4" fill="rgba(252,252,255,0.08)" stroke="rgba(252,252,255,0.22)" stroke-width="1"/>
+  <text x="1116" y="228" fill="#fcfcff" font-size="11" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Figma</text>
+  <rect x="1104" y="244" width="136" height="24" rx="4" fill="rgba(252,252,255,0.08)" stroke="rgba(252,252,255,0.22)" stroke-width="1"/>
+  <text x="1116" y="260" fill="#fcfcff" font-size="11" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Browser (/chrome)</text>
 </svg>

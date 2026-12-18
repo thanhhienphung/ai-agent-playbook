@@ -1,28 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="t d">
-  <title id="t">Setup journey in 4 steps</title>
-  <desc id="d">Step 1 install Claude Code, step 2 connect MCP, step 3 add Skills, step 4 ask in plain English.</desc>
-  <rect width="960" height="190" rx="16" fill="#f8fafc"/>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
-    <line x1="120" y1="70" x2="840" y2="70" stroke="#cbd5e1" stroke-width="4"/>
-
-    <circle cx="120" cy="70" r="34" fill="#1e2a5a"/>
-    <text x="120" y="80" font-size="28" font-weight="700" fill="#ffffff">1</text>
-    <text x="120" y="136" font-size="18" font-weight="700" fill="#0f172a">Install</text>
-    <text x="120" y="160" font-size="14" fill="#475569">Claude Code</text>
-
-    <circle cx="360" cy="70" r="34" fill="#d97706"/>
-    <text x="360" y="80" font-size="28" font-weight="700" fill="#ffffff">2</text>
-    <text x="360" y="136" font-size="18" font-weight="700" fill="#0f172a">Connect</text>
-    <text x="360" y="160" font-size="14" fill="#475569">MCP (Jira, GitHub...)</text>
-
-    <circle cx="600" cy="70" r="34" fill="#0d9488"/>
-    <text x="600" y="80" font-size="28" font-weight="700" fill="#ffffff">3</text>
-    <text x="600" y="136" font-size="18" font-weight="700" fill="#0f172a">Add</text>
-    <text x="600" y="160" font-size="14" fill="#475569">Skills (recipes)</text>
-
-    <circle cx="840" cy="70" r="34" fill="#4f46e5"/>
-    <text x="840" y="80" font-size="28" font-weight="700" fill="#ffffff">4</text>
-    <text x="840" y="136" font-size="18" font-weight="700" fill="#0f172a">Ask</text>
-    <text x="840" y="160" font-size="14" fill="#475569">in plain English</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="200" viewBox="0 0 984 200" role="img" aria-labelledby="setup-journey-title setup-journey-desc">
+  <title id="setup-journey-title">Setup journey in four steps</title>
+  <desc id="setup-journey-desc">Four steps: install Claude Code, connect your tools with MCP, add Skills, then ask in plain English and approve the result.</desc>
+  <defs>
+    <marker id="setup-journey-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5153c9"/></marker>
+    <marker id="setup-journey-arrow-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a2b86"/></marker>
+    <marker id="setup-journey-arrow-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#fcaf16"/></marker>
+    <marker id="setup-journey-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#5153c9"/></marker>
+  </defs>
+  <rect width="984" height="200" fill="#fcfcff"/>
+  <path d="M 232 96 H 272" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#setup-journey-arrow-ink)"/>
+  <path d="M 472 96 H 512" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#setup-journey-arrow-ink)"/>
+  <path d="M 712 96 H 752" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#setup-journey-arrow-ink)"/>
+  <rect x="32" y="48" width="200" height="96" rx="6" fill="#fcfcff"/>
+  <rect x="32" y="48" width="200" height="96" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="40" y="54" width="44" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="62.0" y="63" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 1</text>
+  <text x="132" y="100" fill="#2a2b86" font-size="16" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Install Claude Code</text>
+  <text x="132" y="124" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">claude --version</text>
+  <text x="132" y="168" fill="#8b8cdb" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">about 15 min</text>
+  <rect x="272" y="48" width="200" height="96" rx="6" fill="#fcfcff"/>
+  <rect x="272" y="48" width="200" height="96" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="280" y="54" width="44" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="302.0" y="63" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 2</text>
+  <text x="372" y="100" fill="#2a2b86" font-size="16" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Connect your tools</text>
+  <text x="372" y="124" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">/mcp</text>
+  <text x="372" y="168" fill="#8b8cdb" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">10 to 15 min per tool</text>
+  <rect x="512" y="48" width="200" height="96" rx="6" fill="#fcfcff"/>
+  <rect x="512" y="48" width="200" height="96" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="520" y="54" width="44" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="542.0" y="63" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 3</text>
+  <text x="612" y="100" fill="#2a2b86" font-size="16" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Add Skills</text>
+  <text x="612" y="124" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">/plugin install</text>
+  <text x="612" y="168" fill="#8b8cdb" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">about 10 min</text>
+  <rect x="752" y="48" width="200" height="96" rx="6" fill="#fcfcff"/>
+  <rect x="752" y="48" width="200" height="96" rx="6" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <rect x="760" y="54" width="44" height="12" rx="2" fill="none" stroke="#c78503" stroke-width="0.8"/>
+  <text x="782.0" y="63" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 4</text>
+  <text x="852" y="100" fill="#2a2b86" font-size="16" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Ask in plain English</text>
+  <text x="852" y="124" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">"Show me first"</text>
+  <text x="852" y="168" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">every day</text>
 </svg>

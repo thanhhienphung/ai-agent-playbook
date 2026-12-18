@@ -82,7 +82,7 @@ Not sure where to start? The **[BA playbook](docs/ba-playbook.md)** maps each pr
 ## How it works
 
 <p align="center">
-  <img src="assets/images/how-it-works.svg" alt="You ask the AI Agent in plain English. The agent uses a Skill for know-how and MCP to reach your tools, such as Jira, Confluence and GitHub." width="90%">
+  <img src="assets/images/how-it-works.svg" alt="You ask Claude Code in plain English. It uses Skills for know-how, MCP to read and update your tools, and Claude in Chrome for web apps without a connector. It asks you before it changes anything." width="100%">
 </p>
 
 | Part | Simple meaning | Example |

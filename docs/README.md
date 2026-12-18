@@ -4,7 +4,7 @@
 
 Start from the top. Each guide is short and has numbered steps.
 
-![Setup journey: Install, Connect, Add Skills, Ask](../assets/images/setup-journey.svg)
+![Setup journey in four steps: install Claude Code, connect your tools, add Skills, then ask in plain English](../assets/images/setup-journey.svg)
 
 ## Start here: the BA playbook
 
