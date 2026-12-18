@@ -1,4 +1,4 @@
-<!-- Loaded in <head> by the Cayman theme. Adds the favicon, Mermaid diagrams and GitHub-style callouts. -->
+<!-- Loaded in <head> by the Cayman theme. Adds the favicon, GitHub-style callouts and, only when needed, Mermaid diagrams. -->
 
 <!-- Favicon: same icon as https://thanhhienphung.github.io/cv/ -->
 <link rel="icon" type="image/png" href="https://thanhhienphung.github.io/cv/assets/img/avatar.png">
@@ -15,17 +15,30 @@
   blockquote.callout-caution { border-color: #dc2626; }
 </style>
 <script type="module">
-  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-
-  // 1) Mermaid: kramdown outputs <div class="language-mermaid highlighter-rouge">...</div>
-  document.querySelectorAll("div.language-mermaid").forEach((block) => {
-    const div = document.createElement("div");
-    div.className = "mermaid";
-    div.textContent = block.textContent;
-    block.replaceWith(div);
-  });
-  mermaid.initialize({ startOnLoad: false, theme: "neutral" });
-  mermaid.run({ querySelector: ".mermaid" });
+  // 1) Mermaid: kramdown outputs <div class="language-mermaid highlighter-rouge">...</div>.
+  //    The guides use SVG files in assets/images, so Mermaid loads only on pages that still need it.
+  const mermaidBlocks = document.querySelectorAll("div.language-mermaid");
+  if (mermaidBlocks.length) {
+    const { default: mermaid } = await import("https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs");
+    mermaidBlocks.forEach((block) => {
+      const div = document.createElement("div");
+      div.className = "mermaid";
+      div.textContent = block.textContent;
+      block.replaceWith(div);
+    });
+    mermaid.initialize({
+      startOnLoad: false,
+      theme: "base",
+      themeVariables: {
+        primaryColor: "#f3f3fb",
+        primaryBorderColor: "#2a2b86",
+        primaryTextColor: "#2a2b86",
+        lineColor: "#5153c9",
+        fontFamily: "Montserrat, 'Segoe UI', Arial, sans-serif"
+      }
+    });
+    mermaid.run({ querySelector: ".mermaid" });
+  }
 
   // 2) Callouts: turn "> [!NOTE]" blockquotes into styled boxes
   document.querySelectorAll("blockquote").forEach((bq) => {
