@@ -192,6 +192,7 @@ ai-agent-playbook/
 ├── skills/                    # Example skills (SKILL.md files)
 ├── templates/                 # Template for writing a new guide
 ├── assets/images/             # Diagrams and images
+├── tools/diagrams/            # Script that builds the diagrams
 ├── .claude-plugin/            # Marketplace + ba-skills plugin manifest
 ├── .github/                   # Issue and Pull Request templates
 ├── _config.yml                # GitHub Pages settings
