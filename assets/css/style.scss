@@ -1,0 +1,44 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+// Site colors match the diagrams in assets/images:
+// navy #2a2b86 for headings and the header, gold #fcaf16 as a thin accent.
+
+.page-header {
+  background-color: #2a2b86;
+  background-image: none;
+  border-bottom: 4px solid #fcaf16;
+}
+
+.project-tagline {
+  color: #d9daf3;
+}
+
+.main-content {
+  h1, h2, h3, h4, h5, h6 {
+    color: #2a2b86;
+  }
+
+  a {
+    color: #5153c9;
+  }
+
+  blockquote {
+    border-left-color: #d9daf3;
+  }
+
+  img {
+    display: block;
+    margin: 1.5rem auto;
+  }
+
+  table th {
+    background-color: #f3f3fb;
+  }
+}
+
+.site-footer {
+  border-top-color: #d9daf3;
+}
