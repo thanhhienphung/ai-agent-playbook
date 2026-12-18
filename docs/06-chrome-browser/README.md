@@ -17,12 +17,7 @@ It is useful when a tool has **no MCP connector**, or when you want to **test a 
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[You in Claude Code] --> B[Claude Code]
-    B <-->|browser tools| C[Claude in Chrome<br>extension]
-    C --> D[New tabs in your Chrome<br>with your logins]
-```
+![How Claude in Chrome works: you ask Claude Code, it uses the Chrome extension, you allow each new site, and it works in your Chrome tabs with your logins](../../assets/images/claude-in-chrome.svg)
 
 - Claude opens **new tabs** and works in a **visible** Chrome window. You can watch every step.
 - It uses the **logins you already have** in Chrome. No extra passwords or API keys.

@@ -9,12 +9,7 @@ Connect your AI Agent to **Gmail**, **Google Calendar**, **Google Drive**, **Goo
 
 ## Two ways to connect
 
-```mermaid
-flowchart TD
-    Q{"What do you need?"}
-    Q -- "The easy way<br/>(most people)" --> A["Option A (recommended)<br/>Claude connectors for Google<br/>Claude app + Claude Code"]
-    Q -- "My IT team wants its own<br/>Google Cloud project and OAuth app" --> B["Option B (advanced)<br/>Google's official<br/>Workspace MCP servers"]
-```
+![Which option: most people take Option A, Claude connectors for Google (recommended). IT teams with their own Google Cloud project take Option B, the Google Workspace MCP servers](../../assets/images/choose-google-workspace.svg)
 
 | Option | Best for | You need | Guide |
 | --- | --- | --- | --- |

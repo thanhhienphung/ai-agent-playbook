@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="ba-lifecycle-title ba-lifecycle-desc">
+  <title id="ba-lifecycle-title">AI Agents across the BA delivery lifecycle</title>
+  <desc id="ba-lifecycle-desc">Seven BA phases from discovery to reporting. For each phase: the tools the agent connects to and the skills to start with. Requirements is the focal phase.</desc>
+  <defs>
+    <marker id="ba-lifecycle-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5153c9"/></marker>
+    <marker id="ba-lifecycle-arrow-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a2b86"/></marker>
+    <marker id="ba-lifecycle-arrow-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#fcaf16"/></marker>
+    <marker id="ba-lifecycle-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#5153c9"/></marker>
+  </defs>
+  <rect width="1200" height="420" fill="#fcfcff"/>
+  <path d="M 1104 64 V 40 Q 1104 32 1096 32 H 104 Q 96 32 96 40 V 64" fill="none" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#ba-lifecycle-arrow)"/>
+  <rect x="556.0" y="12" width="88" height="12" rx="2" fill="#fcfcff"/>
+  <text x="600" y="21" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">NEXT ITERATION</text>
+  <path d="M 172 96 H 188" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#ba-lifecycle-arrow-ink)"/>
+  <path d="M 340 96 H 356" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#ba-lifecycle-arrow-ink)"/>
+  <path d="M 508 96 H 524" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#ba-lifecycle-arrow-ink)"/>
+  <path d="M 676 96 H 692" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#ba-lifecycle-arrow-ink)"/>
+  <path d="M 844 96 H 860" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#ba-lifecycle-arrow-ink)"/>
+  <path d="M 1012 96 H 1028" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#ba-lifecycle-arrow-ink)"/>
+  <rect x="20" y="64" width="152" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="20" y="64" width="152" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="28" y="70" width="48" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="52.0" y="79" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">PHASE 1</text>
+  <text x="96" y="106" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Discovery</text>
+  <rect x="20" y="144" width="152" height="208" rx="6" fill="#f3f3fb" stroke="rgba(42,43,134,0.12)" stroke-width="1"/>
+  <text x="32" y="164" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">TOOLS</text>
+  <text x="32" y="184" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Confluence, Jira</text>
+  <text x="32" y="202" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Gmail, Outlook</text>
+  <text x="32" y="220" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Teams, Drive</text>
+  <line x1="32" y1="232" x2="160" y2="232" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="32" y="248" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">START WITH</text>
+  <text x="32" y="266" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">search-company-</text>
+  <text x="32" y="280" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">  knowledge</text>
+  <text x="32" y="294" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">decision-trace</text>
+  <text x="32" y="308" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">capture-tasks-</text>
+  <text x="32" y="322" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">  from-meeting-notes</text>
+  <rect x="188" y="64" width="152" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="188" y="64" width="152" height="64" rx="6" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <rect x="196" y="70" width="48" height="12" rx="2" fill="none" stroke="#c78503" stroke-width="0.8"/>
+  <text x="220.0" y="79" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">PHASE 2</text>
+  <text x="264" y="106" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Requirements</text>
+  <rect x="188" y="144" width="152" height="208" rx="6" fill="#f3f3fb" stroke="rgba(42,43,134,0.12)" stroke-width="1"/>
+  <text x="200" y="164" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">TOOLS</text>
+  <text x="200" y="184" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Confluence</text>
+  <text x="200" y="202" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Jira</text>
+  <line x1="200" y1="232" x2="328" y2="232" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="200" y="248" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">START WITH</text>
+  <text x="200" y="266" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">user-story-writer</text>
+  <text x="200" y="280" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">spec-to-backlog</text>
+  <rect x="356" y="64" width="152" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="356" y="64" width="152" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="364" y="70" width="48" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="388.0" y="79" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">PHASE 3</text>
+  <text x="432" y="106" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Design</text>
+  <rect x="356" y="144" width="152" height="208" rx="6" fill="#f3f3fb" stroke="rgba(42,43,134,0.12)" stroke-width="1"/>
+  <text x="368" y="164" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">TOOLS</text>
+  <text x="368" y="184" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Figma</text>
+  <line x1="368" y1="232" x2="496" y2="232" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="368" y="248" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">START WITH</text>
+  <text x="368" y="266" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">figma-screen-spec</text>
+  <rect x="524" y="64" width="152" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="524" y="64" width="152" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="532" y="70" width="48" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="556.0" y="79" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">PHASE 4</text>
+  <text x="600" y="106" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Build follow-up</text>
+  <rect x="524" y="144" width="152" height="208" rx="6" fill="#f3f3fb" stroke="rgba(42,43,134,0.12)" stroke-width="1"/>
+  <text x="536" y="164" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">TOOLS</text>
+  <text x="536" y="184" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">GitHub</text>
+  <text x="536" y="202" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Jira</text>
+  <line x1="536" y1="232" x2="664" y2="232" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="536" y="248" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">START WITH</text>
+  <text x="536" y="266" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">pr-explainer</text>
+  <rect x="692" y="64" width="152" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="692" y="64" width="152" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="700" y="70" width="48" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="724.0" y="79" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">PHASE 5</text>
+  <text x="768" y="106" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Testing, UAT</text>
+  <rect x="692" y="144" width="152" height="208" rx="6" fill="#f3f3fb" stroke="rgba(42,43,134,0.12)" stroke-width="1"/>
+  <text x="704" y="164" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">TOOLS</text>
+  <text x="704" y="184" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Claude in Chrome</text>
+  <text x="704" y="202" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Jira</text>
+  <line x1="704" y1="232" x2="832" y2="232" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="704" y="248" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">START WITH</text>
+  <text x="704" y="266" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">triage-issue</text>
+  <text x="704" y="280" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">Chrome prompts</text>
+  <rect x="860" y="64" width="152" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="860" y="64" width="152" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="868" y="70" width="48" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="892.0" y="79" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">PHASE 6</text>
+  <text x="936" y="106" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Release</text>
+  <rect x="860" y="144" width="152" height="208" rx="6" fill="#f3f3fb" stroke="rgba(42,43,134,0.12)" stroke-width="1"/>
+  <text x="872" y="164" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">TOOLS</text>
+  <text x="872" y="184" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">GitHub</text>
+  <text x="872" y="202" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Jira</text>
+  <line x1="872" y1="232" x2="1000" y2="232" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="872" y="248" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">START WITH</text>
+  <text x="872" y="266" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">release-notes-writer</text>
+  <text x="872" y="280" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">assess-release</text>
+  <rect x="1028" y="64" width="152" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="1028" y="64" width="152" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="1036" y="70" width="48" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="1060.0" y="79" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">PHASE 7</text>
+  <text x="1104" y="106" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Reporting</text>
+  <rect x="1028" y="144" width="152" height="208" rx="6" fill="#f3f3fb" stroke="rgba(42,43,134,0.12)" stroke-width="1"/>
+  <text x="1040" y="164" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">TOOLS</text>
+  <text x="1040" y="184" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Jira, Confluence</text>
+  <text x="1040" y="202" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="500">Sheets, Excel</text>
+  <line x1="1040" y1="232" x2="1168" y2="232" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="1040" y="248" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.16em">START WITH</text>
+  <text x="1040" y="266" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">generate-status-</text>
+  <text x="1040" y="280" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">  report</text>
+  <text x="1040" y="294" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">jira-sprint-</text>
+  <text x="1040" y="308" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">  dashboard</text>
+  <text x="1040" y="322" fill="#2a2b86" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">catch-up</text>
+  <line x1="20" y1="372" x2="1180" y2="372" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="20" y="392" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" letter-spacing="0.14em">LEGEND</text>
+  <rect x="92" y="384" width="24" height="12" rx="2" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <text x="124" y="394" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">core BA phase</text>
+  <rect x="292" y="384" width="24" height="12" rx="2" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <text x="324" y="394" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">phase</text>
+  <line x1="492" y1="389" x2="516" y2="389" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <text x="524" y="394" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">next iteration</text>
+  <text x="1180" y="394" fill="#8b8cdb" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="end">Skills: Atlassian plugin and ba-skills</text>
+</svg>

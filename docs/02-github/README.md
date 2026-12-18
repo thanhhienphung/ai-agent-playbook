@@ -24,12 +24,7 @@ We use the **official GitHub MCP Server** from GitHub: [github/github-mcp-server
 
 ## Choose your option
 
-```mermaid
-flowchart LR
-    T["Step 1<br/>Create a GitHub token"] --> E["Step 2<br/>Save it as an<br/>environment variable"]
-    E --> A["Option A (recommended)<br/>Official GitHub plugin"]
-    E --> B["Option B<br/>Manual .mcp.json file"]
-```
+![Setup path: create a token, save it as an environment variable, then choose Option A, the official GitHub plugin (recommended), or Option B, a manual .mcp.json file](../../assets/images/choose-github.svg)
 
 | Option | Best for | Guide |
 | --- | --- | --- |

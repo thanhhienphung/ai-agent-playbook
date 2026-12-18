@@ -4,16 +4,7 @@
 
 This page connects all the guides. For each phase of a project, it shows **what the agent can do for a Business Analyst**, which **tool** it needs, and which **skill** or **prompt** to start with.
 
-```mermaid
-flowchart LR
-    A[1. Discovery] --> B[2. Requirements]
-    B --> C[3. Design]
-    C --> D[4. Build follow-up]
-    D --> E[5. Testing / UAT]
-    E --> F[6. Release]
-    F --> G[7. Reporting]
-    G -.-> A
-```
+![The BA lifecycle in seven phases, from Discovery to Reporting, with the tools and skills to start with in each phase](../assets/images/ba-lifecycle.svg)
 
 ## The lifecycle map
 

@@ -82,7 +82,7 @@ Not sure where to start? The **[BA playbook](docs/ba-playbook.md)** maps each pr
 ## How it works
 
 <p align="center">
-  <img src="assets/images/how-it-works.svg" alt="You ask the AI Agent in plain English. The agent uses a Skill for know-how and MCP to reach your tools, such as Jira, Confluence and GitHub." width="90%">
+  <img src="assets/images/how-it-works.svg" alt="You ask Claude Code in plain English. It uses Skills for know-how, MCP to read and update your tools, and Claude in Chrome for web apps without a connector. It asks you before it changes anything." width="100%">
 </p>
 
 | Part | Simple meaning | Example |
@@ -92,6 +92,14 @@ Not sure where to start? The **[BA playbook](docs/ba-playbook.md)** maps each pr
 | **Skill** | The "recipe" that tells the agent how to do one task well | `user-story-writer` |
 
 The agent can only see and do what **your account** is allowed to do, and it **asks you before it changes anything**.
+
+### Where it helps in your BA work
+
+<p align="center">
+  <img src="assets/images/ba-lifecycle.svg" alt="The BA lifecycle in seven phases, from Discovery to Reporting, with the tools and skills to start with in each phase. Requirements is the core phase." width="100%">
+</p>
+
+The [BA playbook](docs/ba-playbook.md) explains what the agent does for you in each phase.
 
 ## Quick start
 
@@ -184,6 +192,7 @@ ai-agent-playbook/
 ├── skills/                    # Example skills (SKILL.md files)
 ├── templates/                 # Template for writing a new guide
 ├── assets/images/             # Diagrams and images
+├── tools/diagrams/            # Script that builds the diagrams
 ├── .claude-plugin/            # Marketplace + ba-skills plugin manifest
 ├── .github/                   # Issue and Pull Request templates
 ├── _config.yml                # GitHub Pages settings

@@ -19,13 +19,7 @@ We use the **official Atlassian Rovo MCP Server** from Atlassian: [atlassian/atl
 
 ## Choose your option
 
-```mermaid
-flowchart TD
-    Q{"Do you use Claude Code<br/>(the terminal)?"}
-    Q -- "No, I use the Claude app" --> A["Option A<br/>Claude app connector"]
-    Q -- "Yes" --> B["Option B (recommended)<br/>Atlassian plugin<br/>= MCP + Skills in one step"]
-    Q -- "Yes, but I only want MCP" --> C["Option C<br/>Manual: claude mcp add"]
-```
+![Which option: Claude app users take Option A, the Claude app connector. Claude Code users take Option B, the Atlassian plugin (recommended), or Option C, manual MCP](../../assets/images/choose-jira-confluence.svg)
 
 | Option | Best for | Gives you | Guide |
 | --- | --- | --- | --- |

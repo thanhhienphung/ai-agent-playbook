@@ -22,6 +22,14 @@ Thank you for helping! This playbook is for people who are **new to IT**. Every 
    - Steps: "Run `/chrome`, then choose **Reconnect extension**" (use words such as *then* or *and*).
    - Lists of links: separate them with commas.
 
+## Diagrams and images
+
+- **Use SVG files** in `assets/images/`, not Mermaid blocks or screenshots. SVG files look the same on GitHub and on the website, and stay sharp on any screen.
+- **Build them with the script.** All diagrams come from [`tools/diagrams/build_diagrams.py`](tools/diagrams/build_diagrams.py). Change the script, then run `python tools/diagrams/build_diagrams.py` from the repository root. Do not edit the SVG files by hand.
+- **Keep one style:** navy `#2a2b86` for text and lines, and gold `#fcaf16` only as a fill for the one or two things the reader must notice. No shadows, gradients or emoji.
+- **Write useful alt text** that says what the diagram shows, for readers who cannot see it.
+- **No real data.** Use example names such as `PROJ-123`, never real customers, people or company systems.
+
 ## Workflow
 
 1. Create a branch from `main`, for example `docs/add-notion-guide`.
