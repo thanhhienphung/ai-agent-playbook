@@ -284,16 +284,16 @@ def setup_journey():
 # 4. BA lifecycle (stage framework with slots)
 # =========================================================================
 def ba_lifecycle():
-    s = Svg("ba-lifecycle", 1200, 420, "AI Agents across the BA delivery lifecycle",
+    s = Svg("ba-lifecycle", 1200, 436, "AI Agents across the BA delivery lifecycle",
             "Seven BA phases from discovery to reporting. For each phase: the tools the agent connects to and the skills to start with. Requirements is the focal phase.")
     phases = [
-        ("Discovery", ["Confluence, Jira", "Gmail, Outlook", "Teams, Drive"], ["search-company-", "  knowledge", "decision-trace", "capture-tasks-", "  from-meeting-notes"]),
-        ("Requirements", ["Confluence", "Jira"], ["user-story-writer", "spec-to-backlog"]),
+        ("Discovery", ["Confluence, Jira", "Gmail, Outlook", "Teams, Drive"], ["synthesize-research", "search-company-", "  knowledge", "decision-trace", "capture-tasks-", "  from-meeting-notes"]),
+        ("Requirements", ["Confluence", "Jira"], ["write-spec", "user-story-writer", "spec-to-backlog"]),
         ("Design", ["Figma"], ["figma-screen-spec"]),
-        ("Build follow-up", ["GitHub", "Jira"], ["pr-explainer"]),
+        ("Build follow-up", ["GitHub", "Jira"], ["sprint-planning", "pr-explainer"]),
         ("Testing, UAT", ["Claude in Chrome", "Jira"], ["triage-issue", "Chrome prompts"]),
         ("Release", ["GitHub", "Jira"], ["release-notes-writer", "assess-release"]),
-        ("Reporting", ["Jira, Confluence", "Sheets, Excel"], ["generate-status-", "  report", "jira-sprint-", "  dashboard", "catch-up"]),
+        ("Reporting", ["Jira, Confluence", "Sheets, Excel"], ["stakeholder-update", "generate-status-", "  report", "jira-sprint-", "  dashboard", "catch-up"]),
     ]
     # loop back (dashed) above the phase boxes
     s.uturn(20 + 6 * 168 + 76, 64, 20 + 76, 64, 32, dash="5,4")
@@ -303,7 +303,7 @@ def ba_lifecycle():
         if i < 6:
             s.path(f"M {x + 152} 96 H {x + 168}", color=INK, marker="arrow-ink")
         s.node(x, 64, 152, 64, "focal" if i == 1 else "step", name, tag=f"PHASE {i + 1}")
-        s.rect(x, 144, 152, 208, PAPER2, RULE, rx=6)
+        s.rect(x, 144, 152, 224, PAPER2, RULE, rx=6)
         s.text(x + 12, 164, "TOOLS", 8, MUTED, 500, MONO, spacing="0.16em")
         y = 184
         for t in tools:
@@ -316,8 +316,8 @@ def ba_lifecycle():
         for k in skills:
             s.text(x + 12, y, k, 9, INK, family=MONO)
             y += 14
-    s.legend(384, [("focal", "core BA phase"), ("step", "phase"), ("dash", "next iteration")], x0=20, step=200)
-    s.text(1180, 394, "Skills: Atlassian plugin and ba-skills", 9, SOFT, family=MONO, anchor="end")
+    s.legend(400, [("focal", "core BA phase"), ("step", "phase"), ("dash", "next iteration")], x0=20, step=200)
+    s.text(1180, 410, "Skills: Atlassian, product-management and ba-skills plugins", 9, SOFT, family=MONO, anchor="end")
     s.save("ba-lifecycle.svg")
 
 
@@ -517,10 +517,47 @@ def github_steps():
     s.save("choose-github.svg")
 
 
+def pm_plugin():
+    s = Svg("pm-plugin", 1000, 380, "Inside the product-management plugin",
+            "The product-management plugin from Anthropic adds eight skills, such as write-spec and stakeholder-update, and sixteen MCP connectors grouped by category. You ask Claude Code, the skills do the work, and the connectors read and update only the tools you choose to sign in to.")
+    s.text(24, 32, "INSIDE THE PLUGIN", 8, MUTED, 500, MONO, spacing="0.18em")
+    s.rect(184, 56, 480, 300, PAPER2, RULE, rx=8, layer="bottom")
+    s.text(204, 80, "PRODUCT-MANAGEMENT@KNOWLEDGE-WORK-PLUGINS", 8, INK, 600, MONO, spacing="0.12em", layer="back")
+    s.path("M 136 196 H 184", color=INK, marker="arrow-ink")
+    s.label(160, 196, "ASK")
+    s.path("M 664 196 H 712")
+    s.label(688, 196, "MCP")
+    s.node(24, 164, 112, 64, "input", "You", sub="plain English", tag="BA")
+    s.text(204, 104, "SKILLS: KNOW-HOW", 8, MUTED, 500, MONO, spacing="0.14em")
+    skills = ["write-spec", "synthesize-research", "stakeholder-update", "sprint-planning",
+              "roadmap-update", "competitive-brief", "metrics-review", "product-brainstorming"]
+    y = 116
+    for i, k in enumerate(skills):
+        focal = i == 0
+        s.rect(204, y, 208, 22, ACC_TINT if focal else "#ffffff", ACC_STROKE if focal else "rgba(42,43,134,0.30)", rx=4)
+        s.text(216, y + 15, k, 11, INK, 500 if focal else 400, family=MONO)
+        y += 26
+    s.text(436, 104, "CONNECTORS: MCP", 8, MUTED, 500, MONO, spacing="0.14em")
+    cats = [("Project tracker", "Jira, Linear, Asana"), ("Knowledge base", "Confluence, Notion"),
+            ("Design", "Figma"), ("Chat", "Slack"), ("Product analytics", "Amplitude, Pendo"),
+            ("User feedback", "Intercom"), ("Meeting notes", "Fireflies"), ("Email, calendar", "add your own")]
+    y = 116
+    for name, sub in cats:
+        s.rect(436, y, 208, 22, "#ffffff", "rgba(42,43,134,0.30)", rx=4)
+        s.text(448, y + 15, name, 11, INK, 600)
+        s.text(636, y + 15, sub, 8, MUTED, family=MONO, anchor="end")
+        y += 26
+    s.text(204, 340, "Also: the /brainstorm command", 9, MUTED, family=MONO, layer="back")
+    s.node(712, 148, 264, 96, "external", "Your tools", sub="sign in only to what you use", tag="TOOLS")
+    s.text(712, 284, "No tool connected? Paste your notes.", 14, INK, family=SERIF, italic=True)
+    s.text(712, 304, "The skills still work.", 14, INK, family=SERIF, italic=True)
+    s.save("pm-plugin.svg")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for fn in (banner, how_it_works, setup_journey, ba_lifecycle, agent_loop, talk_to_figma,
-               claude_in_chrome, sequence, figma_choice, github_steps, jira_choice, google_choice):
+               claude_in_chrome, sequence, figma_choice, github_steps, jira_choice, google_choice, pm_plugin):
         fn()
     print("written:", ", ".join(sorted(p.name for p in OUT.glob("*.svg"))))
 

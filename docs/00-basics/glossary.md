@@ -33,6 +33,7 @@ Simple meanings of the words used in this playbook. Sorted A to Z.
 | **PAT** (Personal Access Token) | A long secret string that works like a password for programs. Treat it like a password. |
 | **Permission mode** | How much Claude Code can do without asking you, for example *Manual* (asks first) or *Plan* (only plans). Press Shift + Tab to switch. |
 | **Plugin** | A package that can contain skills, MCP servers and commands. Installing one plugin can set up many things at once. |
+| **PRD** | Product Requirements Document. Describes the problem, goals, scope, user stories and requirements of a feature. |
 | **Prompt** | The message you type to the AI. |
 | **Prompt injection** | Hidden text in a web page, email or file that tries to give the AI its own instructions. Only the person using the agent should give instructions. |
 | **Pull Request (PR)** | A request to add changes from a branch into the main version. Others review it first. GitLab calls it a *Merge Request (MR)*. |

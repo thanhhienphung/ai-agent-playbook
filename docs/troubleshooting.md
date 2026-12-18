@@ -99,6 +99,7 @@ More: [Claude in Chrome common problems](06-chrome-browser/setup.md#common-probl
   - `/plugin marketplace add anthropics/claude-plugins-official`, then `/plugin install github@claude-plugins-official`
   - `/plugin marketplace add thanhhienphung/ai-agent-playbook`, then `/plugin install ba-skills@ai-agent-playbook`
   - Figma (official): `/plugin install figma@claude-plugins-official`
+  - `/plugin marketplace add anthropics/knowledge-work-plugins`, then `/plugin install product-management@knowledge-work-plugins`
 - If the short name fails, try the full link, for example `/plugin marketplace add https://github.com/anthropics/claude-plugins-official`.
 - Make sure Claude Code is up to date (`claude --version`, then see the [official docs](https://code.claude.com/docs/en/setup) to update).
 

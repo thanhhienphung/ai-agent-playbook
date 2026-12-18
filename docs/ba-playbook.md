@@ -10,15 +10,15 @@ This page connects all the guides. For each phase of a project, it shows **what 
 
 | Phase | What the agent does for you | Tools (MCP or browser) | Start with |
 | --- | --- | --- | --- |
-| **1. Discovery** | Summarize meetings and email threads, find existing docs and decisions, list stakeholders and open questions | Confluence, Jira, Gmail / Outlook, Teams, Drive | Atlassian skills `search-company-knowledge`, `decision-trace`, `capture-tasks-from-meeting-notes`, [Google prompts](03-google-workspace/prompts-for-ba.md), [Microsoft 365 prompts](04-microsoft-365/prompts-for-ba.md) |
-| **2. Requirements** | Turn notes and specs into user stories with acceptance criteria, split Epics, find gaps and conflicts, build the backlog | Confluence, Jira | [`user-story-writer`](../skills/user-story-writer/SKILL.md), Atlassian skill `spec-to-backlog`, [Jira prompts](01-jira-confluence/prompts-for-ba.md) |
+| **1. Discovery** | Summarize meetings and email threads, find existing docs and decisions, list stakeholders and open questions | Confluence, Jira, Gmail / Outlook, Teams, Drive | [`synthesize-research`](07-product-management/prompts-for-ba.md#discovery-synthesize-research), Atlassian skills `search-company-knowledge`, `decision-trace`, `capture-tasks-from-meeting-notes`, [Google prompts](03-google-workspace/prompts-for-ba.md), [Microsoft 365 prompts](04-microsoft-365/prompts-for-ba.md) |
+| **2. Requirements** | Turn notes and specs into user stories with acceptance criteria, split Epics, find gaps and conflicts, build the backlog | Confluence, Jira | [`write-spec`](07-product-management/prompts-for-ba.md#requirements-write-a-spec-or-prd), [`user-story-writer`](../skills/user-story-writer/SKILL.md), Atlassian skill `spec-to-backlog`, [Jira prompts](01-jira-confluence/prompts-for-ba.md) |
 | **3. Design** | Read screens, write screen specs, list missing states, check design vs stories, add notes in Figma | Figma (Talk to Figma or official) | [`figma-screen-spec`](../skills/figma-screen-spec/SKILL.md), [Figma prompts](05-figma/prompts-for-ba.md) |
-| **4. Build follow-up** | Explain Pull Requests in plain English, check if a PR matches the story, answer "is it done?" | GitHub, Jira | [`pr-explainer`](../skills/pr-explainer/SKILL.md), [GitHub prompts](02-github/prompts-for-ba.md) |
+| **4. Build follow-up** | Explain Pull Requests in plain English, check if a PR matches the story, answer "is it done?" | GitHub, Jira | [`sprint-planning`](07-product-management/prompts-for-ba.md#planning-sprint-and-roadmap), [`pr-explainer`](../skills/pr-explainer/SKILL.md), [GitHub prompts](02-github/prompts-for-ba.md) |
 | **5. Testing / UAT** | Walk through the web app like a user, check each acceptance criterion, write bug reports with console errors and screenshots | Claude in Chrome, Jira | [Chrome prompts](06-chrome-browser/prompts-for-ba.md), Atlassian skill `triage-issue` |
 | **6. Release** | Write release notes for each audience, check release readiness | GitHub, Jira | [`release-notes-writer`](../skills/release-notes-writer/SKILL.md), Atlassian skill `assess-release` |
-| **7. Reporting** | Build status reports and sprint dashboards, update a tracking sheet, catch up after time away | Jira, Confluence, Sheets / Excel | Atlassian skills `generate-status-report`, `jira-sprint-dashboard`, `catch-up` |
+| **7. Reporting** | Build status reports and sprint dashboards, update a tracking sheet, catch up after time away | Jira, Confluence, Sheets / Excel | [`stakeholder-update`](07-product-management/prompts-for-ba.md#reporting-stakeholder-updates), Atlassian skills `generate-status-report`, `jira-sprint-dashboard`, `catch-up` |
 
-Atlassian skills come with the [Atlassian plugin](01-jira-confluence/setup-skills.md). Our skills come with the [ba-skills plugin](ba-skills-plugin.md).
+Atlassian skills come with the [Atlassian plugin](01-jira-confluence/setup-skills.md). `write-spec`, `synthesize-research`, `sprint-planning` and `stakeholder-update` come with Anthropic's [product-management plugin](07-product-management/README.md). Our skills come with the [ba-skills plugin](ba-skills-plugin.md).
 
 ## Your starter kit
 
@@ -30,6 +30,7 @@ You do not need everything on day one. Pick by what you do most:
 | Work with designers | + [Figma](05-figma/README.md) | +15 min |
 | Follow developers' work | + [GitHub](02-github/README.md) | +15 min |
 | Run UAT | + [Claude in Chrome](06-chrome-browser/README.md) | +10 min |
+| Write PRDs, plan sprints and report to stakeholders | + [Product management plugin](07-product-management/README.md) | +10 min |
 | Live in email, meetings and documents | + [Google Workspace](03-google-workspace/README.md) or [Microsoft 365](04-microsoft-365/README.md) | +10 min |
 
 ## An example day
