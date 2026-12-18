@@ -29,7 +29,9 @@
     border-left-color: #d9daf3;
   }
 
-  img {
+  // Center a diagram that stands alone in its paragraph.
+  // Badge rows (several images in one paragraph) stay on one line.
+  p > img:only-child {
     display: block;
     margin: 1.5rem auto;
   }
