@@ -284,16 +284,16 @@ def setup_journey():
 # 4. BA lifecycle (stage framework with slots)
 # =========================================================================
 def ba_lifecycle():
-    s = Svg("ba-lifecycle", 1200, 420, "AI Agents across the BA delivery lifecycle",
+    s = Svg("ba-lifecycle", 1200, 436, "AI Agents across the BA delivery lifecycle",
             "Seven BA phases from discovery to reporting. For each phase: the tools the agent connects to and the skills to start with. Requirements is the focal phase.")
     phases = [
-        ("Discovery", ["Confluence, Jira", "Gmail, Outlook", "Teams, Drive"], ["search-company-", "  knowledge", "decision-trace", "capture-tasks-", "  from-meeting-notes"]),
-        ("Requirements", ["Confluence", "Jira"], ["user-story-writer", "spec-to-backlog"]),
+        ("Discovery", ["Confluence, Jira", "Gmail, Outlook", "Teams, Drive"], ["synthesize-research", "search-company-", "  knowledge", "decision-trace", "capture-tasks-", "  from-meeting-notes"]),
+        ("Requirements", ["Confluence", "Jira"], ["write-spec", "user-story-writer", "spec-to-backlog"]),
         ("Design", ["Figma"], ["figma-screen-spec"]),
-        ("Build follow-up", ["GitHub", "Jira"], ["pr-explainer"]),
+        ("Build follow-up", ["GitHub", "Jira"], ["sprint-planning", "pr-explainer"]),
         ("Testing, UAT", ["Claude in Chrome", "Jira"], ["triage-issue", "Chrome prompts"]),
         ("Release", ["GitHub", "Jira"], ["release-notes-writer", "assess-release"]),
-        ("Reporting", ["Jira, Confluence", "Sheets, Excel"], ["generate-status-", "  report", "jira-sprint-", "  dashboard", "catch-up"]),
+        ("Reporting", ["Jira, Confluence", "Sheets, Excel"], ["stakeholder-update", "generate-status-", "  report", "jira-sprint-", "  dashboard", "catch-up"]),
     ]
     # loop back (dashed) above the phase boxes
     s.uturn(20 + 6 * 168 + 76, 64, 20 + 76, 64, 32, dash="5,4")
@@ -303,7 +303,7 @@ def ba_lifecycle():
         if i < 6:
             s.path(f"M {x + 152} 96 H {x + 168}", color=INK, marker="arrow-ink")
         s.node(x, 64, 152, 64, "focal" if i == 1 else "step", name, tag=f"PHASE {i + 1}")
-        s.rect(x, 144, 152, 208, PAPER2, RULE, rx=6)
+        s.rect(x, 144, 152, 224, PAPER2, RULE, rx=6)
         s.text(x + 12, 164, "TOOLS", 8, MUTED, 500, MONO, spacing="0.16em")
         y = 184
         for t in tools:
@@ -316,8 +316,8 @@ def ba_lifecycle():
         for k in skills:
             s.text(x + 12, y, k, 9, INK, family=MONO)
             y += 14
-    s.legend(384, [("focal", "core BA phase"), ("step", "phase"), ("dash", "next iteration")], x0=20, step=200)
-    s.text(1180, 394, "Skills: Atlassian plugin and ba-skills", 9, SOFT, family=MONO, anchor="end")
+    s.legend(400, [("focal", "core BA phase"), ("step", "phase"), ("dash", "next iteration")], x0=20, step=200)
+    s.text(1180, 410, "Skills: Atlassian, product-management and ba-skills plugins", 9, SOFT, family=MONO, anchor="end")
     s.save("ba-lifecycle.svg")
 
 

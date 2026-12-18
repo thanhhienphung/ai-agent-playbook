@@ -148,6 +148,7 @@ Want GitHub too? Follow the [GitHub guide](docs/02-github/README.md). It shows h
 | 4 | **Outlook and Microsoft 365** (Outlook, OneDrive, SharePoint, Teams) | [Overview](docs/04-microsoft-365/README.md), [Set up](docs/04-microsoft-365/setup.md), [Prompts for BAs](docs/04-microsoft-365/prompts-for-ba.md) | Ready |
 | 5 | **Figma** (read screens, screen specs, design vs story) | [Overview](docs/05-figma/README.md), [Set up Talk to Figma](docs/05-figma/setup-talk-to-figma.md), [Prompts for BAs](docs/05-figma/prompts-for-ba.md) | Ready |
 | 6 | **Claude in Chrome** (`/chrome`: test web apps, bug reports, web tools with no connector) | [Overview](docs/06-chrome-browser/README.md), [Set up](docs/06-chrome-browser/setup.md), [Prompts for BAs](docs/06-chrome-browser/prompts-for-ba.md) | Ready |
+| 7 | **Product management plugin** (Anthropic: PRDs, research, sprint, roadmap, stakeholder updates) | [Overview](docs/07-product-management/README.md), [Set up](docs/07-product-management/setup.md), [Prompts for BAs](docs/07-product-management/prompts-for-ba.md) | Ready |
 | Help | **Troubleshooting** | [Common problems and fixes](docs/troubleshooting.md) | Ready |
 | Next | **More topics** | Coming soon | Planned |
 
@@ -187,6 +188,7 @@ ai-agent-playbook/
 │   ├── 04-microsoft-365/      # Outlook, OneDrive, SharePoint, Teams
 │   ├── 05-figma/              # Talk to Figma MCP + screen specs
 │   ├── 06-chrome-browser/     # Claude in Chrome (/chrome)
+│   ├── 07-product-management/ # Anthropic's product-management plugin
 │   ├── ba-skills-plugin.md    # The plugin built in this repo
 │   └── troubleshooting.md
 ├── skills/                    # Example skills (SKILL.md files)
@@ -213,6 +215,7 @@ ai-agent-playbook/
 - [x] Figma: Talk to Figma MCP and the figma-screen-spec skill
 - [x] Claude in Chrome: browser testing and web tools from Claude Code
 - [x] BA playbook: the delivery lifecycle map
+- [x] Product management plugin from Anthropic: specs, research, planning and updates
 - [ ] More tools and topics (coming soon)
 
 Have an idea? [Open a guide request](https://github.com/thanhhienphung/ai-agent-playbook/issues/new/choose).
@@ -238,6 +241,7 @@ This playbook **links to and builds on** these open-source projects instead of c
 | [Google Workspace MCP servers](https://developers.google.com/workspace/guides/configure-mcp-servers) | Google documentation | Official Google Workspace MCP server URLs and setup steps |
 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | See repository | Official GitHub and Figma plugins for Claude Code |
 | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | Skill format, template and document skills |
+| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Apache-2.0 | product-management plugin and other role plugins, installed from the source |
 | [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | MIT | Community option for Jira / Confluence Server and Data Center |
 | [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | MIT | Community option for Microsoft 365 (mentioned, not required) |
 | [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | MIT | Talk to Figma: MCP server and Figma plugin used in the Figma guide |

@@ -71,6 +71,14 @@ Start from the top. Each guide is short and has numbered steps.
 | [Set up Claude in Chrome](06-chrome-browser/setup.md) | Install the extension, `claude --chrome`, the `/chrome` menu, site permissions, safety | 10 min |
 | [Prompts for BAs](06-chrome-browser/prompts-for-ba.md) | UAT checks, bug reports with console errors, design checks, data collection | Reference |
 
+## 7. Product management plugin
+
+| Guide | What you learn | Time |
+| --- | --- | --- |
+| [Overview](07-product-management/README.md) | Anthropic's product-management plugin: which skill for which BA task, how it fits with the other guides | 5 min |
+| [Set up the plugin](07-product-management/setup.md) | Install, check, connect only the tools you use, add team context, update and remove | 10 min |
+| [Prompts for BAs](07-product-management/prompts-for-ba.md) | PRDs, research synthesis, sprint and roadmap planning, stakeholder updates, full workflows | Reference |
+
 ## Help
 
 - [Troubleshooting](troubleshooting.md): common errors and how to fix them.
