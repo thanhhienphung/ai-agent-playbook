@@ -517,10 +517,47 @@ def github_steps():
     s.save("choose-github.svg")
 
 
+def pm_plugin():
+    s = Svg("pm-plugin", 1000, 380, "Inside the product-management plugin",
+            "The product-management plugin from Anthropic adds eight skills, such as write-spec and stakeholder-update, and sixteen MCP connectors grouped by category. You ask Claude Code, the skills do the work, and the connectors read and update only the tools you choose to sign in to.")
+    s.text(24, 32, "INSIDE THE PLUGIN", 8, MUTED, 500, MONO, spacing="0.18em")
+    s.rect(184, 56, 480, 300, PAPER2, RULE, rx=8, layer="bottom")
+    s.text(204, 80, "PRODUCT-MANAGEMENT@KNOWLEDGE-WORK-PLUGINS", 8, INK, 600, MONO, spacing="0.12em", layer="back")
+    s.path("M 136 196 H 184", color=INK, marker="arrow-ink")
+    s.label(160, 196, "ASK")
+    s.path("M 664 196 H 712")
+    s.label(688, 196, "MCP")
+    s.node(24, 164, 112, 64, "input", "You", sub="plain English", tag="BA")
+    s.text(204, 104, "SKILLS: KNOW-HOW", 8, MUTED, 500, MONO, spacing="0.14em")
+    skills = ["write-spec", "synthesize-research", "stakeholder-update", "sprint-planning",
+              "roadmap-update", "competitive-brief", "metrics-review", "product-brainstorming"]
+    y = 116
+    for i, k in enumerate(skills):
+        focal = i == 0
+        s.rect(204, y, 208, 22, ACC_TINT if focal else "#ffffff", ACC_STROKE if focal else "rgba(42,43,134,0.30)", rx=4)
+        s.text(216, y + 15, k, 11, INK, 500 if focal else 400, family=MONO)
+        y += 26
+    s.text(436, 104, "CONNECTORS: MCP", 8, MUTED, 500, MONO, spacing="0.14em")
+    cats = [("Project tracker", "Jira, Linear, Asana"), ("Knowledge base", "Confluence, Notion"),
+            ("Design", "Figma"), ("Chat", "Slack"), ("Product analytics", "Amplitude, Pendo"),
+            ("User feedback", "Intercom"), ("Meeting notes", "Fireflies"), ("Email, calendar", "add your own")]
+    y = 116
+    for name, sub in cats:
+        s.rect(436, y, 208, 22, "#ffffff", "rgba(42,43,134,0.30)", rx=4)
+        s.text(448, y + 15, name, 11, INK, 600)
+        s.text(636, y + 15, sub, 8, MUTED, family=MONO, anchor="end")
+        y += 26
+    s.text(204, 340, "Also: the /brainstorm command", 9, MUTED, family=MONO, layer="back")
+    s.node(712, 148, 264, 96, "external", "Your tools", sub="sign in only to what you use", tag="TOOLS")
+    s.text(712, 284, "No tool connected? Paste your notes.", 14, INK, family=SERIF, italic=True)
+    s.text(712, 304, "The skills still work.", 14, INK, family=SERIF, italic=True)
+    s.save("pm-plugin.svg")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for fn in (banner, how_it_works, setup_journey, ba_lifecycle, agent_loop, talk_to_figma,
-               claude_in_chrome, sequence, figma_choice, github_steps, jira_choice, google_choice):
+               claude_in_chrome, sequence, figma_choice, github_steps, jira_choice, google_choice, pm_plugin):
         fn()
     print("written:", ", ".join(sorted(p.name for p in OUT.glob("*.svg"))))
 
