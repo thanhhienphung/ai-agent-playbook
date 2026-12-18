@@ -26,17 +26,7 @@ This is why the **same model** feels very different in a normal chat and in Clau
 
 The harness runs the model in a loop. The official docs name three phases: **gather context**, **take action**, and **verify results**. Claude repeats them until the task is done. You can stop it at any time.
 
-```mermaid
-flowchart LR
-    You([You ask a question]) --> G["1. Gather context<br/>read files, pages, tickets"]
-    G --> A["2. Take action<br/>use a tool: edit, search,<br/>call Jira or GitHub"]
-    A --> P{"Permission<br/>needed?"}
-    P -- "Yes" --> Y["You approve<br/>or say no"]
-    Y --> V
-    P -- "No" --> V["3. Verify results<br/>check the output"]
-    V -- "Not done yet" --> G
-    V -- "Done" --> R([Answer and summary])
-```
+![The agent loop: gather context, take an action, check permission before any change, verify the result, and repeat until done](../../assets/images/agent-loop.svg)
 
 ## The main parts of the harness
 

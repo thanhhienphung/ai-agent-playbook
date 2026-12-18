@@ -28,22 +28,7 @@ When a tool has no MCP server, the agent can also use your web browser, like a p
 
 ## A day with an AI Agent (example for a BA)
 
-```mermaid
-sequenceDiagram
-    actor BA as You (BA)
-    participant A as AI Agent
-    participant C as Confluence
-    participant J as Jira
-    BA->>A: "Turn the Checkout spec into Jira stories"
-    A->>C: Read the spec page (MCP)
-    C-->>A: Page content
-    A->>A: Use the "user story" skill to write stories
-    A-->>BA: Here are 6 stories. Create them in PROJ?
-    BA->>A: Yes
-    A->>J: Create 6 stories (MCP)
-    J-->>A: PROJ-101 ... PROJ-106
-    A-->>BA: Done. Links: PROJ-101 ... PROJ-106
-```
+![Example: the agent reads a Confluence spec, writes user stories with a skill, and creates them in Jira only after you say yes](../../assets/images/ba-agent-sequence.svg)
 
 For the full picture, from discovery to release, see the [BA playbook](../ba-playbook.md).
 

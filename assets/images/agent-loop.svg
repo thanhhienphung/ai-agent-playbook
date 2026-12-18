@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="agent-loop-title agent-loop-desc">
+  <title id="agent-loop-title">The agent loop inside Claude Code</title>
+  <desc id="agent-loop-desc">You ask. Claude Code gathers context, takes an action, checks permission before any change, verifies the result, and repeats until done, then answers with a summary.</desc>
+  <defs>
+    <marker id="agent-loop-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5153c9"/></marker>
+    <marker id="agent-loop-arrow-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a2b86"/></marker>
+    <marker id="agent-loop-arrow-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#fcaf16"/></marker>
+    <marker id="agent-loop-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#5153c9"/></marker>
+  </defs>
+  <rect width="1000" height="420" fill="#fcfcff"/>
+  <rect x="168" y="56" width="656" height="320" rx="8" fill="none" stroke="#d9daf3" stroke-width="1"/>
+  <text x="184" y="80" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.14em">CLAUDE CODE HARNESS: TOOLS, CONTEXT, PERMISSIONS</text>
+  <path d="M 136 200 H 200" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#agent-loop-arrow-ink)"/>
+  <path d="M 344 200 H 424" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#agent-loop-arrow)"/>
+  <path d="M 568 200 H 648" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#agent-loop-arrow)"/>
+  <rect x="578.0" y="180" width="60" height="12" rx="2" fill="#fcfcff"/>
+  <text x="608" y="189" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">READ ONLY</text>
+  <path d="M 496 240 V 288" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#agent-loop-arrow)"/>
+  <rect x="504" y="258" width="44" height="12" rx="2" fill="#fcfcff"/>
+  <text x="526.0" y="267" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">CHANGE</text>
+  <path d="M 568 320 H 712 Q 720 320 720 312 V 240" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#agent-loop-arrow)"/>
+  <rect x="604.0" y="300" width="72" height="12" rx="2" fill="rgba(252,175,22,0.22)"/>
+  <text x="640" y="309" fill="#2a2b86" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">YOU APPROVE</text>
+  <path d="M 720 160 V 120 Q 720 112 712 112 H 280 Q 272 112 272 120 V 160" fill="none" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#agent-loop-arrow)"/>
+  <rect x="458.0" y="92" width="76" height="12" rx="2" fill="#fcfcff"/>
+  <text x="496" y="101" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">NOT DONE YET</text>
+  <path d="M 792 200 H 856" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#agent-loop-arrow-ink)"/>
+  <rect x="806.0" y="180" width="36" height="12" rx="2" fill="#fcfcff"/>
+  <text x="824" y="189" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">DONE</text>
+  <text x="24" y="32" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.18em">THE AGENT LOOP</text>
+  <rect x="24" y="168" width="112" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="24" y="168" width="112" height="64" rx="6" fill="rgba(81,83,201,0.10)" stroke="#8b8cdb" stroke-width="1"/>
+  <rect x="32" y="174" width="28" height="12" rx="2" fill="none" stroke="#8b8cdb" stroke-width="0.8"/>
+  <text x="46.0" y="183" fill="#8b8cdb" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">YOU</text>
+  <text x="80" y="210" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Your request</text>
+  <rect x="200" y="160" width="144" height="80" rx="6" fill="#fcfcff"/>
+  <rect x="200" y="160" width="144" height="80" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="208" y="166" width="44" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="230.0" y="175" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 1</text>
+  <text x="272" y="202" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Gather context</text>
+  <text x="272" y="222" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">files, pages, tickets</text>
+  <rect x="424" y="160" width="144" height="80" rx="6" fill="#fcfcff"/>
+  <rect x="424" y="160" width="144" height="80" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="432" y="166" width="44" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="454.0" y="175" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 2</text>
+  <text x="496" y="202" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Take action</text>
+  <text x="496" y="222" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">edit, search, MCP</text>
+  <rect x="648" y="160" width="144" height="80" rx="6" fill="#fcfcff"/>
+  <rect x="648" y="160" width="144" height="80" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="656" y="166" width="44" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="678.0" y="175" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 3</text>
+  <text x="720" y="202" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Verify results</text>
+  <text x="720" y="222" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">check the output</text>
+  <rect x="424" y="288" width="144" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="424" y="288" width="144" height="64" rx="6" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <text x="496" y="316" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Permission check</text>
+  <text x="496" y="336" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">Shift+Tab: modes</text>
+  <rect x="856" y="168" width="120" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="856" y="168" width="120" height="64" rx="6" fill="rgba(42,43,134,0.05)" stroke="#5153c9" stroke-width="1"/>
+  <text x="916" y="196" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Answer</text>
+  <text x="916" y="216" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">with a summary</text>
+  <text x="24" y="404" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">Press Esc to stop at any time. Press Esc twice to rewind to a checkpoint.</text>
+</svg>

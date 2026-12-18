@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="612" viewBox="0 0 960 612" role="img" aria-labelledby="ba-agent-sequence-title ba-agent-sequence-desc">
+  <title id="ba-agent-sequence-title">Example: from a Confluence spec to Jira stories</title>
+  <desc id="ba-agent-sequence-desc">Sequence: you ask the agent to turn a Confluence spec into Jira stories. The agent reads the page, writes stories with a skill, shows them to you, creates them in Jira only after you say yes, and returns the links.</desc>
+  <defs>
+    <marker id="ba-agent-sequence-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5153c9"/></marker>
+    <marker id="ba-agent-sequence-arrow-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a2b86"/></marker>
+    <marker id="ba-agent-sequence-arrow-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#fcaf16"/></marker>
+    <marker id="ba-agent-sequence-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#5153c9"/></marker>
+  </defs>
+  <rect width="960" height="612" fill="#fcfcff"/>
+  <rect x="32" y="340" width="896" height="100" rx="4" fill="#fcf2e1"/>
+  <text x="656" y="360" fill="#2a2b86" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="600" letter-spacing="0.14em">YOU STAY IN CONTROL</text>
+  <line x1="120" y1="80" x2="120" y2="564" stroke="#d9daf3" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="400" y1="80" x2="400" y2="564" stroke="#d9daf3" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="640" y1="80" x2="640" y2="564" stroke="#d9daf3" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="860" y1="80" x2="860" y2="564" stroke="#d9daf3" stroke-width="1" stroke-dasharray="4,4"/>
+  <path d="M 120 128 H 396" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#ba-agent-sequence-arrow-ink)"/>
+  <rect x="120" y="104" width="280" height="16" rx="2" fill="#fcfcff"/>
+  <text x="260" y="116" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">Turn the Checkout spec into Jira stories</text>
+  <path d="M 400 176 H 636" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#ba-agent-sequence-arrow-ink)"/>
+  <rect x="433" y="152" width="174" height="16" rx="2" fill="#fcfcff"/>
+  <text x="520" y="164" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">Read the spec page (MCP)</text>
+  <path d="M 640 224 H 404" fill="none" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#ba-agent-sequence-arrow)"/>
+  <rect x="473" y="200" width="95" height="16" rx="2" fill="#fcfcff"/>
+  <text x="520" y="212" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">Page content</text>
+  <path d="M 400 264 H 440 Q 448 264 448 272 V 280 Q 448 288 440 288 H 404" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#ba-agent-sequence-arrow)"/>
+  <rect x="456" y="264" width="273" height="16" rx="2" fill="#fcfcff"/>
+  <text x="460" y="276" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">Write stories with the user-story skill</text>
+  <path d="M 400 328 H 124" fill="none" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#ba-agent-sequence-arrow)"/>
+  <rect x="120" y="304" width="280" height="16" rx="2" fill="#fcfcff"/>
+  <text x="260" y="316" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">Here are 6 stories. Create them in PROJ?</text>
+  <path d="M 120 376 H 396" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#ba-agent-sequence-arrow-ink)"/>
+  <rect x="243" y="352" width="35" height="16" rx="2" fill="rgba(252,175,22,0.22)"/>
+  <text x="260" y="364" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Yes</text>
+  <path d="M 400 424 H 856" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#ba-agent-sequence-arrow-ink)"/>
+  <rect x="550" y="400" width="161" height="16" rx="2" fill="#fcf2e1"/>
+  <text x="630" y="412" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">Create 6 stories (MCP)</text>
+  <path d="M 860 472 H 404" fill="none" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#ba-agent-sequence-arrow)"/>
+  <rect x="556" y="448" width="148" height="16" rx="2" fill="#fcfcff"/>
+  <text x="630" y="460" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">PROJ-101 to PROJ-106</text>
+  <path d="M 400 520 H 124" fill="none" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#ba-agent-sequence-arrow)"/>
+  <rect x="170" y="496" width="181" height="16" rx="2" fill="#fcfcff"/>
+  <text x="260" y="508" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">Done. Here are the links.</text>
+  <rect x="48" y="32" width="144" height="48" rx="6" fill="#fcfcff"/>
+  <rect x="48" y="32" width="144" height="48" rx="6" fill="rgba(81,83,201,0.10)" stroke="#8b8cdb" stroke-width="1"/>
+  <text x="120" y="60" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">You (BA)</text>
+  <rect x="328" y="32" width="144" height="48" rx="6" fill="#fcfcff"/>
+  <rect x="328" y="32" width="144" height="48" rx="6" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <text x="400" y="60" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">AI Agent</text>
+  <rect x="568" y="32" width="144" height="48" rx="6" fill="#fcfcff"/>
+  <rect x="568" y="32" width="144" height="48" rx="6" fill="rgba(42,43,134,0.03)" stroke="rgba(42,43,134,0.30)" stroke-width="1"/>
+  <text x="640" y="60" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Confluence</text>
+  <rect x="788" y="32" width="144" height="48" rx="6" fill="#fcfcff"/>
+  <rect x="788" y="32" width="144" height="48" rx="6" fill="rgba(42,43,134,0.03)" stroke="rgba(42,43,134,0.30)" stroke-width="1"/>
+  <text x="860" y="60" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Jira</text>
+  <text x="32" y="596" fill="#2a2b86" font-size="14" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-style="italic">The agent creates nothing in Jira until you say yes.</text>
+</svg>

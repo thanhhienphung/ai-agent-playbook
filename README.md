@@ -93,6 +93,14 @@ Not sure where to start? The **[BA playbook](docs/ba-playbook.md)** maps each pr
 
 The agent can only see and do what **your account** is allowed to do, and it **asks you before it changes anything**.
 
+### Where it helps in your BA work
+
+<p align="center">
+  <img src="assets/images/ba-lifecycle.svg" alt="The BA lifecycle in seven phases, from Discovery to Reporting, with the tools and skills to start with in each phase. Requirements is the core phase." width="100%">
+</p>
+
+The [BA playbook](docs/ba-playbook.md) explains what the agent does for you in each phase.
+
 ## Quick start
 
 > [!TIP]
