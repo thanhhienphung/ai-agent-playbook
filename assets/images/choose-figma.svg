@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="288" viewBox="0 0 880 288" role="img" aria-labelledby="choose-figma-title choose-figma-desc">
+  <title id="choose-figma-title">Official Figma MCP or Talk to Figma?</title>
+  <desc id="choose-figma-desc">With a Dev or Full seat on a paid Figma plan, start with the official Figma MCP server. Without one, or if you hit the daily limit or need more edit tools, use Talk to Figma, which has no Figma MCP limits.</desc>
+  <defs>
+    <marker id="choose-figma-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5153c9"/></marker>
+    <marker id="choose-figma-arrow-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a2b86"/></marker>
+    <marker id="choose-figma-arrow-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#fcaf16"/></marker>
+    <marker id="choose-figma-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#5153c9"/></marker>
+  </defs>
+  <rect width="880" height="288" fill="#fcfcff"/>
+  <path d="M 240 112 H 264 Q 272 112 272 104 V 96 Q 272 88 280 88 H 432" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#choose-figma-arrow)"/>
+  <rect x="338.0" y="68" width="28" height="12" rx="2" fill="#fcfcff"/>
+  <text x="352" y="77" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">YES</text>
+  <path d="M 240 144 H 264 Q 272 144 272 152 V 208 Q 272 216 280 216 H 432" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#choose-figma-arrow-ink)"/>
+  <rect x="308.0" y="196" width="88" height="12" rx="2" fill="rgba(252,175,22,0.22)"/>
+  <text x="352" y="205" fill="#2a2b86" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">NO OR NOT SURE</text>
+  <path d="M 760 120 V 184" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#choose-figma-arrow)"/>
+  <rect x="768" y="146" width="84" height="12" rx="2" fill="#fcfcff"/>
+  <text x="810.0" y="155" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">HIT THE LIMIT</text>
+  <text x="24" y="32" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.18em">WHICH OPTION?</text>
+  <rect x="24" y="80" width="216" height="96" rx="6" fill="#fcfcff"/>
+  <rect x="24" y="80" width="216" height="96" rx="6" fill="rgba(81,83,201,0.10)" stroke="#8b8cdb" stroke-width="1"/>
+  <rect x="32" y="86" width="52" height="12" rx="2" fill="none" stroke="#8b8cdb" stroke-width="0.8"/>
+  <text x="58.0" y="95" fill="#8b8cdb" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">QUESTION</text>
+  <text x="132" y="122" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Dev or Full seat</text>
+  <text x="132" y="138" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">on a paid plan?</text>
+  <text x="132" y="158" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">ask your Figma admin</text>
+  <rect x="432" y="56" width="424" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="432" y="56" width="424" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="440" y="62" width="52" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="466.0" y="71" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">BY FIGMA</text>
+  <text x="644" y="90" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Official Figma MCP</text>
+  <text x="644" y="110" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">200 to 600 calls a day</text>
+  <rect x="432" y="184" width="424" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="432" y="184" width="424" height="64" rx="6" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <rect x="440" y="190" width="60" height="12" rx="2" fill="none" stroke="#c78503" stroke-width="0.8"/>
+  <text x="470.0" y="199" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">COMMUNITY</text>
+  <text x="644" y="218" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Talk to Figma</text>
+  <text x="644" y="238" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">no Figma MCP limits</text>
+</svg>

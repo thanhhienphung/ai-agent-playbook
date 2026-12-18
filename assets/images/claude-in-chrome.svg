@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="304" viewBox="0 0 1040 304" role="img" aria-labelledby="claude-in-chrome-title claude-in-chrome-desc">
+  <title id="claude-in-chrome-title">How Claude in Chrome works from Claude Code</title>
+  <desc id="claude-in-chrome-desc">You ask Claude Code. It sends browser tool requests to the Claude in Chrome extension. Before acting on a new website it asks your permission, then works in new tabs with your existing logins and returns page text, console errors and screenshots.</desc>
+  <defs>
+    <marker id="claude-in-chrome-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5153c9"/></marker>
+    <marker id="claude-in-chrome-arrow-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a2b86"/></marker>
+    <marker id="claude-in-chrome-arrow-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#fcaf16"/></marker>
+    <marker id="claude-in-chrome-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#5153c9"/></marker>
+  </defs>
+  <rect width="1040" height="304" fill="#fcfcff"/>
+  <path d="M 120 96 H 184" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#claude-in-chrome-arrow-ink)"/>
+  <rect x="138.0" y="76" width="28" height="12" rx="2" fill="#fcfcff"/>
+  <text x="152" y="85" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">ASK</text>
+  <path d="M 328 96 H 416" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#claude-in-chrome-arrow)"/>
+  <rect x="352.0" y="76" width="40" height="12" rx="2" fill="#fcfcff"/>
+  <text x="372" y="85" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">TOOLS</text>
+  <path d="M 560 96 H 624" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#claude-in-chrome-arrow)"/>
+  <rect x="564.0" y="76" width="56" height="12" rx="2" fill="#fcfcff"/>
+  <text x="592" y="85" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">NEW SITE</text>
+  <path d="M 768 96 H 832" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#claude-in-chrome-arrow)"/>
+  <rect x="774.0" y="76" width="52" height="12" rx="2" fill="#fcfcff"/>
+  <text x="800" y="85" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">ALLOWED</text>
+  <path d="M 920 144 V 184 Q 920 192 912 192 H 264 Q 256 192 256 184 V 144" fill="none" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#claude-in-chrome-arrow)"/>
+  <rect x="536.0" y="172" width="104" height="12" rx="2" fill="#fcfcff"/>
+  <text x="588" y="181" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">PAGE TEXT, ERRORS</text>
+  <rect x="24" y="64" width="96" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="24" y="64" width="96" height="64" rx="6" fill="rgba(81,83,201,0.10)" stroke="#8b8cdb" stroke-width="1"/>
+  <rect x="32" y="70" width="28" height="12" rx="2" fill="none" stroke="#8b8cdb" stroke-width="0.8"/>
+  <text x="46.0" y="79" fill="#8b8cdb" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">BA</text>
+  <text x="72" y="106" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">You</text>
+  <rect x="184" y="48" width="144" height="96" rx="6" fill="#fcfcff"/>
+  <rect x="184" y="48" width="144" height="96" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="192" y="54" width="40" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="212.0" y="63" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">AGENT</text>
+  <text x="256" y="98" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Claude Code</text>
+  <text x="256" y="118" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">claude --chrome</text>
+  <rect x="416" y="48" width="144" height="96" rx="6" fill="#fcfcff"/>
+  <rect x="416" y="48" width="144" height="96" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="424" y="54" width="60" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="454.0" y="63" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">EXTENSION</text>
+  <text x="488" y="98" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Claude in Chrome</text>
+  <text x="488" y="118" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">extension 1.0.36+</text>
+  <rect x="624" y="48" width="144" height="96" rx="6" fill="#fcfcff"/>
+  <rect x="624" y="48" width="144" height="96" rx="6" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <rect x="632" y="54" width="40" height="12" rx="2" fill="none" stroke="#c78503" stroke-width="0.8"/>
+  <text x="652.0" y="63" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">CHECK</text>
+  <text x="696" y="98" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Site permission</text>
+  <text x="696" y="118" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">you allow per site</text>
+  <rect x="832" y="48" width="184" height="96" rx="6" fill="#fcfcff"/>
+  <rect x="832" y="48" width="184" height="96" rx="6" fill="rgba(42,43,134,0.03)" stroke="rgba(42,43,134,0.30)" stroke-width="1"/>
+  <rect x="840" y="54" width="48" height="12" rx="2" fill="none" stroke="#8b8cdb" stroke-width="0.8"/>
+  <text x="864.0" y="63" fill="#5153c9" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">BROWSER</text>
+  <text x="924" y="98" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Your Chrome tabs</text>
+  <text x="924" y="118" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">your logins, visible</text>
+  <text x="24" y="244" fill="#2a2b86" font-size="14" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-style="italic">At a login page or CAPTCHA, Claude stops and asks you to do it.</text>
+  <line x1="24" y1="264" x2="1016" y2="264" stroke="rgba(42,43,134,0.12)" stroke-width="0.8"/>
+  <text x="24" y="284" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" letter-spacing="0.14em">LEGEND</text>
+  <rect x="96" y="276" width="24" height="12" rx="2" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <text x="128" y="286" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">you decide</text>
+  <rect x="296" y="276" width="24" height="12" rx="2" fill="rgba(42,43,134,0.03)" stroke="rgba(42,43,134,0.30)" stroke-width="1"/>
+  <text x="328" y="286" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">your browser</text>
+  <line x1="496" y1="281" x2="520" y2="281" stroke="#5153c9" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <text x="528" y="286" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">results back</text>
+</svg>

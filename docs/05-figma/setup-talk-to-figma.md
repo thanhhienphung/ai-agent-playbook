@@ -6,12 +6,7 @@
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Claude Code] <-->|MCP| B[Talk to Figma<br>MCP server]
-    B <-->|WebSocket<br>port 3055| C[Local relay server<br>bun socket]
-    C <-->|WebSocket| D[Figma plugin<br>in your open file]
-```
+![How Talk to Figma works: Claude Code, the MCP server, a local relay server on port 3055 and a Figma plugin, all on your computer, connected to your open Figma file](../../assets/images/talk-to-figma.svg)
 
 Three small parts run **on your computer**:
 

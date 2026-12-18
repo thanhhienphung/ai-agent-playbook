@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="344" viewBox="0 0 880 344" role="img" aria-labelledby="choose-jira-confluence-title choose-jira-confluence-desc">
+  <title id="choose-jira-confluence-title">Which Jira and Confluence setup?</title>
+  <desc id="choose-jira-confluence-desc">If you use the Claude app, use Option A, the Claude app connector. If you use Claude Code, Option B, the Atlassian plugin with MCP and Skills, is recommended. Option C adds only the MCP server by hand.</desc>
+  <defs>
+    <marker id="choose-jira-confluence-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5153c9"/></marker>
+    <marker id="choose-jira-confluence-arrow-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a2b86"/></marker>
+    <marker id="choose-jira-confluence-arrow-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#fcaf16"/></marker>
+    <marker id="choose-jira-confluence-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#5153c9"/></marker>
+  </defs>
+  <rect width="880" height="344" fill="#fcfcff"/>
+  <path d="M 240 144 H 264 Q 272 144 272 136 V 96 Q 272 88 280 88 H 432" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#choose-jira-confluence-arrow)"/>
+  <rect x="312.0" y="68" width="88" height="12" rx="2" fill="#fcfcff"/>
+  <text x="356" y="77" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">NO, CLAUDE APP</text>
+  <path d="M 240 176 H 432" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#choose-jira-confluence-arrow-ink)"/>
+  <rect x="342.0" y="156" width="28" height="12" rx="2" fill="rgba(252,175,22,0.22)"/>
+  <text x="356" y="165" fill="#2a2b86" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">YES</text>
+  <path d="M 240 208 H 264 Q 272 208 272 216 V 256 Q 272 264 280 264 H 432" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#choose-jira-confluence-arrow)"/>
+  <rect x="314.0" y="244" width="84" height="12" rx="2" fill="#fcfcff"/>
+  <text x="356" y="253" fill="#8b8cdb" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.06em">YES, MCP ONLY</text>
+  <rect x="24" y="112" width="216" height="128" rx="6" fill="#fcfcff"/>
+  <rect x="24" y="112" width="216" height="128" rx="6" fill="rgba(81,83,201,0.10)" stroke="#8b8cdb" stroke-width="1"/>
+  <rect x="32" y="118" width="52" height="12" rx="2" fill="none" stroke="#8b8cdb" stroke-width="0.8"/>
+  <text x="58.0" y="127" fill="#8b8cdb" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">QUESTION</text>
+  <text x="132" y="170" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Do you use</text>
+  <text x="132" y="186" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Claude Code?</text>
+  <text x="132" y="206" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">the terminal app</text>
+  <rect x="432" y="56" width="424" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="432" y="56" width="424" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="440" y="62" width="52" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="466.0" y="71" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">OPTION A</text>
+  <text x="644" y="90" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Claude app connector</text>
+  <text x="644" y="110" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">MCP, no terminal</text>
+  <rect x="432" y="144" width="424" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="432" y="144" width="424" height="64" rx="6" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <rect x="440" y="150" width="112" height="12" rx="2" fill="none" stroke="#c78503" stroke-width="0.8"/>
+  <text x="496.0" y="159" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">OPTION B RECOMMENDED</text>
+  <text x="644" y="178" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Atlassian plugin</text>
+  <text x="644" y="198" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">MCP + Skills in one step</text>
+  <rect x="432" y="232" width="424" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="432" y="232" width="424" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="440" y="238" width="52" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="466.0" y="247" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">OPTION C</text>
+  <text x="644" y="266" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Manual MCP</text>
+  <text x="644" y="286" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">claude mcp add</text>
+  <text x="24" y="32" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.18em">WHICH OPTION?</text>
+</svg>

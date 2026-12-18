@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="248" viewBox="0 0 1000 248" role="img" aria-labelledby="choose-github-title choose-github-desc">
+  <title id="choose-github-title">GitHub setup: token first, then choose an option</title>
+  <desc id="choose-github-desc">Step 1, create a GitHub token. Step 2, save it as an environment variable. Then choose Option A, the official GitHub plugin, which is recommended, or Option B, a manual .mcp.json file to share with a team.</desc>
+  <defs>
+    <marker id="choose-github-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5153c9"/></marker>
+    <marker id="choose-github-arrow-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a2b86"/></marker>
+    <marker id="choose-github-arrow-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#fcaf16"/></marker>
+    <marker id="choose-github-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#5153c9"/></marker>
+  </defs>
+  <rect width="1000" height="248" fill="#fcfcff"/>
+  <path d="M 224 120 H 272" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#choose-github-arrow-ink)"/>
+  <path d="M 472 108 H 504 Q 512 108 512 100 V 96 Q 512 88 520 88 H 576" fill="none" stroke="#2a2b86" stroke-width="1.2" marker-end="url(#choose-github-arrow-ink)"/>
+  <path d="M 472 132 H 504 Q 512 132 512 140 V 176 Q 512 184 520 184 H 576" fill="none" stroke="#5153c9" stroke-width="1.2" marker-end="url(#choose-github-arrow)"/>
+  <text x="24" y="32" fill="#5153c9" font-size="8" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0.18em">SETUP PATH</text>
+  <rect x="24" y="80" width="200" height="80" rx="6" fill="#fcfcff"/>
+  <rect x="24" y="80" width="200" height="80" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="32" y="86" width="44" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="54.0" y="95" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 1</text>
+  <text x="124" y="122" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Create a token</text>
+  <text x="124" y="142" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">fine-grained token</text>
+  <rect x="272" y="80" width="200" height="80" rx="6" fill="#fcfcff"/>
+  <rect x="272" y="80" width="200" height="80" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="280" y="86" width="44" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="302.0" y="95" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 2</text>
+  <text x="372" y="122" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Save it safely</text>
+  <text x="372" y="142" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">environment variable</text>
+  <rect x="576" y="56" width="400" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="576" y="56" width="400" height="64" rx="6" fill="rgba(252,175,22,0.22)" stroke="#c78503" stroke-width="1"/>
+  <rect x="584" y="62" width="112" height="12" rx="2" fill="none" stroke="#c78503" stroke-width="0.8"/>
+  <text x="640.0" y="71" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">OPTION A RECOMMENDED</text>
+  <text x="776" y="90" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Official GitHub plugin</text>
+  <text x="776" y="110" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">one command</text>
+  <rect x="576" y="152" width="400" height="64" rx="6" fill="#fcfcff"/>
+  <rect x="576" y="152" width="400" height="64" rx="6" fill="#ffffff" stroke="#2a2b86" stroke-width="1"/>
+  <rect x="584" y="158" width="52" height="12" rx="2" fill="none" stroke="#2a2b86" stroke-width="0.8"/>
+  <text x="610.0" y="167" fill="#2a2b86" font-size="7" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle" letter-spacing="0.08em">OPTION B</text>
+  <text x="776" y="186" fill="#2a2b86" font-size="12" font-family="Montserrat, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="600" text-anchor="middle">Manual .mcp.json file</text>
+  <text x="776" y="206" fill="#5153c9" font-size="9" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" text-anchor="middle">share the setup with a team</text>
+</svg>

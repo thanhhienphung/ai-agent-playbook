@@ -32,13 +32,7 @@ Connect your AI Agent to **Figma**, so it can read screens, list fields and stat
 
 ## Which one should I use?
 
-```mermaid
-flowchart TD
-    A[Do you have a Dev or Full seat<br>on a paid Figma plan?] -->|Yes| B[Official Figma MCP<br>simple setup]
-    A -->|No, or not sure| C[Talk to Figma<br>no monthly limit]
-    B --> D{Hit the daily limit<br>or need more edit tools?}
-    D -->|Yes| C
-```
+![Which option: with a Dev or Full seat on a paid plan, start with the official Figma MCP. Otherwise, or when you hit the limit, use Talk to Figma](../../assets/images/choose-figma.svg)
 
 ## Guides
 
