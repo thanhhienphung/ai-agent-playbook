@@ -31,3 +31,5 @@ kramdown:
     hellip: "..."
     mdash: "---"
     ndash: "--"
+  # Keep straight quotes, as on GitHub
+  smart_quotes: ["apos", "apos", "quot", "quot"]
